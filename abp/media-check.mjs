@@ -8,6 +8,9 @@
 // Exceptions come only from policy media.exempt: { glob, max_bytes, types?, why }. Only small pictures (png, jpeg,
 // gif, webp, ico) can be exempt; SVG only where an exception lists "svg" and the file passes the SVG content check.
 // Video, audio and archives are never exempt. The total of exempt pictures is summed over the whole HEAD tree.
+// Size (Dinis Cruz, reported 29 Nov 2026: "no agent should be pushing to GitHub anything bigger than 500K, at all"):
+// any file over size.max_bytes (default 512000) is refused, whatever its type, unless policy size.exempt names its
+// exact path and the decision record that allows it: { path, record }.
 // A guardrail where it runs after the push; it prevents only as a pre-push step or a required check.
 import { execFileSync } from 'node:child_process'; import fs from 'node:fs'
 const git = (...a) => execFileSync('git', a, { encoding: 'buffer', maxBuffer: 1 << 28 })
@@ -31,7 +34,7 @@ const typeOf = (f, b) => sniff(b) || ({ jpg: 'jpeg', svgz: 'svg', tgz: 'gzip', g
 // decodes but a text match does not see, no <style> with url( or @import, no <a> and no xml:base; and (round 4) no prefixed element (<x:script>) and no xmlns: other than xmlns:xlink.
 const svgSafe = b => { const t = b.toString('utf8'); return b.length <= 51200 && !/&#|<script|\son[a-z]+\s*=|javascript:|data:|<foreignObject|<iframe|<embed|<a[\s>\/]|xml:base|(xlink:)?href\s*=\s*["']\s*(https?:)?\/\//i.test(t) && !/<style[\s\S]*?(url\(|@import)/i.test(t) && !/<\/?[a-z][\w.-]*:/i.test(t) && !/xmlns:(?!xlink\s*=)/i.test(t) }
 const PICTURE = /^(png|jpeg|gif|webp|ico)$/
-let exempt = [], cap = Infinity; try { const m = JSON.parse(fs.readFileSync('abp/policies.json', 'utf8')).media || {}; exempt = m.exempt || []; cap = m.exempt_total_bytes ?? Infinity } catch {}
+let exempt = [], cap = Infinity, maxBytes = 512000, sizeExempt = []; try { const P = JSON.parse(fs.readFileSync('abp/policies.json', 'utf8')), m = P.media || {}; exempt = m.exempt || []; cap = m.exempt_total_bytes ?? Infinity; maxBytes = P.size?.max_bytes ?? maxBytes; sizeExempt = (P.size?.exempt || []).filter(x => x.path && x.record) } catch {}
 const glob = g => new RegExp('^' + g.split(/(\*\*\/?|\*)/).map(t => t[1] === '*' ? '.*' : t === '*' ? '[^/]*' : t.replace(/[.+?^${}()|[\]\\]/g, '\\$&')).join('') + '$')
 const allowed = (f, t, blob) => { const e = exempt.find(x => glob(x.glob).test(f)); if (!e) return [false, null]
   const typeOk = t === 'svg' ? (e.types || []).includes('svg') && svgSafe(blob) : PICTURE.test(t) && (!e.types || e.types.includes(t))
@@ -41,7 +44,9 @@ const read = f => { try { return staged ? git('show', `:${f}`) : git('show', `${
 const names = (staged ? git('diff', '--cached', '--name-only', '--diff-filter=AMR', '-z') : git('diff', '--name-only', '--diff-filter=AMR', '-z', `${args[0]}..${head}`)).toString().split('\0').filter(Boolean)
 const found = []
 for (const f of names) {
-  const blob = read(f), t = typeOf(f, blob.subarray(0, 512)); if (!t) continue
+  const blob = read(f)
+  if (blob.length > maxBytes && !sizeExempt.some(x => x.path === f)) { found.push(`${f} (${blob.length} bytes): over the ${maxBytes}-byte limit; an exception needs a decision record`); continue }
+  const t = typeOf(f, blob.subarray(0, 512)); if (!t) continue
   const [ok, e] = allowed(f, t, blob); if (ok) continue
   found.push(`${f} (${t}, ${blob.length} bytes)${e ? ': in an exception path, but not a small picture within its limit' : ''}`)
 }
@@ -51,5 +56,5 @@ const tree = (staged ? git('ls-files', '-z') : git('ls-tree', '-r', '-z', '--nam
 for (const f of tree) { if (!exempt.some(x => glob(x.glob).test(f))) continue
   const blob = read(f), t = typeOf(f, blob.subarray(0, 512)); if (t && allowed(f, t, blob)[0]) total += blob.length }
 if (total > cap) found.push(`exempt pictures in the tree total ${total} bytes, above the ${cap}-byte cap`)
-if (found.length) { console.error(`media-check: ${found.length} refused; images, video, audio and archives go to a vault, never to Git:\n  ${found.join('\n  ')}`); process.exit(1) }
+if (found.length) { console.error(`media-check: ${found.length} refused; images, video, audio, archives and anything over the size limit go to a vault, never to Git:\n  ${found.join('\n  ')}`); process.exit(1) }
 console.log(`media-check: ${names.length} file(s) checked, none refused; exempt pictures in the tree: ${total} bytes${cap < Infinity ? ` of ${cap}` : ''}`)

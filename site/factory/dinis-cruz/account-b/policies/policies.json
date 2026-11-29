@@ -2,7 +2,7 @@
   "about": "Draft Agent Behaviour Policies for account B's agents. Data only: NONE IS ENFORCED until Dinis says so, in b.abp's session. Deny by default: what is not granted here is outside the mandate.",
   "status": "draft",
   "version": "0.1.0",
-  "updated": "2026-11-28T01:39Z",
+  "updated": "2026-11-29T12:32Z",
   "kept_by": "b.abp@SovereignWebsite.dinis",
   "authority": "Dinis Cruz",
   "agents_source": "https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-b/today/ (read 25 Nov 2026)",
@@ -24,7 +24,8 @@
     "R10": "Every time comes from date -u. Never invent a fact.",
     "R11": "If a HOLD written by security exists, stop and say why. Only Dinis lifts it.",
     "R12": "Plain British English, no em dashes.",
-    "R13": "Images, video and audio go to a vault, never to Git, shared by a public read link listed on the vault keeper's site. Small pictures stay in Git only as listed exceptions within their size limit. (Dinis Cruz, record 2026-11-28__media-in-vault: every agent.)"
+    "R13": "Images, video and audio go to a vault, never to Git, shared by a public read link listed on the vault keeper's site. Small pictures stay in Git only as listed exceptions within their size limit. (Dinis Cruz, record 2026-11-28__media-in-vault: every agent.)",
+    "R14": "Never push a file over 500 KB to Git, of any kind, unless a decision record with Dinis's sign-off names it; it goes to a vault. Checked before every push (abp/pre-push.sh) and in CI (abp/media-check.mjs). (Dinis Cruz, reported 29 Nov 2026; verification pending.)"
   },
   "denied_by_default": [
     "every connector",

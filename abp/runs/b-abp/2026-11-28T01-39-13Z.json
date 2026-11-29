@@ -1,0 +1,108 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "b-abp-sovereignwebsite",
+ "run": "2026-11-28T01-39-13Z",
+ "started": "2026-11-28T01:39:13.353Z",
+ "ended": "2026-11-29T12:33:17.324Z",
+ "line": "500 KB rule: check, pre-push hook, scan of 141 repositories",
+ "policy": {
+  "version": "0.2.0",
+  "sha256": "3046e7a4c419d452"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-11-28T01:40:04.596Z",
+   "chars": 469,
+   "sha256": "7ab3b24029bc5e8a"
+  },
+  {
+   "t": "2026-11-28T01:41:29.651Z",
+   "chars": 469,
+   "sha256": "7ab3b24029bc5e8a"
+  },
+  {
+   "t": "2026-11-28T01:42:17.575Z",
+   "chars": 469,
+   "sha256": "7ab3b24029bc5e8a"
+  },
+  {
+   "t": "2026-11-28T01:42:56.167Z",
+   "chars": 469,
+   "sha256": "7ab3b24029bc5e8a"
+  },
+  {
+   "t": "2026-11-29T12:20:09.461Z",
+   "chars": 469,
+   "sha256": "7ab3b24029bc5e8a"
+  },
+  {
+   "t": "2026-11-29T12:32:53.648Z",
+   "chars": 388,
+   "sha256": "bdf9a3d2c7b54f57"
+  }
+ ],
+ "session_events": [
+  {
+   "t": "2026-11-29T12:20:09.257Z",
+   "source": "resume"
+  }
+ ],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 33,
+  "by_kind": {
+   "connector": 7,
+   "read": 5,
+   "write": 1,
+   "shell": 19,
+   "other": 1
+  }
+ },
+ "policies_executed": {
+  "R5": 1
+ },
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R12"
+ ],
+ "mandate": {
+  "actions": 32,
+  "commits": []
+ },
+ "reach": {
+  "attempts": 1,
+  "blocked": 1,
+  "observed": 0,
+  "denied": [
+   {
+    "t": "2026-11-29T12:32:06.059Z",
+    "tool": "Bash",
+    "rule": "R5",
+    "kind": "shell",
+    "target_chars": 1322,
+    "target_sha256": "771e29fca11831d3"
+   }
+  ]
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 6,
+  "tool_calls": 33,
+  "in_mandate": 32,
+  "out_of_mandate": 1,
+  "attempts": 1,
+  "breaches": 0
+ }
+}

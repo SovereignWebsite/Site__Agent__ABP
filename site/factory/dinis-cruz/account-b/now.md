@@ -19,6 +19,8 @@ Updated 25 Nov 2026 19:02 UTC (`date -u`).
 
 - Media rule (record 2026-11-28__media-in-vault, every agent): live here as R12 (log-only hook; abp/media-check.mjs with proposed small-picture exceptions); IaC policy block proposed in lab/2026-11-28-media-rule-proposal.md.
 
+- 500 KB rule (reported, 29 Nov): R13 here, R14 in account B's drafts; check abp/media-check.mjs, pre-push abp/pre-push.sh (installed in this clone); scan of 141 repositories: lab/2026-11-29-files-over-500kb.md.
+
 **Open**
 - Media: security.b to review the exceptions and sizes; Dinis to merge the IaC policy block; b.vault.keeper to host the register.
 - Next: a SessionStart check that .claude/ and abp/ match the last commit b.abp signed (b.security's residual).

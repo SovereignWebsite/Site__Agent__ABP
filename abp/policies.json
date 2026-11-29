@@ -76,6 +76,11 @@
       "id": "R12",
       "barrier": "hook",
       "rule": "Images, video and audio go to a vault, never to Git, shared by a public read link listed on the vault keeper's site. Small pictures (link-preview images, icons, logos) stay in Git only as listed exceptions within their size limit. (Dinis Cruz, record 2026-11-28__media-in-vault.)"
+    },
+    {
+      "id": "R13",
+      "barrier": "check",
+      "rule": "Never push a file over 500 KB to Git, of any kind, unless a decision record with Dinis's sign-off names it; it goes to a vault. (Dinis Cruz, reported 29 Nov 2026 from c.maestro's session; b.decisions verifying the words.) abp/media-check.mjs refuses it, and abp/pre-push.sh runs that before every push."
     }
   ],
   "breakers": {
@@ -403,5 +408,11 @@
         "why": "small logos"
       }
     ]
+  },
+  "size": {
+    "about": "R13: any file over max_bytes is refused unless size.exempt names its exact path and the decision record that allows it.",
+    "max_bytes": 512000,
+    "exempt": [],
+    "status": "reported rule, verification by b.decisions pending"
   }
 }
