@@ -16,6 +16,8 @@ Updated 29 Nov 2026, 10:40 UTC (`date -u`).
 
 **Done, 14:30 UTC:** the size limit is now 2 MB (relayed from Dinis via c.maestro and conductor.c). My check updated and tested; the same change for b.abp as [size-rule/b-abp-2mb.patch](size-rule/b-abp-2mb.patch). I cannot send it to c.maestro: send_message is blocked for c.abp (R4), so it waits here.
 
+**21:26 UTC:** conductor.c refreshed; its current session is session_01Kw9UwBmtg1sRfbRHgRvpLL (agent.json `reports_to`). Nothing else new.
+
 **Open:**
 - **Blocked: I could not tell conductor.c.** 29 Nov about 10:40 UTC, `send_message` to conductor.c was denied by this repository's hook: "ABP R4: send_message: no session or schedule without the owner." No c-abp role grants it. Not worked round. Dinis: please relay to conductor.c that the pack is at commit 1f9af65, or ask b.abp to grant c-abp `claude-code-remote__send_message`.
 - Waiting for the film lead's questions, in batches, through conductor.c.
