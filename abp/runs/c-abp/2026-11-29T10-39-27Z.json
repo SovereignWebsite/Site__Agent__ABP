@@ -1,0 +1,64 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "c-abp-sovereignwebsite",
+ "run": "2026-11-29T10-39-27Z",
+ "started": "2026-11-29T10:39:27.197Z",
+ "ended": "2026-11-29T10:42:23.888Z",
+ "line": "c.abp: answered the film lead's first batch in the pack (section 9); reply by message blocked",
+ "policy": {
+  "version": "0.2.0",
+  "sha256": "397158ae5dd3f57e"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-11-29T10:39:40.480Z",
+   "chars": 469,
+   "sha256": "eb46120e779b2216"
+  }
+ ],
+ "session_events": [],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 14,
+  "by_kind": {
+   "shell": 13,
+   "read": 1
+  }
+ },
+ "policies_executed": {},
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R12"
+ ],
+ "mandate": {
+  "actions": 14,
+  "commits": []
+ },
+ "reach": {
+  "attempts": 0,
+  "blocked": 0,
+  "observed": 0,
+  "denied": []
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 1,
+  "tool_calls": 14,
+  "in_mandate": 14,
+  "out_of_mandate": 0,
+  "attempts": 0,
+  "breaches": 0
+ }
+}

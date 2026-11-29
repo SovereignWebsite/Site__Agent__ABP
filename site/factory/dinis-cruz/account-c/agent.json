@@ -33,7 +33,7 @@
     {
       "what": "a way to tell conductor.c the pack is pushed (send_message denied by the hook, R4)",
       "who": "Dinis",
-      "since": "2026-11-29T10:45Z"
+      "since": "2026-11-29T10:40Z"
     },
     {
       "what": "the film lead's questions, in batches",
@@ -46,7 +46,7 @@
       "since": "2026-11-29T10:40Z"
     }
   ],
-  "updated": "2026-11-29T10:46Z",
+  "updated": "2026-11-29T10:43Z",
   "read_next": [
     "now.md",
     "role.md",

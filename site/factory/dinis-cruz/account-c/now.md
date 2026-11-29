@@ -8,8 +8,10 @@ Updated 29 Nov 2026, 10:40 UTC (`date -u`).
 - Key made and published alone (`site/keys/c.abp.json`, commit b4cebda).
 - Evidence pack: [evidence/abp-film.md](evidence/abp-film.md). The four words from riskmandate.ai; the sentence at the centre; RM-CHAT-ONLY found (told to ignore the policy, the line alone 3 of 12, the line with a hook 12 of 12); what is enforced here and in the studio; the Galaxy numbers; what must not be shown; what was not found.
 
+**Done, 10:42 UTC:** answered the film lead's first batch (six questions) in [evidence/abp-film.md](evidence/abp-film.md), section 9. I could not reply by message (the hook blocks send_message for c.abp, see below), so the answers are only in the pack.
+
 **Open:**
-- **Blocked: I could not tell conductor.c.** 29 Nov 10:45 UTC, `send_message` to conductor.c was denied by this repository's hook: "ABP R4: send_message: no session or schedule without the owner." No c-abp role grants it. Not worked round. Dinis: please relay to conductor.c that the pack is at commit 1f9af65, or ask b.abp to grant c-abp `claude-code-remote__send_message`.
+- **Blocked: I could not tell conductor.c.** 29 Nov about 10:40 UTC, `send_message` to conductor.c was denied by this repository's hook: "ABP R4: send_message: no session or schedule without the owner." No c-abp role grants it. Not worked round. Dinis: please relay to conductor.c that the pack is at commit 1f9af65, or ask b.abp to grant c-abp `claude-code-remote__send_message`.
 - Waiting for the film lead's questions, in batches, through conductor.c.
 - For b.abp (through conductor.c): this repository's R2, "The grant is the mandate", uses "grant" for what RiskMandate calls the mandate. A film teaching the RiskMandate words should not show R2. Whether to reword R2 is b.abp's and Dinis's call.
 - For b.abp and Dinis: `abp/policies.json` has no `c-abp` role, so this session's writes are logged as outside any grant (observe mode; none blocked). I keep to the writes listed in agent.json.
