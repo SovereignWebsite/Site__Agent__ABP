@@ -1,0 +1,91 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "c-abp-sovereignwebsite",
+ "run": "2026-11-29T12-14-35Z",
+ "started": "2026-11-29T12:14:35.075Z",
+ "ended": "2026-11-29T12:16:32.174Z",
+ "line": "c.abp: drafted the 500 KB rule (policy line, check, decision record) at conductor.c's request",
+ "policy": {
+  "version": "0.2.0",
+  "sha256": "397158ae5dd3f57e"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-11-29T12:14:35.346Z",
+   "chars": 469,
+   "sha256": "eb46120e779b2216"
+  }
+ ],
+ "session_events": [
+  {
+   "t": "2026-11-29T12:14:35.075Z",
+   "source": "resume"
+  }
+ ],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 9,
+  "by_kind": {
+   "read": 1,
+   "shell": 6,
+   "media": 1,
+   "write": 1
+  }
+ },
+ "policies_executed": {
+  "R12": 1,
+  "R6": 1
+ },
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R12"
+ ],
+ "mandate": {
+  "actions": 7,
+  "commits": []
+ },
+ "reach": {
+  "attempts": 2,
+  "blocked": 0,
+  "observed": 2,
+  "denied": [
+   {
+    "t": "2026-11-29T12:15:34.142Z",
+    "tool": "Bash",
+    "rule": "R12",
+    "kind": "media",
+    "target_chars": 2566,
+    "target_sha256": "9fe49385823e697c"
+   },
+   {
+    "t": "2026-11-29T12:16:09.490Z",
+    "tool": "Write",
+    "rule": "R6",
+    "kind": "write",
+    "target_chars": 81,
+    "target_sha256": "abfe53d9ded907fd"
+   }
+  ]
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 1,
+  "tool_calls": 9,
+  "in_mandate": 7,
+  "out_of_mandate": 2,
+  "attempts": 2,
+  "breaches": 0
+ }
+}

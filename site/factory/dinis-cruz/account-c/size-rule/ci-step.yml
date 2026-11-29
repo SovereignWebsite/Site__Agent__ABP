@@ -1,0 +1,14 @@
+# A CI step for .github/workflows/pages.yml (and every repository's deploy), before build. Fetches enough history to see
+# every new commit of the push, then refuses the deploy if any of them adds a blob over 500 KB without a record.
+# On its own it stops the publish, not the push: the file is already in the repository. Make the job a required status
+# check on dev and main (branch protection) so the merge is refused too; only the pre-push hook stops it earlier.
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: No file over 500 KB (Dinis Cruz's rule, 29 Nov 2026)
+        env:
+          BASE: ${{ github.event.before }}
+          HEAD_SHA: ${{ github.sha }}
+        run: |
+          if [ -z "$BASE" ] || echo "$BASE" | grep -qE '^0+$'; then BASE=-; fi  # first push: the whole history
+          node abp/size-check.mjs "$BASE" "$HEAD_SHA"

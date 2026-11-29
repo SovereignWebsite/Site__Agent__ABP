@@ -1,0 +1,5 @@
+#!/bin/sh
+# Git pre-push hook: refuse any file over 500 KB in the commits being pushed. Install (in a clone, once):
+#   cp <this file> .git/hooks/pre-push && chmod +x .git/hooks/pre-push
+# A guardrail on the agent's own machine: git push --no-verify skips it, so the CI step and a required check are the barrier.
+exec node "$(git rev-parse --show-toplevel)/abp/size-check.mjs" --pre-push

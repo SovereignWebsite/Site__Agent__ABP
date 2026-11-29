@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "decision": "<yyyy-mm-dd>__<slug>, the id of Dinis Cruz's decision record on decisions.agents.sovereignweb.site",
+  "signed_off_by": "Dinis Cruz",
+  "signed_off_at": "<ISO time, date -u>",
+  "evidence": "<link to Dinis's own words: the session event or the decision record>",
+  "requested_by": "<agent name>@SovereignWebsite.dinis",
+  "why_not_a_vault": "<one sentence: why this file must be in Git>",
+  "files": [
+    { "path": "<repository path, exactly>", "bytes": 0, "sha256": "<64 hex characters of the exact bytes>" }
+  ],
+  "expires": "<ISO date, or null for none>"
+}
