@@ -80,7 +80,7 @@
     {
       "id": "R13",
       "barrier": "check",
-      "rule": "(Reported, unchecked: warn only.) Never push a file over 500 KB to Git, of any kind, unless a decision record with Dinis's sign-off names it; it goes to a vault. Reported from c.maestro's session, 29 Nov 2026; confirmed only when Dinis says it in an account B session. abp/media-check.mjs warns; abp/pre-push.sh runs it before every push."
+      "rule": "(Reported, unchecked: warn only.) At most 2 MB per file in Git, of any kind; above that only with a decision record with Dinis's sign-off. Final videos go on GitHub Releases of the video cell's own repository (one release per approved version); working media stays in vaults. Reported from c.maestro's session, 29 Nov 2026; confirmed only when Dinis says it in an account B session. abp/media-check.mjs warns; abp/pre-push.sh runs it before every push."
     }
   ],
   "breakers": {
@@ -410,10 +410,10 @@
     ]
   },
   "size": {
-    "about": "R13: any file over max_bytes is refused unless size.exempt names its exact path and the decision record that allows it.",
-    "max_bytes": 512000,
+    "about": "R13: any file over max_bytes (2 MB = 2,097,152 bytes) is warned about (refused once mode is 'refuse') unless size.exempt names its exact path and the decision record that allows it. Final videos go on GitHub Releases of the cell's own repository; working media stays in vaults.",
+    "max_bytes": 2097152,
     "exempt": [],
-    "status": "reported, unchecked: said in account C (c.maestro's session, 29 Nov), not yet in an account B session; b.decisions cannot read account C. Warn only until Dinis confirms. Open for him: per file or per commit; existing large files out of Git, or only new ones.",
+    "status": "reported, unchecked: said in account C (c.maestro's session, 29 Nov; amended ~13:50 UTC to 2 MB per file), not yet in an account B session. Warn only until Dinis confirms. Settled: per file. Open: whether existing large files must leave Git.",
     "mode": "warn"
   }
 }
