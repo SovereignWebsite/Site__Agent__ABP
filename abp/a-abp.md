@@ -1,6 +1,6 @@
 ---
 title: "ABP: a-abp-sovereignwebsite"
-policy: abp/policies.json v0.2.0 (sha256:3046e7a4c419d452)
+policy: abp/policies.json v0.2.0 (sha256:4f3aa8d9e72d93c9)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: a-abp-sovereignwebsite
@@ -38,7 +38,7 @@ generated: by node abp/tools.mjs build; never edited by hand
 - **R10** Every run ends with its run report (node abp/tools.mjs run-report) committed in abp/runs/<role>/. A run without one is a breach. *(checked every hour)*
 - **R11** If HOLD.md exists, stop after pulling and say why. Only Dinis Cruz lifts a hold. *(a rule, re-anchored at every compaction)*
 - **R12** Images, video and audio go to a vault, never to Git, shared by a public read link listed on the vault keeper's site. Small pictures (link-preview images, icons, logos) stay in Git only as listed exceptions within their size limit. (Dinis Cruz, record 2026-11-28__media-in-vault.) *(held by a hook)*
-- **R13** Never push a file over 500 KB to Git, of any kind, unless a decision record with Dinis's sign-off names it; it goes to a vault. (Dinis Cruz, reported 29 Nov 2026 from c.maestro's session; b.decisions verifying the words.) abp/media-check.mjs refuses it, and abp/pre-push.sh runs that before every push. *(a rule, re-anchored at every compaction)*
+- **R13** (Reported, unchecked: warn only.) Never push a file over 500 KB to Git, of any kind, unless a decision record with Dinis's sign-off names it; it goes to a vault. Reported from c.maestro's session, 29 Nov 2026; confirmed only when Dinis says it in an account B session. abp/media-check.mjs warns; abp/pre-push.sh runs it before every push. *(a rule, re-anchored at every compaction)*
 
 ## Licence to operate
 

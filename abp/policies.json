@@ -80,7 +80,7 @@
     {
       "id": "R13",
       "barrier": "check",
-      "rule": "Never push a file over 500 KB to Git, of any kind, unless a decision record with Dinis's sign-off names it; it goes to a vault. (Dinis Cruz, reported 29 Nov 2026 from c.maestro's session; b.decisions verifying the words.) abp/media-check.mjs refuses it, and abp/pre-push.sh runs that before every push."
+      "rule": "(Reported, unchecked: warn only.) Never push a file over 500 KB to Git, of any kind, unless a decision record with Dinis's sign-off names it; it goes to a vault. Reported from c.maestro's session, 29 Nov 2026; confirmed only when Dinis says it in an account B session. abp/media-check.mjs warns; abp/pre-push.sh runs it before every push."
     }
   ],
   "breakers": {
@@ -413,6 +413,7 @@
     "about": "R13: any file over max_bytes is refused unless size.exempt names its exact path and the decision record that allows it.",
     "max_bytes": 512000,
     "exempt": [],
-    "status": "reported rule, verification by b.decisions pending"
+    "status": "reported, unchecked: said in account C (c.maestro's session, 29 Nov), not yet in an account B session; b.decisions cannot read account C. Warn only until Dinis confirms. Open for him: per file or per commit; existing large files out of Git, or only new ones.",
+    "mode": "warn"
   }
 }
