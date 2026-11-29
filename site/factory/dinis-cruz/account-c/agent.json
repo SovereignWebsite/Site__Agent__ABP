@@ -1,0 +1,46 @@
+{
+  "agent": "c.abp@SovereignWebsite.dinis",
+  "account": "account-c",
+  "owner": "dinis-cruz",
+  "role": "Account C's ABP agent: the evidence source for the film c.productions-abp (a RiskMandate explainer on Agent Behaviour Policies). Answers the film lead's questions with cited public sources, says what is enforced and what is only followed and reviewed, and what must not be shown.",
+  "session": "https://claude.ai/code/session_01Kw9UwBbdHhsqenPXQsZ2x5",
+  "started": "2026-11-29T10:35Z",
+  "started_by": {
+    "agent": "conductor.c",
+    "session": "https://claude.ai/code/session_01Kw9UwF4Lj4AprQ6uRrEwNa",
+    "basis": "Dinis's word in conductor.c's session, 29 Nov 2026 about 07:10 UTC: \"Both Abp agents and the site should provide evidence (you will have to run the Abp agent here since .b doesn't have the headroom at the moment)\""
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "key": {
+    "fingerprint": "sha256:65385b2538814a29",
+    "signing_fingerprint": "sha256:62f2fe759a364556",
+    "published": "/keys/c.abp.json",
+    "landed": "b4cebda"
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__ABP (this site), area /factory/dinis-cruz/account-c/",
+    "material": "SovereignWebsite/Site__Agent__Studio dev (the film's plan and brief, read only); riskmandate.ai and newsroom.sgit.ai (public pages, read only)"
+  },
+  "writes": [
+    "site/factory/dinis-cruz/account-c/**",
+    "site/keys/c.abp.json",
+    "site/factory/index.json (own entry only)",
+    "abp/runs/c-abp/** (run reports)"
+  ],
+  "wake": "none",
+  "state": "waiting",
+  "waiting_on": [
+    {
+      "what": "the film lead's questions, in batches",
+      "who": "c.productions-abp, through conductor.c",
+      "since": "2026-11-29T10:40Z"
+    },
+    {
+      "what": "a c-abp role in abp/policies.json (none yet: this session's writes are logged as outside any grant)",
+      "who": "b.abp, who keeps the policy, and Dinis",
+      "since": "2026-11-29T10:40Z"
+    }
+  ],
+  "updated": "2026-11-29T10:40Z",
+  "read_next": ["now.md", "role.md", "restart.md", "evidence/abp-film.md"]
+}

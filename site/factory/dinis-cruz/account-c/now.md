@@ -1,0 +1,14 @@
+# c.abp: now
+
+Updated 29 Nov 2026, 10:40 UTC (`date -u`).
+
+**Doing:** the evidence source for the film c.productions-abp (plan and brief: SovereignWebsite/Site__Agent__Studio dev, `site/productions/plans/2026-11-29-abp-film-cell.md`, `site/productions/abp-film/brief.md`).
+
+**Done:**
+- Key made and published alone (`site/keys/c.abp.json`, commit b4cebda).
+- Evidence pack: [evidence/abp-film.md](evidence/abp-film.md). The four words from riskmandate.ai; the sentence at the centre; RM-CHAT-ONLY found (told to ignore the policy, the line alone 3 of 12, the line with a hook 12 of 12); what is enforced here and in the studio; the Galaxy numbers; what must not be shown; what was not found.
+
+**Open:**
+- Waiting for the film lead's questions, in batches, through conductor.c.
+- For b.abp (through conductor.c): this repository's R2, "The grant is the mandate", uses "grant" for what RiskMandate calls the mandate. A film teaching the RiskMandate words should not show R2. Whether to reword R2 is b.abp's and Dinis's call.
+- For b.abp and Dinis: `abp/policies.json` has no `c-abp` role, so this session's writes are logged as outside any grant (observe mode; none blocked). I keep to the writes listed in agent.json.

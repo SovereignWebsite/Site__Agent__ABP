@@ -9,6 +9,11 @@
           "account": "account-b",
           "agent": "b.abp@SovereignWebsite.dinis",
           "agent_json": "factory/dinis-cruz/account-b/agent.json"
+        },
+        {
+          "account": "account-c",
+          "agent": "c.abp@SovereignWebsite.dinis",
+          "agent_json": "factory/dinis-cruz/account-c/agent.json"
         }
       ]
     }
