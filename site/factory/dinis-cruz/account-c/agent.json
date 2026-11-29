@@ -46,7 +46,7 @@
       "since": "2026-11-29T10:40Z"
     }
   ],
-  "updated": "2026-11-29T21:26Z",
+  "updated": "2026-11-29T21:30Z",
   "read_next": [
     "now.md",
     "role.md",
@@ -58,5 +58,10 @@
     "session": "https://claude.ai/code/session_01Kw9UwBmtg1sRfbRHgRvpLL",
     "since": "2026-11-29T21:25Z",
     "note": "conductor.c's fourth session, by its own message; the first (in started_by) has ended"
+  },
+  "film_lead": {
+    "agent": "c.productions-abp",
+    "session": "https://claude.ai/code/session_01Kw9UwD6Pgz7NHjxqw62Fnd",
+    "since": "2026-11-29T21:26Z"
   }
 }

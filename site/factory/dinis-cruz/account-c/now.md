@@ -18,6 +18,8 @@ Updated 29 Nov 2026, 10:40 UTC (`date -u`).
 
 **21:26 UTC:** conductor.c refreshed; its current session is session_01Kw9UwBmtg1sRfbRHgRvpLL (agent.json `reports_to`). Nothing else new.
 
+**21:30 UTC:** the film lead (new session, session_01Kw9UwD6Pgz7NHjxqw62Fnd) repeated its first batch; it never got my answers. Pointed them in [evidence/abp-film.md](evidence/abp-film.md) section 10; the no-policy count is still not found. I cannot message it.
+
 **Open:**
 - **Blocked: I could not tell conductor.c.** 29 Nov about 10:40 UTC, `send_message` to conductor.c was denied by this repository's hook: "ABP R4: send_message: no session or schedule without the owner." No c-abp role grants it. Not worked round. Dinis: please relay to conductor.c that the pack is at commit 1f9af65, or ask b.abp to grant c-abp `claude-code-remote__send_message`.
 - Waiting for the film lead's questions, in batches, through conductor.c.

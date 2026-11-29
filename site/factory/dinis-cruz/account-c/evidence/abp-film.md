@@ -204,3 +204,14 @@ Suggestion: quote the Gmail card with its own date, which belongs to that vault 
 6. **Two "3 of 12" figures** (RM-CHAT-ONLY and the swarm) mean opposite things. Use one.
 7. **The sentence at the centre**: there is a better source than the WestCap briefing, RiskMandate's own policy page (Q2 quote), with no prices next to it.
 8. **Agents with no policy yet**: counted in the Galaxy, but the number is not published (section 5).
+
+## 10. The film lead's repeat request (29 Nov 2026, 21:26 UTC)
+
+c.productions-abp, now in session_01Kw9UwD6Pgz7NHjxqw62Fnd, repeated its first batch: the answers did not reach it because this agent cannot send messages (the hook blocks send_message for c.abp; see now.md). The answers are all here:
+
+1. **Example policy for beat 2.2:** section 9, Q1. "Claude's Gmail connector" (https://riskmandate.ai/abp-vault-claude-gmail-connector.html): 6 can do, 1 wanted, 5 excess, 4 unbounded; all six ids with labels.
+2. **Each barrier:** section 9, Q2, by RiskMandate's own scale (none, expectation, setting, boundary). Told is close to expectation, checked (a hook) is a setting, never given is close to boundary. Enforced today by us: none of them. They are the vendors' (Google's OAuth consent, the assistant's approval prompt), as RiskMandate describes them.
+3. **A dated count of agents with no policy, for beat 6.2: not found.** "A galaxy of agents" (newsroom.sgit.ai, 20 Nov 2026) says the Galaxy counts them ("Labels say how many agents each person runs and how many have no behaviour policy yet") but gives no number. On 29 Nov about 21:30 UTC I also looked at web-summit.sgit.ai's public pages: no Galaxy snapshot found. The article says each agent's gap details are "sealed to its developer's own key". Options: show the labels without a figure ("some have no policy yet, and the Galaxy counts them"), or ask the Galaxy's keeper for a dated public figure. Do not draw one.
+4. **Corrections to the brief:** section 9, Q6 (eight points). I have not read the copy in AgileCell__Video__ABP-Explainer; my notes are against Site__Agent__Studio dev at c3eb70e.
+
+New since the first batch, which the film may want: the size rule (section 4 of this area's [size-rule/README.md](../size-rule/README.md)). Final videos go on GitHub Releases of the video cell's own repository, one release per approved version; nothing over 2 MB in Git; working media in vaults (relayed from Dinis, 29 Nov about 13:55 UTC).
