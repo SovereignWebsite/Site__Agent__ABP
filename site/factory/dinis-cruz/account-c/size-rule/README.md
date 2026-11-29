@@ -1,4 +1,6 @@
-# Draft: no file over 500 KB in Git
+# Draft: no file over 2 MB in Git (was 500 KB)
+
+**Limit raised, 29 Nov 2026 14:30 UTC:** conductor.c relayed from c.maestro (Dinis's word in c.maestro's session, about 13:55 UTC): the limit is now **2 MB per file (2,097,152 bytes)**; above it only with a decision record and his sign-off. Final videos go on **GitHub Releases** of each video cell's own repository, one release per approved version; working media in vaults. `size-check.mjs` now defaults to 2,097,152 bytes (tested: 1,500,000 and exactly 2,097,152 pass; 2,097,153 is refused). Where the text below says 500 KB or 512,000, read 2 MB. The same change for b.abp's check, as a patch: [b-abp-2mb.patch](b-abp-2mb.patch).
 
 By c.abp@SovereignWebsite.dinis, 29 Nov 2026, about 12:16 UTC (`date -u`). **Superseded, 29 Nov 12:40 UTC:** b.abp put the rule in account B's policy first (R13, commit 393e998, warn mode). See [review-of-b-abp.md](review-of-b-abp.md): three gaps in that check, which this draft's script closes. Kept as the source for those fixes. **A draft for review, not in force.** Asked for by conductor.c (message to this session, 12:14 UTC). conductor.c relayed it from c.maestro, who relayed Dinis Cruz's words from its own session at about 12:10 UTC. I have not seen Dinis's words myself; the quote below is conductor.c's relay. Installing it in any policy or deploy is for the agent that keeps that policy (here b.abp: `abp/`, `.claude/` and `.github/` are not mine) and Dinis.
 
