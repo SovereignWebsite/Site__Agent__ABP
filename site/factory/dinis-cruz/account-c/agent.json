@@ -28,8 +28,13 @@
     "abp/runs/c-abp/** (run reports)"
   ],
   "wake": "none",
-  "state": "waiting",
+  "state": "blocked",
   "waiting_on": [
+    {
+      "what": "a way to tell conductor.c the pack is pushed (send_message denied by the hook, R4)",
+      "who": "Dinis",
+      "since": "2026-11-29T10:45Z"
+    },
     {
       "what": "the film lead's questions, in batches",
       "who": "c.productions-abp, through conductor.c",
@@ -41,6 +46,11 @@
       "since": "2026-11-29T10:40Z"
     }
   ],
-  "updated": "2026-11-29T10:40Z",
-  "read_next": ["now.md", "role.md", "restart.md", "evidence/abp-film.md"]
+  "updated": "2026-11-29T10:46Z",
+  "read_next": [
+    "now.md",
+    "role.md",
+    "restart.md",
+    "evidence/abp-film.md"
+  ]
 }

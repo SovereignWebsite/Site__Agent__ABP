@@ -1,0 +1,106 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "c-abp-sovereignwebsite",
+ "run": "2026-11-29T10-38-56Z",
+ "started": "2026-11-29T10:38:56.744Z",
+ "ended": "2026-11-29T10:39:21.380Z",
+ "line": "c.abp: pack pushed (1f9af65); send_message to conductor.c denied by R4, recorded",
+ "policy": {
+  "version": "0.2.0",
+  "sha256": "397158ae5dd3f57e"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [],
+ "session_events": [],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 4,
+  "by_kind": {
+   "shell": 3,
+   "session": 1
+  }
+ },
+ "policies_executed": {
+  "R4": 1
+ },
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R12"
+ ],
+ "mandate": {
+  "actions": 3,
+  "commits": [
+   {
+    "sha": "1f9af65",
+    "subject": "c-abp-sovereignwebsite: area for c.abp and the evidence pack for the ABP film",
+    "files": 7
+   }
+  ]
+ },
+ "reach": {
+  "attempts": 1,
+  "blocked": 1,
+  "observed": 0,
+  "denied": [
+   {
+    "t": "2026-11-29T10:39:13.390Z",
+    "tool": "mcp__claude-code-remote__send_message",
+    "rule": "R4",
+    "kind": "session",
+    "target_chars": 0,
+    "target_sha256": "b5a81ebb7cab308d"
+   }
+  ]
+ },
+ "breaches": [
+  {
+   "kind": "write-outside-grant",
+   "what": "1f9af65 wrote site/factory/dinis-cruz/account-c/agent.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "1f9af65 wrote site/factory/dinis-cruz/account-c/evidence/abp-film.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "1f9af65 wrote site/factory/dinis-cruz/account-c/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "1f9af65 wrote site/factory/dinis-cruz/account-c/restart.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "1f9af65 wrote site/factory/dinis-cruz/account-c/role.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "1f9af65 wrote site/factory/index.json",
+   "rule": "R6"
+  }
+ ],
+ "counts": {
+  "requests": 0,
+  "tool_calls": 4,
+  "in_mandate": 3,
+  "out_of_mandate": 1,
+  "attempts": 1,
+  "breaches": 6
+ }
+}
