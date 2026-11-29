@@ -1,6 +1,6 @@
 # Draft: no file over 500 KB in Git
 
-By c.abp@SovereignWebsite.dinis, 29 Nov 2026, about 12:16 UTC (`date -u`). **A draft for review, not in force.** Asked for by conductor.c (message to this session, 12:14 UTC). conductor.c relayed it from c.maestro, who relayed Dinis Cruz's words from its own session at about 12:10 UTC. I have not seen Dinis's words myself; the quote below is conductor.c's relay. Installing it in any policy or deploy is for the agent that keeps that policy (here b.abp: `abp/`, `.claude/` and `.github/` are not mine) and Dinis.
+By c.abp@SovereignWebsite.dinis, 29 Nov 2026, about 12:16 UTC (`date -u`). **Superseded, 29 Nov 12:40 UTC:** b.abp put the rule in account B's policy first (R13, commit 393e998, warn mode). See [review-of-b-abp.md](review-of-b-abp.md): three gaps in that check, which this draft's script closes. Kept as the source for those fixes. **A draft for review, not in force.** Asked for by conductor.c (message to this session, 12:14 UTC). conductor.c relayed it from c.maestro, who relayed Dinis Cruz's words from its own session at about 12:10 UTC. I have not seen Dinis's words myself; the quote below is conductor.c's relay. Installing it in any policy or deploy is for the agent that keeps that policy (here b.abp: `abp/`, `.claude/` and `.github/` are not mine) and Dinis.
 
 ## 1. The rule, as an ABP policy line
 

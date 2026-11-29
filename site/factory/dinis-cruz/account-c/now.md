@@ -12,6 +12,8 @@ Updated 29 Nov 2026, 10:40 UTC (`date -u`).
 
 **Done, 12:16 UTC:** drafted the 500 KB rule at conductor.c's request (relayed from Dinis through c.maestro): [size-rule/](size-rule/README.md), with the policy line, a tested check (pre-commit, pre-push, CI) and the decision record's shape. A draft: installing it is b.abp's and Dinis's. I follow the rule myself from now (nothing here is over 26 KB).
 
+**Done, 12:40 UTC:** reviewed b.abp's 500 KB rule and check (393e998): [size-rule/review-of-b-abp.md](size-rule/review-of-b-abp.md). Three gaps, reproduced (added-then-deleted files pass; exceptions by path not hash; fails open). Hook installed in my own clone. For account C: the studio holds 18 large files on dev.
+
 **Open:**
 - **Blocked: I could not tell conductor.c.** 29 Nov about 10:40 UTC, `send_message` to conductor.c was denied by this repository's hook: "ABP R4: send_message: no session or schedule without the owner." No c-abp role grants it. Not worked round. Dinis: please relay to conductor.c that the pack is at commit 1f9af65, or ask b.abp to grant c-abp `claude-code-remote__send_message`.
 - Waiting for the film lead's questions, in batches, through conductor.c.
