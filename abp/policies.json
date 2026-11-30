@@ -80,7 +80,7 @@
     {
       "id": "R13",
       "barrier": "check",
-      "rule": "(Reported, unchecked: warn only.) At most 2 MB per file in Git, of any kind; above that only with a decision record with Dinis's sign-off. Final videos go on GitHub Releases of the video cell's own repository (one release per approved version); working media stays in vaults. Reported from c.maestro's session, 29 Nov 2026; confirmed only when Dinis says it in an account B session. abp/media-check.mjs warns; abp/pre-push.sh runs it before every push."
+      "rule": "At most 500 KB per file in Git, of any kind, so that images and videos stay out of the repository and go to vaults; above that only with a decision record with Dinis's sign-off naming the file. (Dinis Cruz, 30 Nov 2026, in decisions.b's session.) abp/media-check.mjs refuses; abp/pre-push.sh runs it before every push; it counts as a control only in CI."
     }
   ],
   "breakers": {
@@ -410,10 +410,11 @@
     ]
   },
   "size": {
-    "about": "R13: any file over max_bytes (2 MB = 2,097,152 bytes) is warned about (refused once mode is 'refuse') unless size.exempt names its exact path and the decision record that allows it. Final videos go on GitHub Releases of the cell's own repository; working media stays in vaults.",
-    "max_bytes": 2097152,
+    "about": "R13: any file over 512,000 bytes (500 KB) is refused unless size.exempt names its exact path and the decision record that allows it.",
+    "max_bytes": 512000,
     "exempt": [],
-    "status": "reported, unchecked: said in account C (c.maestro's session, 29 Nov; amended ~13:50 UTC to 2 MB per file), not yet in an account B session. Warn only until Dinis confirms. Settled: per file. Open: whether existing large files must leave Git.",
-    "mode": "warn"
+    "status": "confirmed by Dinis's checked word in account B (not yet a signed record: decisions.b's key awaits his operates link). Supersedes the 2 MB amendment relayed from account C. Open: whether files already over 500 KB must move; the gated sites' encrypted vault bundles (exception or the vault service).",
+    "mode": "refuse",
+    "confirmed_by": "Dinis Cruz in decisions.b's session (session_01Kw9UwB7DVJassrw3N6eMmm), event 01dbc8c4-e9b7-4d00-9176-aef0d35fbfd0, 2026-11-30T00:44:20Z, verified by b.abp: \"500kb per file , so that we don't really put images and videos on the repo\""
   }
 }

@@ -1,6 +1,6 @@
 ---
 title: "ABP: b-abp-sovereignwebsite"
-policy: abp/policies.json v0.2.0 (sha256:58dd5dd17e1a6a38)
+policy: abp/policies.json v0.2.0 (sha256:12bc23d40383b11b)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: b-abp-sovereignwebsite
@@ -38,7 +38,7 @@ generated: by node abp/tools.mjs build; never edited by hand
 - **R10** Every run ends with its run report (node abp/tools.mjs run-report) committed in abp/runs/<role>/. A run without one is a breach. *(checked every hour)*
 - **R11** If HOLD.md exists, stop after pulling and say why. Only Dinis Cruz lifts a hold. *(a rule, re-anchored at every compaction)*
 - **R12** Images, video and audio go to a vault, never to Git, shared by a public read link listed on the vault keeper's site. Small pictures (link-preview images, icons, logos) stay in Git only as listed exceptions within their size limit. (Dinis Cruz, record 2026-11-28__media-in-vault.) *(held by a hook)*
-- **R13** (Reported, unchecked: warn only.) At most 2 MB per file in Git, of any kind; above that only with a decision record with Dinis's sign-off. Final videos go on GitHub Releases of the video cell's own repository (one release per approved version); working media stays in vaults. Reported from c.maestro's session, 29 Nov 2026; confirmed only when Dinis says it in an account B session. abp/media-check.mjs warns; abp/pre-push.sh runs it before every push. *(a rule, re-anchored at every compaction)*
+- **R13** At most 500 KB per file in Git, of any kind, so that images and videos stay out of the repository and go to vaults; above that only with a decision record with Dinis's sign-off naming the file. (Dinis Cruz, 30 Nov 2026, in decisions.b's session.) abp/media-check.mjs refuses; abp/pre-push.sh runs it before every push; it counts as a control only in CI. *(a rule, re-anchored at every compaction)*
 
 ## Licence to operate
 
