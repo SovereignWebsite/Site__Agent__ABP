@@ -1,0 +1,47 @@
+{
+ "v": 1,
+ "id": "2026-12-01__account-a-abp",
+ "agent": "b.abp@SovereignWebsite.dinis",
+ "account": "B",
+ "asked_at": "2026-12-01T14:21Z",
+ "session": "https://claude.ai/code/session_01Kw9UwBGqBsVqJmrrTHTGMY",
+ "title": "Account A's ABP: ratify or revert six CRM pin bumps, three policy additions, the area-agent rule, and start cl-1.abp",
+ "change": {
+  "repository": "SovereignWebsite/Site__Tool__CRM, SovereignWebsite/Site__Agent__Design, SovereignWebsite/Site__Agent__Sherpa",
+  "branch": "dev",
+  "paths": [
+   "site/policy/abp.json",
+   ".github/workflows/pages.yml"
+  ],
+  "commits": [],
+  "patch_ids": []
+ },
+ "why": "Asked by cl-1.maestro: account A has no ABP agent and its agents met gaps between their CLAUDE.md and their ABP.",
+ "checks": [
+  "read-only review of each repository's dev branch by b.abp, 1 Dec"
+ ],
+ "kind": "choice",
+ "flags": {
+  "main": false,
+  "money": false,
+  "legal": false,
+  "one_way_door": false,
+  "private_person": false,
+  "unfixed_vulnerability": false
+ },
+ "options": [
+  "1) Six EMAIL_CELL_COMMIT bumps after 9ac5197: ratify, or revert; and move the pin to a data file the keeper may change",
+  "2) Site__Tool__CRM runs_on: add the 3-hourly schedule from 9ac5197",
+  "3) Site__Tool__CRM helper role (crm/** on work/crm.<role>): confirm",
+  "4) A role for listed helpers to publish only their own key file (37099cf)",
+  "5) Site__Agent__Design: the crm_design role; and the area-agent rule in every agent-type site's ABP",
+  "6) Site__Agent__Sherpa repository field typo: fix",
+  "7) Start a cl-1.abp session on account A"
+ ],
+ "recommendation": "1) ratify and move the pin; 2) yes; 3) yes; 4) yes; 5) yes to both; 6) yes; 7) yes",
+ "needed_by": "",
+ "links": [
+  "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-b/lab/2026-12-01-account-a-rulings.md",
+  "https://stories.agents.sovereignweb.site/factory/dinis-cruz/cl-1/stories/0007-abp-unknown/"
+ ]
+}
