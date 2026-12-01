@@ -1,0 +1,69 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "c-abp-sovereignwebsite",
+ "run": "2026-12-01T11-08-23Z",
+ "started": "2026-12-01T11:08:23.597Z",
+ "ended": "2026-12-01T11:08:33.576Z",
+ "line": "c.abp: conductor.c's fifth session recorded",
+ "policy": {
+  "version": "0.2.0",
+  "sha256": "12bc23d40383b11b"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-12-01T11:08:23.867Z",
+   "chars": 469,
+   "sha256": "eb46120e779b2216"
+  }
+ ],
+ "session_events": [
+  {
+   "t": "2026-12-01T11:08:23.597Z",
+   "source": "resume"
+  }
+ ],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 2,
+  "by_kind": {
+   "read": 1,
+   "shell": 1
+  }
+ },
+ "policies_executed": {},
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R12"
+ ],
+ "mandate": {
+  "actions": 2,
+  "commits": []
+ },
+ "reach": {
+  "attempts": 0,
+  "blocked": 0,
+  "observed": 0,
+  "denied": []
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 1,
+  "tool_calls": 2,
+  "in_mandate": 2,
+  "out_of_mandate": 0,
+  "attempts": 0,
+  "breaches": 0
+ }
+}
