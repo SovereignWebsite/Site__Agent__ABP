@@ -1,0 +1,14 @@
+{
+  "agent": "cl-8.abp@dinis",
+  "about": "What this agent's session needs, so a successor or a maestro can set it up without asking.",
+  "repositories": [
+    { "repo": "SovereignWebsite/Site__Agent__ABP", "branch": "dev", "access": "push", "how": "attached at session creation" },
+    { "repo": "SovereignWebsite/Site__Agent__Decisions", "branch": "dev", "access": "read", "how": "public git clone into the scratchpad, not attached" }
+  ],
+  "tools": ["sgit-ai 0.27.0 (tools/setup-signing.sh installs it)", "ssh-keygen", "node", "python3"],
+  "key": "site/keys/cl-8.abp.json, a session key made by tools/setup-signing.sh",
+  "connectors": "none (R3)",
+  "schedules": "none",
+  "hosts": ["github.com", "raw.githubusercontent.com"],
+  "checks": "bash tools/check.sh before every push"
+}

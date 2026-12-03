@@ -19,6 +19,11 @@
           "account": "account-d",
           "agent": "cl-4.abp@dinis",
           "agent_json": "factory/dinis-cruz/account-d/agent.json"
+        },
+        {
+          "account": "cl-8",
+          "agent": "cl-8.abp@dinis",
+          "agent_json": "factory/dinis-cruz/cl-8/agent.json"
         }
       ]
     }

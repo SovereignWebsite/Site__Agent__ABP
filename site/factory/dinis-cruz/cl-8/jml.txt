@@ -1,0 +1,21 @@
+agent.jml/1 joiner: cl-8.abp@dinis (cl-8), 2026-12-03T15:55Z
+
+done     public  identity     name              Name as signed  (session title not checked from inside the session)
+done     public  identity     session           Session  (first session of cl-8.abp; no predecessor)
+done     public  identity     key-published     Own signing key published  (published alone in its own first commit)
+done     public  identity     signing-verified  My commit verifies against that key alone  (re-run by verify.mjs --repo)
+done     public  identity     area              Area files and index  (agent.json, now.md, role.md, restart.md, setup.json, jml.json, jml.txt, answers/; listed in site/factory/index.json)
+done     public  mandate      instructs         Who instructs
+partial  session mandate      mandate           Mandate  (a relay; I have not read Dinis's words at their source, nor verified the record's .sig)
+done     public  mandate      reports-to        Reports to
+done     public  mandate      role              What I do and never do
+done     public  policy       abp               ABPs in force
+partial  session policy       grant             My grant in the ABP  (no cl-8-abp role in abp/policies.json (roles: a-abp, b-abp). Writes logged, not blocked)
+done     public  policy       claude-md         CLAUDE.md read
+done     public  policy       hold              No hold
+done     public  repositories repos             Repositories
+partial  session access       connectors        Connectors  (granted: none. Used: none)
+done     session access       secrets           Secrets held (names only)  (never printed or read into the conversation)
+n/a      session access       vaults            Vaults
+n/a      public  access       schedules         Schedules
+n/a      session access       sessions          Can start or archive sessions  (not a maestro or conductor)

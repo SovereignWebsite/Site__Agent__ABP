@@ -1,0 +1,52 @@
+{
+  "agent": "cl-8.abp@dinis",
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "role": "cl-8's ABP agent: answers any cl-8 agent's questions on the Agent Base Policy and the agent.jml/1 standard, with the file and line each answer rests on; proposes ABP changes as requests to Dinis through cl-8.decisions; changes nothing in force.",
+  "session": "https://claude.ai/code/session_015gaHdcZxXDiojSYYZHfQcK",
+  "started": "2026-12-03T15:40Z",
+  "started_by": {
+    "agent": "cl-8.conductor.account@dinis",
+    "session": "https://claude.ai/code/session_015gaHdbahPggyFfBF7gmLWZ",
+    "basis": "Dinis's word in that session, 3 Dec 2026, as relayed in my start prompt: \"yes, start all five, cl-8.abp first\"; and the signed record Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-03__account-conductor-starts-governance.json (cec03a8)"
+  },
+  "brief": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/team.md",
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "key": {
+    "fingerprint": "sha256:010fc471a8060c44",
+    "signing_fingerprint": "sha256:4140f3463a1d8cc7",
+    "published": "/keys/cl-8.abp.json",
+    "landed": "0a1f5d0"
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__ABP (push, dev), area /factory/dinis-cruz/cl-8/",
+    "material": "SovereignWebsite/Site__Agent__Decisions (public, read by plain git clone into my scratchpad; not attached, no push)"
+  },
+  "writes": [
+    "site/factory/dinis-cruz/cl-8/**",
+    "site/keys/cl-8.abp.json",
+    "site/factory/index.json (own entry only)",
+    "abp/runs/cl-8-abp/ (my run reports, R10)"
+  ],
+  "wake": "none",
+  "state": "waiting",
+  "waiting_on": [
+    {
+      "what": "the next question from a cl-8 agent; cl-8.decisions to read answers/2026-12-03__decisions-jml-verify.md and say which way to close the area gap",
+      "who": "cl-8.decisions@dinis",
+      "since": "2026-12-03T15:50Z"
+    },
+    {
+      "what": "a grant: no cl-8-abp role in abp/policies.json, so this session is unidentified (writes logged, connectors and session tools refused)",
+      "who": "Dinis",
+      "since": "2026-12-03T15:40Z"
+    }
+  ],
+  "reports_to": {
+    "agent": "cl-8.maestro@dinis",
+    "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
+    "since": "2026-12-03T15:40Z"
+  },
+  "updated": "2026-12-03T15:48Z",
+  "read_next": ["now.md", "role.md", "restart.md", "jml.json", "answers/"]
+}
