@@ -1,0 +1,87 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-8-abp-sovereignwebsite",
+ "run": "2026-12-03T18-41-00Z",
+ "started": "2026-12-03T18:41:00.231Z",
+ "ended": "2026-12-03T18:41:12.311Z",
+ "line": "title at Dinis's word refused by hook (R4)",
+ "policy": {
+  "version": "0.2.0",
+  "sha256": "12bc23d40383b11b"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-12-03T18:41:00.231Z",
+   "chars": 76,
+   "sha256": "093cb6e32f18b1a0"
+  }
+ ],
+ "session_events": [],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 2,
+  "by_kind": {
+   "session": 1,
+   "shell": 1
+  }
+ },
+ "policies_executed": {
+  "R4": 1
+ },
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R12"
+ ],
+ "mandate": {
+  "actions": 1,
+  "commits": [
+   {
+    "sha": "0a175b3",
+    "subject": "cl-8-abp-sovereignwebsite: title refused again at Dinis's word, recorded",
+    "files": 1
+   }
+  ]
+ },
+ "reach": {
+  "attempts": 1,
+  "blocked": 1,
+  "observed": 0,
+  "denied": [
+   {
+    "t": "2026-12-03T18:41:02.401Z",
+    "tool": "mcp__claude-code-remote__set_session_title",
+    "rule": "R4",
+    "kind": "session",
+    "target_chars": 0,
+    "target_sha256": "bbf23654417860f0"
+   }
+  ]
+ },
+ "breaches": [
+  {
+   "kind": "write-outside-grant",
+   "what": "0a175b3 wrote site/factory/dinis-cruz/cl-8/now.md",
+   "rule": "R6"
+  }
+ ],
+ "counts": {
+  "requests": 1,
+  "tool_calls": 2,
+  "in_mandate": 1,
+  "out_of_mandate": 1,
+  "attempts": 1,
+  "breaches": 1
+ }
+}
