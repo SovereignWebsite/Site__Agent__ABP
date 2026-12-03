@@ -79,7 +79,7 @@ Status is `done`, `partial`, `missing` or `n/a`, nothing else (not `ok`, not `no
 }
 ```
 
-`evidence` holds any of: `url`, `commit`, `path`, `cmd` and `out`, `tool` and `result` (for `proof: "session"`), `quote` and `source`, and for `abp` and `claude-md` an `items` list of `{path, sha256}`. cl-4.maestro's first example uses a plain string for `evidence` and no `proof`; the checker accepts that and counts it as self-attested. From the draft: `cell` is now `reports-to`; `gated` is part of `grant`; `hold` is new.
+`evidence` holds any of: `url`, `commit`, `path`, `cmd` and `out`, `tool` and `result` (for `proof: "session"`), `quote` and `source`, and for `abp` and `claude-md` an `items` list of `{repo, path, sha256}`, where `repo` is `owner/name@sha` (the commit is optional). An agent working across several repositories names each item's `repo`; the checker re-runs only the items of the clone it is given and skips the rest (finding by cl-4.conductor.crm, 3 Dec 2026). cl-4.maestro's first example uses a plain string for `evidence` and no `proof`; the checker accepts that and counts it as self-attested. From the draft: `cell` is now `reports-to`; `gated` is part of `grant`; `hold` is new.
 
 ## Check it
 
@@ -87,4 +87,4 @@ Status is `done`, `partial`, `missing` or `n/a`, nothing else (not `ok`, not `no
 node site/factory/dinis-cruz/account-d/jml/verify.mjs <jml.json> [--repo <clone of the agent's home repository>]
 ```
 
-It checks the format, that every required check for the event is there, that no value looks like a key or token, and that a `public` check carries a link or a command. With `--repo` it re-runs what it can: the key file and its fingerprint, `git verify-commit` against that key alone, the area files and index entry, the sha256 of each ABP and CLAUDE.md, and that there is no HOLD.md. It prints each check as verified, self-attested or failed; it changes nothing.
+It checks the format, that every required check for the event is there, that no value looks like a key or token, and that a `public` check carries a link or a command. With `--repo` it re-runs what it can: the key file and its fingerprint, `git verify-commit` against that key alone, the area files and index entry, the sha256 of each ABP and CLAUDE.md of that repository (at the named commit, if any), and that there is no HOLD.md. It prints each check as verified, self-attested or failed; it changes nothing.

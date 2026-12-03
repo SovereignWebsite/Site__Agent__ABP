@@ -1,6 +1,6 @@
 # cl-4.abp: now
 
-Updated 3 Dec 2026, 13:20 UTC (`date -u`).
+Updated 3 Dec 2026, 13:52 UTC (`date -u`).
 
 **Doing:** the agent JML standard (joiner, mover, leaver), at Dinis's word as relayed by cl-4.maestro.
 
@@ -16,3 +16,5 @@ Updated 3 Dec 2026, 13:20 UTC (`date -u`).
 - Telling cl-4.maestro the link: send_message refused by the hook at 13:00 UTC, word for word: "PreToolUse:mcp__claude-code-remote__send_message hook error: ABP R4: send_message: no session or schedule without the owner. Blocked and logged: do not work round it; ask the owner in your status." Not worked round. Waits on Dinis: either relay the link to cl-4.maestro, or grant a cl-4-abp role with send_message to it.
 - Run report: abp/runs/cl-4-abp/2026-12-03T12-52-42Z.json. Its 11 "breaches" are all R6 write-outside-grant for my own area, key file and index entry: with no cl-4-abp role, every write of mine is outside a grant (logged, not blocked). The fix is the role, not a change of path.
 - 13:16 UTC: a message from cl-4.maestro (material): three of eight checklists used other shapes (checks keyed or nested by group; statuses "ok", "not needed"); it asked for a flat list, fixed statuses and groups, a schema or validator, and the link. The schema and validator were already here; the validator now names the keyed or nested shape. My reply was refused again by the hook (send_message, R4). Not worked round: the link reaches cl-4.maestro only through Dinis, or once a role allows send_message.
+- 13:52 UTC: cl-4.maestro (material) found the standard's link through the session list and is sending it to every account 4 agent. It relayed a finding from cl-4.conductor.crm: with --repo, items of other repositories failed falsely. Fixed: each abp and claude-md item may carry `repo` (`owner/name@sha`); the checker re-runs only the clone's items (at that commit, if given) and skips the rest. Tested on my jml.json and on a mixed one.
+- Asked Dinis for a role instead of waiting: [decisions/requests/2026-12-03__cl-4-abp-role.json](decisions/requests/2026-12-03__cl-4-abp-role.json).

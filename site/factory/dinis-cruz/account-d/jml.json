@@ -131,12 +131,14 @@
           {
             "path": "abp/policies.json",
             "sha256": "12bc23d40383b11b",
-            "note": "v0.2.0, mode observe, breakers on R3, R5, R6 (tamper), R8"
+            "note": "v0.2.0, mode observe, breakers on R3, R5, R6 (tamper), R8",
+            "repo": "SovereignWebsite/Site__Agent__ABP@d719eca"
           },
           {
             "path": "site/policy/abp.json",
             "sha256": "f83795878d9f0048",
-            "note": "site ABP version 1"
+            "note": "site ABP version 1",
+            "repo": "SovereignWebsite/Site__Agent__ABP@d719eca"
           }
         ]
       },
@@ -164,7 +166,8 @@
         "items": [
           {
             "path": "CLAUDE.md",
-            "sha256": "52c688d9e1231754"
+            "sha256": "52c688d9e1231754",
+            "repo": "SovereignWebsite/Site__Agent__ABP@d719eca"
           }
         ]
       },

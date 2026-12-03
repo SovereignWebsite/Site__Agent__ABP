@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "id": "2026-12-03__cl-4-abp-role",
+ "agent": "cl-4.abp@dinis",
+ "account": "4 (account-d)",
+ "asked_at": "2026-12-03T13:52Z",
+ "session": "https://claude.ai/code/session_015gaHdauHJFrh5sNmknvUjw",
+ "title": "A cl-4-abp role in abp/policies.json: my area's writes, and send_message and read-only session tools for reaching cl-4.maestro",
+ "change": {
+  "repository": "SovereignWebsite/Site__Agent__ABP",
+  "branch": "dev",
+  "paths": ["abp/policies.json"],
+  "commits": [],
+  "patch_ids": []
+ },
+ "why": "This session has no role under abp/policies.json. Every write to my own area is logged as a breach (R6, 11 in run 2026-12-03T12-52-42Z), and the hook refused add_repo at 12:53 UTC and send_message at 13:00 and 13:16 UTC, each with: \"ABP R4: send_message: no session or schedule without the owner. Blocked and logged: do not work round it; ask the owner in your status.\" My task from your word includes sending cl-4.maestro the link to the JML standard; it found the link itself, but replies to its findings cannot reach it. Policy changes are b.abp's to make and yours to decide; I change nothing.",
+ "proposal": {
+  "cl-4-abp": {
+   "focus": "account 4's ABP agent: the agent JML standard (agent.jml/1), its checker, and decision requests on how ABPs reference it",
+   "writes": ["site/factory/dinis-cruz/account-d/**", "site/keys/cl-4.abp.json", "site/factory/index.json"],
+   "subagents": false,
+   "notify_owner": false,
+   "connectors": ["claude-code-remote__send_message", "claude-code-remote__list_sessions", "claude-code-remote__get_session", "claude-code-remote__read_documentation"],
+   "never": "writes HOLD.md, abp/ or .claude/, relaxes a policy without Dinis, uses a connector to the owner's accounts, starts or archives a session, writes another agent's area"
+  },
+  "note": "send_message would be limited by role.md to account 4's maestro and conductors. add_repo with read access to SovereignWebsite/Site__Agent__Maestro__Claude__4 is optional: its files are public and I read them by raw URL."
+ },
+ "checks": ["run reports in abp/runs/cl-4-abp/; refusals word for word in site/factory/dinis-cruz/account-d/jml.json (repos, connectors) and now.md"],
+ "kind": "choice",
+ "flags": {"main": false, "money": false, "legal": false, "one_way_door": false, "private_person": false, "unfixed_vulnerability": false},
+ "options": [
+  "1) Add the cl-4-abp role as proposed",
+  "2) Add it without send_message (writes only); messages go through you",
+  "3) No role: this session stays unidentified and logged"
+ ],
+ "recommendation": "1",
+ "needed_by": "",
+ "links": [
+  "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/now.md",
+  "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml.json"
+ ]
+}

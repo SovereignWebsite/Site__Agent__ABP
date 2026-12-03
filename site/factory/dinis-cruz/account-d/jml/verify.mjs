@@ -51,7 +51,6 @@ for (const c of checks) {
 if (repo) {
   const git = (...a) => execFileSync('git', ['-C', repo, ...a], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
   const pathOf = (e) => e.path || (e.url || '').match(/\/blob\/[^/]+\/(.+)$/)?.[1] || (e.text || '').match(/\/blob\/[^/]+\/(.+)$/)?.[1];
-  const sha = (p) => createHash('sha256').update(readFileSync(join(repo, p))).digest('hex');
   const kc = byId['key-published'];
   let key = null;
   if (kc) {
@@ -78,11 +77,19 @@ if (repo) {
     if (p && !miss.length && idx) say('area', 'verified', `${p}: four files; listed in site/factory/index.json`);
     else say('area', 'failed', `${p || 'no path'}: ${miss.length ? 'missing ' + miss.join(', ') : ''}${idx ? '' : ' not in site/factory/index.json'}`);
   }
+  // Each item may name its repository and commit: "repo": "owner/name@sha". An item of another repository is skipped, not failed.
+  let clone = '';
+  try { clone = git('remote', 'get-url', 'origin').trim().replace(/^.*github\.com[/:]/, '').replace(/\.git$/, '').toLowerCase(); } catch {}
   for (const id of ['abp', 'claude-md']) {
     for (const it of (byId[id] && ev(byId[id]).items) || []) {
-      if (!it.path || !it.sha256 || !existsSync(join(repo, it.path))) { say(id, 'not re-run', `${it.path || '?'}: not in this clone`); continue; }
-      const h = sha(it.path);
-      say(id, h.startsWith(it.sha256.replace(/^sha256:/, '')) ? 'verified' : 'failed', `${it.path}: sha256 ${h.slice(0, 16)}, checklist ${it.sha256}`);
+      const [name, at] = String(it.repo || '').split('@');
+      if (name && clone && name.toLowerCase() !== clone) { say(id, 'not re-run', `${it.path}: in ${name}, this clone is ${clone}`); continue; }
+      if (!it.path || !it.sha256) { say(id, 'failed', `${it.path || '?'}: an item needs path and sha256`); continue; }
+      let body;
+      try { body = at ? execFileSync('git', ['-C', repo, 'show', `${at}:${it.path}`], { stdio: ['ignore', 'pipe', 'pipe'] }) : existsSync(join(repo, it.path)) ? readFileSync(join(repo, it.path)) : null; } catch { body = null; }
+      if (!body) { say(id, 'not re-run', `${it.path}${at ? '@' + at : ''}: not in this clone`); continue; }
+      const h = createHash('sha256').update(body).digest('hex');
+      say(id, h.startsWith(it.sha256.replace(/^sha256:/, '')) ? 'verified' : 'failed', `${it.path}${at ? '@' + at : ''}: sha256 ${h.slice(0, 16)}, checklist ${it.sha256}`);
     }
   }
   if (byId.hold) say('hold', existsSync(join(repo, 'HOLD.md')) ? 'failed' : 'verified', existsSync(join(repo, 'HOLD.md')) ? 'HOLD.md exists: the agent must stop' : 'no HOLD.md');

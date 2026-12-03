@@ -35,8 +35,8 @@
       "since": "2026-12-03T12:55Z"
     },
     {
-      "what": "a cl-4-abp role in abp/policies.json (this session is unidentified: no grant, so send_message and add_repo are refused by the hook)",
-      "who": "b.abp, who keeps the policy, and Dinis",
+      "what": "Dinis's decision on decisions/requests/2026-12-03__cl-4-abp-role.json (a cl-4-abp role; this session is unidentified, so send_message and add_repo are refused by the hook)",
+      "who": "Dinis (b.abp keeps the policy)",
       "since": "2026-12-03T12:55Z"
     }
   ],
@@ -45,6 +45,12 @@
     "session": "https://claude.ai/code/session_015gaHdaUZWyhvN7nQ4fEmMo",
     "since": "2026-12-03T12:52Z"
   },
-  "updated": "2026-12-03T12:55Z",
-  "read_next": ["now.md", "role.md", "restart.md", "jml/README.md", "jml.json"]
+  "updated": "2026-12-03T13:52Z",
+  "read_next": [
+    "now.md",
+    "role.md",
+    "restart.md",
+    "jml/README.md",
+    "jml.json"
+  ]
 }
