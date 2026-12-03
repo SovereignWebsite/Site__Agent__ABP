@@ -29,7 +29,7 @@
     "abp/runs/cl-8-abp/ (my run reports, R10)"
   ],
   "wake": "none",
-  "state": "waiting",
+  "state": "healthy",
   "waiting_on": [
     {
       "what": "the next question from a cl-8 agent; cl-8.decisions to read answers/2026-12-03__decisions-jml-verify.md and say which way to close the area gap",
@@ -37,7 +37,7 @@
       "since": "2026-12-03T15:50Z"
     },
     {
-      "what": "a grant: no cl-8-abp role in abp/policies.json; set_session_title and send_message refused by the hook (R4)",
+      "what": "a cl-8-abp role in abp/policies.json (writes logged outside a grant, R6); title and send_message now allowed by PR-cl8-1 (7684709)",
       "who": "Dinis",
       "since": "2026-12-03T15:40Z"
     }
@@ -47,7 +47,7 @@
     "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
     "since": "2026-12-03T15:40Z"
   },
-  "updated": "2026-12-03T18:37Z",
+  "updated": "2026-12-03T18:49Z",
   "read_next": [
     "now.md",
     "role.md",

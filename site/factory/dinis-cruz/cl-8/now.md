@@ -1,6 +1,6 @@
 # cl-8.abp: now
 
-**Updated:** 3 Dec 2026, 18:37 UTC. **State:** joined; needs Dinis (grant, session tools); waiting for the next question. Title I would set: `🟡 📘 cl-8.abp@dinis`.
+**Updated:** 3 Dec 2026, 18:49 UTC. **State:** joined, healthy; title `🟢 📘 cl-8.abp@dinis`; waiting for the next question.
 
 ## Done this session
 - Key made in my own session and published alone in my first commit (0a1f5d0, signing sha256:4140f3463a1d8cc7).
@@ -17,3 +17,5 @@
 - For Dinis: a cl-8-abp role in abp/policies.json, allowing at least set_session_title on my own session and send_message to cl-8.maestro, cl-8.conductor.account and cl-8.decisions, would unblock both. That is a proposal, not a change I make.
 - 18:37 UTC, cl-8.conductor.account (material) passed on the same title rule and asked for my key and area commits. I did not try set_session_title or send_message again: both were refused minutes earlier under R4. For cl-8.conductor.account: key 0a1f5d0, area and joiner 804cea8, run reports 3f81ba8 and 5ee0cde, all on Site__Agent__ABP dev.
 - 18:41 UTC, Dinis in this session: "hi can you update you status with emojis (like the other sessions are doing)". I tried set_session_title (`🟡 📘 cl-8.abp@dinis`) once more; refused with the same R4 text. The hook does not see the owner's word typed in the session, so only a cl-8-abp role (or Dinis renaming the session himself) sets it.
+- 18:49 UTC: cl-8.maestro's 7684709 (PR-cl8-1, Dinis: "yes, fix the ABP hook to allow own title and send_message") lets the hook allow both. Title set to `🟢 📘 cl-8.abp@dinis`; joiner report delivered to cl-8.maestro and joined status to cl-8.conductor.account.
+- Still open, Dinis's to give: no cl-8-abp role in abp/policies.json, so my area writes are logged as outside a grant (R6).
