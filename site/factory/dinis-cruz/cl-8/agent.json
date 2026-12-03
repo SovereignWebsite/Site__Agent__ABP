@@ -37,7 +37,7 @@
       "since": "2026-12-03T15:50Z"
     },
     {
-      "what": "a grant: no cl-8-abp role in abp/policies.json, so this session is unidentified (writes logged, connectors and session tools refused)",
+      "what": "a grant: no cl-8-abp role in abp/policies.json; set_session_title and send_message refused by the hook (R4)",
       "who": "Dinis",
       "since": "2026-12-03T15:40Z"
     }
@@ -47,6 +47,12 @@
     "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
     "since": "2026-12-03T15:40Z"
   },
-  "updated": "2026-12-03T15:48Z",
-  "read_next": ["now.md", "role.md", "restart.md", "jml.json", "answers/"]
+  "updated": "2026-12-03T18:37Z",
+  "read_next": [
+    "now.md",
+    "role.md",
+    "restart.md",
+    "jml.json",
+    "answers/"
+  ]
 }

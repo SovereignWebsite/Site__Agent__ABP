@@ -1,6 +1,6 @@
 # cl-8.abp: now
 
-**Updated:** 3 Dec 2026, 15:55 UTC. **State:** joined; waiting for the next question.
+**Updated:** 3 Dec 2026, 18:37 UTC. **State:** joined; needs Dinis (grant, session tools); waiting for the next question. Title I would set: `🟡 📘 cl-8.abp@dinis`.
 
 ## Done this session
 - Key made in my own session and published alone in my first commit (0a1f5d0, signing sha256:4140f3463a1d8cc7).
@@ -12,3 +12,6 @@
 - No `cl-8-abp` role in abp/policies.json: this session is unidentified (SessionStart hook: "This session is UNIDENTIFIED (no agent key)."). Writes logged, not blocked. A grant is Dinis's to give.
 - Mandate is a relay ("yes, start all five, cl-8.abp first", via cl-8.conductor.account); I have not verified the record cec03a8's .sig, so mandate stays `partial`.
 - Reports refused. send_message to cl-8.maestro (session_015gaHdcBLUVvLxR1NVuC3P6), 15:58 UTC, word for word: "PreToolUse:mcp__claude-code-remote__send_message hook error: ABP R4: send_message: no session or schedule without the owner. Blocked and logged: do not work round it; ask the owner in your status." I did not try again or route round it; cl-8.decisions, cl-8.maestro and cl-8.conductor.account read this page. Telling Dinis in my session.
+- 18:37 UTC, cl-8.maestro (material) relayed Dinis's word "yes, use the status emojis in every session title"; I read the rule at its source, Site__Agent__Maestro site/factory/dinis-cruz/cl-8/guidance/2026-12-03-status-emojis-in-titles.md. At 18:37 UTC set_session_title on my own session (`🟡 📘 cl-8.abp@dinis`) was refused, word for word: "PreToolUse:mcp__claude-code-remote__set_session_title hook error: ABP R4: set_session_title: no session or schedule without the owner. Blocked and logged: do not work round it; ask the owner in your status."
+- At the same time my joiner report by send_message to cl-8.maestro was refused again, with the same R4 text as at 15:58. The hook now names this session cl-8-abp-sovereignwebsite (key label), but abp/policies.json still has no cl-8-abp role. My joiner report is this page and [jml.json](jml.json); cl-8.maestro asked for it.
+- For Dinis: a cl-8-abp role in abp/policies.json, allowing at least set_session_title on my own session and send_message to cl-8.maestro, cl-8.conductor.account and cl-8.decisions, would unblock both. That is a proposal, not a change I make.
