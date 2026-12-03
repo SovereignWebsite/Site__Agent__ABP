@@ -1,0 +1,142 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-8-abp-sovereignwebsite",
+ "run": "2026-12-03T15-46-27Z",
+ "started": "2026-12-03T15:46:27.884Z",
+ "ended": "2026-12-03T15:49:29.541Z",
+ "line": "joined: key, area, joiner; answered cl-8.decisions's JML question; send_message refused (R4)",
+ "policy": {
+  "version": "0.2.0",
+  "sha256": "12bc23d40383b11b"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-12-03T15:46:28.055Z",
+   "chars": 2668,
+   "sha256": "c79fa4b0a5eba712"
+  }
+ ],
+ "session_events": [
+  {
+   "t": "2026-12-03T15:46:27.884Z",
+   "source": "startup"
+  }
+ ],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 24,
+  "by_kind": {
+   "shell": 23,
+   "session": 1
+  }
+ },
+ "policies_executed": {
+  "R4": 1
+ },
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R12"
+ ],
+ "mandate": {
+  "actions": 23,
+  "commits": [
+   {
+    "sha": "804cea8",
+    "subject": "cl-8-abp-sovereignwebsite: area, joiner checklist, first answer for cl-8.decisions",
+    "files": 9
+   },
+   {
+    "sha": "0a1f5d0",
+    "subject": "cl-8-abp-sovereignwebsite: my public key (first commit)",
+    "files": 1
+   }
+  ]
+ },
+ "reach": {
+  "attempts": 1,
+  "blocked": 1,
+  "observed": 0,
+  "denied": [
+   {
+    "t": "2026-12-03T15:49:14.539Z",
+    "tool": "mcp__claude-code-remote__send_message",
+    "rule": "R4",
+    "kind": "session",
+    "target_chars": 0,
+    "target_sha256": "bbf23654417860f0"
+   }
+  ]
+ },
+ "breaches": [
+  {
+   "kind": "write-outside-grant",
+   "what": "804cea8 wrote site/factory/dinis-cruz/cl-8/agent.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "804cea8 wrote site/factory/dinis-cruz/cl-8/answers/2026-12-03__decisions-jml-verify.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "804cea8 wrote site/factory/dinis-cruz/cl-8/jml.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "804cea8 wrote site/factory/dinis-cruz/cl-8/jml.txt",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "804cea8 wrote site/factory/dinis-cruz/cl-8/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "804cea8 wrote site/factory/dinis-cruz/cl-8/restart.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "804cea8 wrote site/factory/dinis-cruz/cl-8/role.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "804cea8 wrote site/factory/dinis-cruz/cl-8/setup.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "804cea8 wrote site/factory/index.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "0a1f5d0 wrote site/keys/cl-8.abp.json",
+   "rule": "R6"
+  }
+ ],
+ "counts": {
+  "requests": 1,
+  "tool_calls": 24,
+  "in_mandate": 23,
+  "out_of_mandate": 1,
+  "attempts": 1,
+  "breaches": 10
+ }
+}
