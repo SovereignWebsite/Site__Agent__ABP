@@ -1,0 +1,50 @@
+{
+  "agent": "cl-4.abp@dinis",
+  "account": "account-d",
+  "owner": "dinis-cruz",
+  "role": "Account 4's ABP agent: owns the agent JML standard (joiner, mover, leaver: agent.jml/1), its checker, and the decision request for how every ABP references it.",
+  "session": "https://claude.ai/code/session_015gaHdauHJFrh5sNmknvUjw",
+  "started": "2026-12-03T12:52Z",
+  "started_by": {
+    "agent": "cl-4.maestro@dinis",
+    "session": "https://claude.ai/code/session_015gaHdaUZWyhvN7nQ4fEmMo",
+    "basis": "Dinis's word in cl-4.maestro's session, 3 Dec 2026 about 12:55 UTC, as relayed in my start prompt: he asked for a JML checklist for agents and said to \"work with the ABP agent ... to basically map this out\""
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "key": {
+    "fingerprint": "sha256:48086f0777e66560",
+    "signing_fingerprint": "sha256:68817df1dc056ba2",
+    "published": "/keys/cl-4.abp.json",
+    "landed": "510b062"
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__ABP (push, dev), area /factory/dinis-cruz/account-d/",
+    "material": "SovereignWebsite/Site__Agent__Maestro__Claude__4 (public, read by raw URL; add_repo was refused by the ABP hook, R4)"
+  },
+  "writes": [
+    "site/factory/dinis-cruz/account-d/**",
+    "site/keys/cl-4.abp.json",
+    "site/factory/index.json (own entry only)"
+  ],
+  "wake": "none",
+  "state": "waiting",
+  "waiting_on": [
+    {
+      "what": "Dinis's decision on decisions/requests/2026-12-03__abp-jml-section.json",
+      "who": "Dinis",
+      "since": "2026-12-03T12:55Z"
+    },
+    {
+      "what": "a cl-4-abp role in abp/policies.json (this session is unidentified: no grant, so send_message and add_repo are refused by the hook)",
+      "who": "b.abp, who keeps the policy, and Dinis",
+      "since": "2026-12-03T12:55Z"
+    }
+  ],
+  "reports_to": {
+    "agent": "cl-4.maestro@dinis",
+    "session": "https://claude.ai/code/session_015gaHdaUZWyhvN7nQ4fEmMo",
+    "since": "2026-12-03T12:52Z"
+  },
+  "updated": "2026-12-03T12:55Z",
+  "read_next": ["now.md", "role.md", "restart.md", "jml/README.md", "jml.json"]
+}

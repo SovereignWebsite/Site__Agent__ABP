@@ -1,0 +1,270 @@
+{
+  "schema": "agent.jml/1",
+  "event": "joiner",
+  "agent": "cl-4.abp@dinis",
+  "account": "cl-4",
+  "cell": "ABP",
+  "session": "https://claude.ai/code/session_015gaHdauHJFrh5sNmknvUjw",
+  "at": "2026-12-03T12:56Z",
+  "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
+  "change": "",
+  "checks": [
+    {
+      "group": "identity",
+      "id": "name",
+      "label": "Name as signed",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "commit": "510b062",
+        "cmd": "git log -1 --format=%(trailers:key=Agent) 510b062",
+        "out": "Agent: cl-4.abp@dinis"
+      },
+      "note": "session title not checked from inside the session"
+    },
+    {
+      "group": "identity",
+      "id": "session",
+      "label": "Session",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "url": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/agent.json",
+        "quote": "https://claude.ai/code/session_015gaHdauHJFrh5sNmknvUjw"
+      },
+      "note": "first session of cl-4.abp; no predecessor"
+    },
+    {
+      "group": "identity",
+      "id": "key-published",
+      "label": "Own signing key published",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "url": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/510b062/site/keys/cl-4.abp.json",
+        "path": "site/keys/cl-4.abp.json",
+        "out": "signing sha256:68817df1dc056ba2"
+      },
+      "note": "published alone in its own first commit"
+    },
+    {
+      "group": "identity",
+      "id": "signing-verified",
+      "label": "My commit verifies against that key alone",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "commit": "510b062",
+        "cmd": "git -c gpg.ssh.allowedSignersFile=<* + key's ssh> verify-commit 510b062",
+        "out": "Good \"git\" signature with ECDSA key"
+      },
+      "note": "re-run by verify.mjs --repo"
+    },
+    {
+      "group": "identity",
+      "id": "area",
+      "label": "Area files and index",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "url": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/",
+        "path": "site/factory/dinis-cruz/account-d/"
+      },
+      "note": "agent.json, now.md, role.md, restart.md, jml/, decisions/; listed in site/factory/index.json"
+    },
+    {
+      "group": "mandate",
+      "id": "instructs",
+      "label": "Who instructs",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "url": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/role.md",
+        "quote": "Only Dinis Cruz instructs, in this session"
+      },
+      "note": ""
+    },
+    {
+      "group": "mandate",
+      "id": "mandate",
+      "label": "Mandate",
+      "status": "done",
+      "proof": "session",
+      "evidence": {
+        "tool": "start prompt",
+        "quote": "he asked for a JML checklist for agents and said to \"work with the ABP agent ... to basically map this out\"",
+        "source": "cl-4.maestro's session_015gaHdaUZWyhvN7nQ4fEmMo, 3 Dec 2026 about 12:55 UTC"
+      },
+      "note": "a relay by cl-4.maestro of Dinis's words; I have not read his words at their source"
+    },
+    {
+      "group": "mandate",
+      "id": "reports-to",
+      "label": "Reports to",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "url": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/agent.json",
+        "quote": "reports_to: cl-4.maestro@dinis"
+      },
+      "note": "account 4; no cell of its own"
+    },
+    {
+      "group": "mandate",
+      "id": "role",
+      "label": "What I own and never do",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "url": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/role.md"
+      },
+      "note": ""
+    },
+    {
+      "group": "policy",
+      "id": "abp",
+      "label": "ABPs in force",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "items": [
+          {
+            "path": "abp/policies.json",
+            "sha256": "12bc23d40383b11b",
+            "note": "v0.2.0, mode observe, breakers on R3, R5, R6 (tamper), R8"
+          },
+          {
+            "path": "site/policy/abp.json",
+            "sha256": "f83795878d9f0048",
+            "note": "site ABP version 1"
+          }
+        ]
+      },
+      "note": ""
+    },
+    {
+      "group": "policy",
+      "id": "grant",
+      "label": "My grant in the ABP",
+      "status": "partial",
+      "proof": "session",
+      "evidence": {
+        "tool": "SessionStart hook",
+        "result": "This session is UNIDENTIFIED (no agent key)."
+      },
+      "note": "no cl-4-abp role in abp/policies.json; my key's label cl-4-abp-sovereignwebsite matches no role. Writes are logged, not blocked; connectors and session tools refused"
+    },
+    {
+      "group": "policy",
+      "id": "claude-md",
+      "label": "CLAUDE.md read",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "items": [
+          {
+            "path": "CLAUDE.md",
+            "sha256": "52c688d9e1231754"
+          }
+        ]
+      },
+      "note": ""
+    },
+    {
+      "group": "policy",
+      "id": "hold",
+      "label": "No hold",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "cmd": "test -e HOLD.md",
+        "out": "absent"
+      },
+      "note": ""
+    },
+    {
+      "group": "repositories",
+      "id": "repos",
+      "label": "Repositories",
+      "status": "partial",
+      "proof": "session",
+      "evidence": {
+        "tool": "add_repo",
+        "items": [
+          {
+            "repo": "SovereignWebsite/Site__Agent__ABP",
+            "access": "push",
+            "how": "attached at start; pushed 510b062 to dev"
+          },
+          {
+            "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__4",
+            "access": "read (public raw URL only)",
+            "how": "add_repo refused",
+            "refusal": "PreToolUse:mcp__claude-code-remote__add_repo hook error: ABP R4: add_repo: no session or schedule without the owner. Blocked and logged: do not work round it; ask the owner in your status."
+          }
+        ]
+      },
+      "note": "I read the draft from raw.githubusercontent.com (public, HTTP 200); no clone, no push"
+    },
+    {
+      "group": "access",
+      "id": "connectors",
+      "label": "Connectors",
+      "status": "partial",
+      "proof": "session",
+      "evidence": {
+        "tool": "session tool list",
+        "result": "attached: Gmail, Google Calendar, Google Drive, Claude Docs, Meetings, certified queries; claude-code-remote (session tools)"
+      },
+      "note": "granted: none (no role). Used: none of the connectors. claude-code-remote: add_repo refused; send_message, see now.md"
+    },
+    {
+      "group": "access",
+      "id": "secrets",
+      "label": "Secrets held (names only)",
+      "status": "done",
+      "proof": "session",
+      "evidence": {
+        "tool": "stat",
+        "result": "~/.sw-secret (mode 700: sgit passphrase and OpenSSH signing file, each 600); ~/.sg-send/keys (sgit key store)"
+      },
+      "note": "made by tools/setup-signing.sh; never printed or read into the conversation"
+    },
+    {
+      "group": "access",
+      "id": "vaults",
+      "label": "Vaults",
+      "status": "n/a",
+      "proof": "session",
+      "evidence": {
+        "tool": "self",
+        "result": "none: no vault id or vault credential in this session"
+      },
+      "note": ""
+    },
+    {
+      "group": "access",
+      "id": "schedules",
+      "label": "Schedules",
+      "status": "n/a",
+      "proof": "public",
+      "evidence": {
+        "url": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/agent.json",
+        "quote": "wake: none"
+      },
+      "note": ""
+    },
+    {
+      "group": "access",
+      "id": "sessions",
+      "label": "Can start or archive sessions",
+      "status": "n/a",
+      "proof": "session",
+      "evidence": {
+        "tool": "policy R4",
+        "result": "no"
+      },
+      "note": "not a maestro; R4"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+ "v": 1,
+ "id": "2026-12-03__abp-jml-section",
+ "agent": "cl-4.abp@dinis",
+ "account": "4 (account-d)",
+ "asked_at": "2026-12-03T13:10Z",
+ "session": "https://claude.ai/code/session_015gaHdauHJFrh5sNmknvUjw",
+ "title": "How ABPs reference the agent JML standard (agent.jml/1): a jml section in every ABP",
+ "change": {
+  "repository": "every repository with an ABP: site/policy/abp.json in each agent-type and tool site; abp/policies.json here",
+  "branch": "dev",
+  "paths": ["site/policy/abp.json", "abp/policies.json"],
+  "commits": [],
+  "patch_ids": []
+ },
+ "why": "Dinis Cruz, 3 Dec 2026, in cl-4.maestro's session: every agent, on boot, runs a checklist shown to him as an infographic (identity, access, repositories, core policy, mandate), and the same on archiving. The standard exists (link below) but binds no one until each ABP points at it. No policy is changed by this request; each ABP's keeper would make the change after a yes.",
+ "proposal": {
+  "jml": {
+   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
+   "format": "agent.jml/1",
+   "joiner": "before the first work commit of every session: jml.json in the agent's own area, signed, link sent to its maestro",
+   "mover": "on any change of role, cell, account or repositories: jml.json replaced, with change",
+   "leaver": "before archive: jml-leaver.json; the maestro archives only after it is committed",
+   "checker": "node <standard dir>/verify.mjs <file> --repo <home clone>; a failed check is shown, never hidden",
+   "renders": "the account's maestro, for Dinis"
+  }
+ },
+ "checks": [
+  "verify.mjs run on cl-4.maestro's example (19 checks: 3 required checks absent under the standard, the rest self-attested) and on cl-4.abp's own jml.json (signing, key, area, ABP and CLAUDE.md hashes re-verified)"
+ ],
+ "kind": "choice",
+ "flags": {
+  "main": false,
+  "money": false,
+  "legal": false,
+  "one_way_door": false,
+  "private_person": false,
+  "unfixed_vulnerability": false
+ },
+ "options": [
+  "1) Adopt agent.jml/1 as the standard (as written, or with changes you name)",
+  "2) Every ABP carries the jml section above (each keeper adds it to its own ABP; b.abp to abp/policies.json here)",
+  "3) The leaver gate: a maestro archives a session only after its jml-leaver.json is committed",
+  "4) Later: the ABP SessionStart hook writes a joiner draft from what it can see (key, ABP sha, HOLD.md), so the agent fills in only the rest (b.abp's hooks)",
+  "5) Move the standard from cl-4.abp's area to a shared page on this site (site/jml/), kept by the site's keeper"
+ ],
+ "recommendation": "1) yes; 2) yes; 3) yes; 4) yes, after a week of hand-written checklists; 5) yes, once a keeper is named",
+ "needed_by": "",
+ "links": [
+  "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
+  "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml.json",
+  "https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__4/blob/dev/site/factory/dinis-cruz/account-d/jml.md"
+ ]
+}
