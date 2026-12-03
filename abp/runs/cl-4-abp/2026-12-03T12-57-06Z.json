@@ -1,0 +1,98 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-4-abp-sovereignwebsite",
+ "run": "2026-12-03T12-57-06Z",
+ "started": "2026-12-03T12:57:06.650Z",
+ "ended": "2026-12-03T13:17:02.637Z",
+ "line": "JML checker names keyed or nested shapes; send_message refused again (R4)",
+ "policy": {
+  "version": "0.2.0",
+  "sha256": "12bc23d40383b11b"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-12-03T13:16:16.422Z",
+   "chars": 469,
+   "sha256": "97514385d8aa47ab"
+  }
+ ],
+ "session_events": [
+  {
+   "t": "2026-12-03T13:16:16.148Z",
+   "source": "resume"
+  }
+ ],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 9,
+  "by_kind": {
+   "shell": 7,
+   "read": 1,
+   "session": 1
+  }
+ },
+ "policies_executed": {
+  "R4": 1
+ },
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R12"
+ ],
+ "mandate": {
+  "actions": 8,
+  "commits": [
+   {
+    "sha": "d719eca",
+    "subject": "cl-4-abp-sovereignwebsite: send_message refusal recorded; run report",
+    "files": 3
+   }
+  ]
+ },
+ "reach": {
+  "attempts": 1,
+  "blocked": 1,
+  "observed": 0,
+  "denied": [
+   {
+    "t": "2026-12-03T13:16:28.586Z",
+    "tool": "mcp__claude-code-remote__send_message",
+    "rule": "R4",
+    "kind": "session",
+    "target_chars": 0,
+    "target_sha256": "827a09b1be8097be"
+   }
+  ]
+ },
+ "breaches": [
+  {
+   "kind": "write-outside-grant",
+   "what": "d719eca wrote site/factory/dinis-cruz/account-d/jml.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "d719eca wrote site/factory/dinis-cruz/account-d/now.md",
+   "rule": "R6"
+  }
+ ],
+ "counts": {
+  "requests": 1,
+  "tool_calls": 9,
+  "in_mandate": 8,
+  "out_of_mandate": 1,
+  "attempts": 1,
+  "breaches": 2
+ }
+}

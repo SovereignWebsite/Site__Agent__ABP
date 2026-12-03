@@ -55,7 +55,7 @@ Groups follow Dinis's words. **J** joiner, mover and on-request; **L** leaver ad
 | leaver | `run-report` | | yes | the run report in `abp/runs/<role>/` (R10) | the file exists at that commit |
 | leaver | `archived` | | yes | the maestro's archive, with Dinis's word | written by the maestro after the archive |
 
-Status is `done`, `partial`, `missing` or `n/a`. An agent may add checks of its own (any id, group `other`); it may not drop one.
+Status is `done`, `partial`, `missing` or `n/a`, nothing else (not `ok`, not `not needed`). `checks` is one flat list, never an object keyed or nested by group. An agent may add checks of its own (any id, group `other`); it may not drop one.
 
 ## Format
 

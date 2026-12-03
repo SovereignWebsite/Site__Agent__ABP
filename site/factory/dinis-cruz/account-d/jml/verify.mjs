@@ -28,6 +28,7 @@ if (!['joiner', 'mover', 'leaver', 'on-request'].includes(j.event)) say('format'
 for (const k of ['agent', 'session', 'at']) if (!j[k]) say('format', 'failed', `no ${k}`);
 if (j.event === 'mover' && !j.change) say('format', 'failed', 'a mover says what changed in "change"');
 const checks = Array.isArray(j.checks) ? j.checks : [];
+if (!Array.isArray(j.checks)) say('format', 'failed', 'checks must be a flat list of {group, id, label, status, proof, evidence, note}, not an object keyed or nested by group');
 const byId = Object.fromEntries(checks.map((c) => [c.id, c]));
 for (const id of [...CORE, ...(j.event === 'leaver' ? LEAVER : [])]) if (!byId[id]) say(id, 'failed', 'required check is absent');
 
