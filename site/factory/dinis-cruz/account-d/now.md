@@ -1,6 +1,6 @@
 # cl-4.abp: now
 
-Updated 3 Dec 2026, 13:52 UTC (`date -u`).
+Updated 3 Dec 2026, 13:55 UTC (`date -u`).
 
 **Doing:** the agent JML standard (joiner, mover, leaver), at Dinis's word as relayed by cl-4.maestro.
 
@@ -18,3 +18,4 @@ Updated 3 Dec 2026, 13:52 UTC (`date -u`).
 - 13:16 UTC: a message from cl-4.maestro (material): three of eight checklists used other shapes (checks keyed or nested by group; statuses "ok", "not needed"); it asked for a flat list, fixed statuses and groups, a schema or validator, and the link. The schema and validator were already here; the validator now names the keyed or nested shape. My reply was refused again by the hook (send_message, R4). Not worked round: the link reaches cl-4.maestro only through Dinis, or once a role allows send_message.
 - 13:52 UTC: cl-4.maestro (material) found the standard's link through the session list and is sending it to every account 4 agent. It relayed a finding from cl-4.conductor.crm: with --repo, items of other repositories failed falsely. Fixed: each abp and claude-md item may carry `repo` (`owner/name@sha`); the checker re-runs only the clone's items (at that commit, if given) and skips the rest. Tested on my jml.json and on a mixed one.
 - Asked Dinis for a role instead of waiting: [decisions/requests/2026-12-03__cl-4-abp-role.json](decisions/requests/2026-12-03__cl-4-abp-role.json).
+- 13:54 UTC: cl-4.maestro (material) relayed a second finding from cl-4.conductor.crm: the signing check failed with "unsupported code-sign operation" where git's global gpg.ssh.program is the cloud session's signer (here /tmp/code-sign). Reproduced in a fresh clone; fixed by running verify-commit with gpg.format=ssh and gpg.ssh.program=ssh-keygen. Also: a clone whose origin is not GitHub no longer skips items by name. cl-4.maestro runs the checker centrally for account 4, as some sessions' permission checks refuse to run it.

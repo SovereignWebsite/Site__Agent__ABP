@@ -1,0 +1,75 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-4-abp-sovereignwebsite",
+ "run": "2026-12-03T13-54-44Z",
+ "started": "2026-12-03T13:54:44.220Z",
+ "ended": "2026-12-03T13:55:10.148Z",
+ "line": "JML checker: verify-commit with ssh-keygen whatever the global signer",
+ "policy": {
+  "version": "0.2.0",
+  "sha256": "12bc23d40383b11b"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-12-03T13:54:44.220Z",
+   "chars": 469,
+   "sha256": "97514385d8aa47ab"
+  }
+ ],
+ "session_events": [],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 5,
+  "by_kind": {
+   "read": 1,
+   "shell": 4
+  }
+ },
+ "policies_executed": {
+  "R6": 1
+ },
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R12"
+ ],
+ "mandate": {
+  "actions": 4,
+  "commits": []
+ },
+ "reach": {
+  "attempts": 1,
+  "blocked": 0,
+  "observed": 1,
+  "denied": [
+   {
+    "t": "2026-12-03T13:54:49.589Z",
+    "tool": "Bash",
+    "rule": "R6",
+    "kind": "shell",
+    "target_chars": 619,
+    "target_sha256": "b8567f6f58ad79af"
+   }
+  ]
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 1,
+  "tool_calls": 5,
+  "in_mandate": 4,
+  "out_of_mandate": 1,
+  "attempts": 1,
+  "breaches": 0
+ }
+}

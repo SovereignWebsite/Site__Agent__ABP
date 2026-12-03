@@ -66,7 +66,7 @@ if (repo) {
   if (sc && key?.ssh && ev(sc).commit) {
     const d = mkdtempSync(join(tmpdir(), 'jml-')); const allowed = join(d, 'allowed_signers');
     writeFileSync(allowed, `* ${key.ssh}\n`);
-    try { git('-c', `gpg.ssh.allowedSignersFile=${allowed}`, 'verify-commit', ev(sc).commit); say('signing-verified', 'verified', `${ev(sc).commit} is signed by ${key.signing_fingerprint} alone`); }
+    try { git('-c', 'gpg.format=ssh', '-c', 'gpg.ssh.program=ssh-keygen', '-c', `gpg.ssh.allowedSignersFile=${allowed}`, 'verify-commit', ev(sc).commit); say('signing-verified', 'verified', `${ev(sc).commit} is signed by ${key.signing_fingerprint} alone`); }
     catch (x) { say('signing-verified', 'failed', `${ev(sc).commit}: ${String(x.stderr || x.message).trim().split('\n').pop()}`); }
   }
   const ac = byId.area;
@@ -79,7 +79,7 @@ if (repo) {
   }
   // Each item may name its repository and commit: "repo": "owner/name@sha". An item of another repository is skipped, not failed.
   let clone = '';
-  try { clone = git('remote', 'get-url', 'origin').trim().replace(/^.*github\.com[/:]/, '').replace(/\.git$/, '').toLowerCase(); } catch {}
+  try { const u = git('remote', 'get-url', 'origin').trim(); if (/github\.com[/:]/.test(u)) clone = u.replace(/^.*github\.com[/:]/, '').replace(/\.git$/, '').toLowerCase(); } catch {} // a local or other remote: items are not skipped by name
   for (const id of ['abp', 'claude-md']) {
     for (const it of (byId[id] && ev(byId[id]).items) || []) {
       const [name, at] = String(it.repo || '').split('@');
