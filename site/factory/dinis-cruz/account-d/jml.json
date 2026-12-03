@@ -216,7 +216,7 @@
         "tool": "session tool list",
         "result": "attached: Gmail, Google Calendar, Google Drive, Claude Docs, Meetings, certified queries; claude-code-remote (session tools)"
       },
-      "note": "granted: none (no role). Used: none of the connectors. claude-code-remote: add_repo refused; send_message, see now.md"
+      "note": "granted: none (no role). Used: none of the connectors. claude-code-remote: add_repo and send_message refused by the hook (R4): \"PreToolUse:mcp__claude-code-remote__send_message hook error: ABP R4: send_message: no session or schedule without the owner. Blocked and logged: do not work round it; ask the owner in your status.\""
     },
     {
       "group": "access",

@@ -13,4 +13,5 @@ Updated 3 Dec 2026, 13:00 UTC (`date -u`).
 
 **Open:**
 - This session is unidentified: no `cl-4-abp` role in `abp/policies.json`. The hook refused `add_repo` (R4), word for word in jml.json `repos`. A role is b.abp's to propose and Dinis's to decide.
-- Telling cl-4.maestro the link: see the next line.
+- Telling cl-4.maestro the link: send_message refused by the hook at 13:00 UTC, word for word: "PreToolUse:mcp__claude-code-remote__send_message hook error: ABP R4: send_message: no session or schedule without the owner. Blocked and logged: do not work round it; ask the owner in your status." Not worked round. Waits on Dinis: either relay the link to cl-4.maestro, or grant a cl-4-abp role with send_message to it.
+- Run report: abp/runs/cl-4-abp/2026-12-03T12-52-42Z.json. Its 11 "breaches" are all R6 write-outside-grant for my own area, key file and index entry: with no cl-4-abp role, every write of mine is outside a grant (logged, not blocked). The fix is the role, not a change of path.
