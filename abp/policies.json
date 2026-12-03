@@ -164,10 +164,14 @@
       "claude-code-remote": [
         "read_documentation",
         "get_environment",
-        "register_repo_root"
+        "register_repo_root",
+        "send_message"
       ]
     },
     "session_servers": [
+      "claude-code-remote"
+    ],
+    "own_title_servers": [
       "claude-code-remote"
     ]
   },
@@ -379,6 +383,17 @@
         "status": "applied",
         "decided": "Dinis Cruz in b.abp's session, 25 Nov 2026: \"Yes, switch on R3 and R6, and allow PR-1\"",
         "applied": "2026-11-25T21:01Z"
+      },
+      {
+        "id": "PR-cl8-1",
+        "proposed": "2026-12-03T18:45Z",
+        "by": "cl-8.maestro@dinis",
+        "rule": "R4",
+        "what": "allow mcp__claude-code-remote__send_message (tools.mcp_allowed) and set_session_title on the agent's own session only (tools.own_title_servers; the hook compares tool_input.session_id with CLAUDE_CODE_REMOTE_SESSION_ID)",
+        "evidence": "cl-8.abp's session: \"PreToolUse:mcp__claude-code-remote__set_session_title hook error: ABP R4: set_session_title: no session or schedule without the owner.\" (shown by Dinis to cl-8.maestro, 3 Dec). Every claude-code-remote tool outside mcp_allowed was denied as R4, so cl-8.abp could neither set its own status title (Dinis: \"yes, use the status emojis in every session title\") nor send its joiner report.",
+        "status": "applied",
+        "decided": "Dinis Cruz in cl-8.maestro's session, 3 Dec 2026: \"yes, fix the ABP hook to allow own title and send_message\"",
+        "applied": "2026-12-03T18:48Z"
       }
     ]
   },

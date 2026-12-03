@@ -95,6 +95,9 @@ export function decide(inp, who, P) {
   if (tool.startsWith('mcp__')) {   // with R3's breaker on, every mcp__ denial blocks
     const [, srv, ...r] = tool.split('__'), name = r.join('__')
     if ((T.mcp_allowed?.[srv] || []).some(p => name.startsWith(p)) || g.connectors.some(c => c === srv || `${srv}__${name}`.startsWith(c))) return allow('connector')
+    // Own session title only (Dinis Cruz, 3 Dec 2026, in cl-8.maestro's session: "yes, fix the ABP hook to allow own title and send_message")
+    const own = String(process.env.CLAUDE_CODE_REMOTE_SESSION_ID || '').replace(/^[a-z]+_/, ''), target = String(ti.session_id || '').replace(/^[a-z]+_/, '')
+    if (name === 'set_session_title' && (T.own_title_servers || []).includes(srv)) return own && target === own ? allow('own-title') : deny('R4', `${name}: only your own session's title (${target || 'no session_id'} is not this session)`, 'session')
     return { ...(T.session_servers || []).includes(srv) ? deny('R4', `${name}: no session or schedule without the owner`, 'session') : deny('R3', `${tool} is a connector (${srv}) not granted`, 'connector'), mcp: true }
   }
   const flag = T.builtin_by_grant?.[tool]
