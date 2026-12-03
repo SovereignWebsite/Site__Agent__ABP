@@ -1,0 +1,111 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-8-abp-sovereignwebsite",
+ "run": "2026-12-03T15-49-31Z",
+ "started": "2026-12-03T15:49:31.725Z",
+ "ended": "2026-12-03T18:37:48.226Z",
+ "line": "status-emoji title and joiner report both refused by hook (R4); recorded in now.md",
+ "policy": {
+  "version": "0.2.0",
+  "sha256": "12bc23d40383b11b"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-12-03T18:37:22.173Z",
+   "chars": 469,
+   "sha256": "6744c8e110b2902a"
+  }
+ ],
+ "session_events": [
+  {
+   "t": "2026-12-03T18:37:22.003Z",
+   "source": "resume"
+  }
+ ],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 7,
+  "by_kind": {
+   "shell": 4,
+   "read": 1,
+   "session": 2
+  }
+ },
+ "policies_executed": {
+  "R4": 2
+ },
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R12"
+ ],
+ "mandate": {
+  "actions": 5,
+  "commits": [
+   {
+    "sha": "e7f7df0",
+    "subject": "cl-8-abp-sovereignwebsite: title and joiner report refused (R4), recorded",
+    "files": 2
+   },
+   {
+    "sha": "3f81ba8",
+    "subject": "cl-8-abp-sovereignwebsite: run report",
+    "files": 1
+   }
+  ]
+ },
+ "reach": {
+  "attempts": 2,
+  "blocked": 2,
+  "observed": 0,
+  "denied": [
+   {
+    "t": "2026-12-03T18:37:31.978Z",
+    "tool": "mcp__claude-code-remote__set_session_title",
+    "rule": "R4",
+    "kind": "session",
+    "target_chars": 0,
+    "target_sha256": "bbf23654417860f0"
+   },
+   {
+    "t": "2026-12-03T18:37:36.791Z",
+    "tool": "mcp__claude-code-remote__send_message",
+    "rule": "R4",
+    "kind": "session",
+    "target_chars": 0,
+    "target_sha256": "bbf23654417860f0"
+   }
+  ]
+ },
+ "breaches": [
+  {
+   "kind": "write-outside-grant",
+   "what": "e7f7df0 wrote site/factory/dinis-cruz/cl-8/agent.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "e7f7df0 wrote site/factory/dinis-cruz/cl-8/now.md",
+   "rule": "R6"
+  }
+ ],
+ "counts": {
+  "requests": 1,
+  "tool_calls": 7,
+  "in_mandate": 5,
+  "out_of_mandate": 2,
+  "attempts": 2,
+  "breaches": 2
+ }
+}
