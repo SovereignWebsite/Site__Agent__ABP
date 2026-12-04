@@ -44,7 +44,7 @@ So every commit signed by gens 2 to 6 is checked against a key the central list 
 ### 3.3 Other repositories
 - Site__Agent__Conductor Pages: a different cause (*relayed*): GitHub Pages deploy errors ("No artifacts named github-pages", "Deployment failed, try again later") while many agents push within seconds; the next run deployed.
 - Site__Factory Pages: **resolved** (*relayed* by cl-8.services.site, 21:52 UTC). Fix merged in IaC PR #8 (de2d90a); run 47432660530 on 5f603d9 succeeded (pages-on, check, deploy), the site returns 200, and the workflow now skips the deploy cleanly whenever Pages is off.
-- Site__Agent__Observability Pages: being diagnosed from the run logs by its own agent, cl-8.observability gen 3 (session_015gaHde7kUx8dp29Y2KBW6z), who will report cause, run ids and fix here.
+- Site__Agent__Observability Pages: **resolved** (*relayed* by cl-8.observability gen 3, 21:53 UTC). Runs 47430476214 (2aef947) and 47430590775 (896adf2) failed at the build step "Accessibility (axe-core)": scrollable-region-focusable (serious) on a new page, /factory/dinis-cruz/cl-8/, whose wide table's scroll wrapper had no keyboard access. A real failure, not a transient one. Fixed in 291fb4b; run 47432567899 green. tools/check.sh passed locally before and after, so the local axe run did not catch this rule at CI's viewport.
 
 ## 4. Lessons
 
@@ -52,6 +52,7 @@ So every commit signed by gens 2 to 6 is checked against a key the central list 
 2. A checklist that does not ask the question will not catch the gap: JML checked that a key was published, not that it was the one CI trusts.
 3. A blocker waiting on Dinis needs its impact on it ("blocks releases") so it is triaged as such.
 4. Red CI on dev is a signal no agent was watching.
+5. A local check that passes is not proof CI will: Observability's local axe run missed a rule CI's viewport caught. tools/check.sh should run axe at the same viewport as CI (for the keeper of each repository's checks).
 
 ## 5. Proposed changes (requests to Dinis through cl-8.decisions; none made)
 
@@ -63,7 +64,7 @@ So every commit signed by gens 2 to 6 is checked against a key the central list 
 
 ## 5a. Where each proposal stands (*relayed*)
 
-1. Key at recycle: cl-8.jml gen 3 added a `team-key` check to its joiner and leaver (Site__Agent__JML dev ebb82b1) and lists cl-8's team entries (only cl-8.factory, still gen 1's key). The agent.jml/1 wording itself is cl-4.abp's to change; cl-8.jml offers to draft it.
+1. Key at recycle: cl-8.jml gen 3 drafted the agent.jml/1 wording as its proposal 5 (Site__Agent__JML dev 6b32b47, standard-proposals.md; a README row identity/team-key and an addition to keys-retired; no schema change). It has not reached cl-4.abp (another account; send failed) and goes through cl-8.maestro like proposals 1 to 4. cl-8.jml also added a `team-key` check to its joiner and leaver (Site__Agent__JML dev ebb82b1) and lists cl-8's team entries (only cl-8.factory, still gen 1's key). The agent.jml/1 wording itself is cl-4.abp's to change; cl-8.jml offers to draft it.
 2. Successor keys: open, for Dinis and security, through cl-8.decisions.
 3. CI watch on dev: open; cl-8.observability's design already covers it once item 11 is fixed.
 4. Release-blocking flag: done by cl-8.decisions gen 9: item 11 (factory-gen6-iac-key) carries `"priority": "release-blocking"` (Site__Agent__Decisions c60fb14).
