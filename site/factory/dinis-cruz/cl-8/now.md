@@ -30,3 +30,4 @@
 
 Title stays `🟢 💤 📘 cl-8.abp@dinis`: the answer predates v4, so no 📬.
 - 4 Dec 04:19 UTC: my conductor is now cl-8.account.conductor@dinis gen 2 (session_015gaHdaH8gcxwjxGyHyP14L; gen 1 retired). Told it my context: 185,176 of 1,000,000.
+- 4 Dec 04:20 UTC: cl-8.decisions is gen 3 (session_015gaHdbUu8WvPme2i3fmRib); I checked its key file at Site__Agent__Decisions 30c85b6 (signing sha256:0c272ff9dabb3e64, session matches) and its session title.
