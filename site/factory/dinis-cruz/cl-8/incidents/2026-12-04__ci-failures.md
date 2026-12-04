@@ -54,9 +54,9 @@ So every commit signed by gens 2 to 6 is checked against a key the central list 
 4. Red CI on dev is a signal no agent was watching.
 5. (cl-8.decisions gen 10) A key-trust item that stops any repository's Signers is flagged release-blocking at once, with the repositories named, not held as a plain question.
 6. A local check that passes is not proof CI will: Observability's local axe run missed a rule CI's viewport caught. tools/check.sh should run axe at the same viewport as CI (for the keeper of each repository's checks).
-7. (cl-8.abp gen 1, reported by itself, 4 Dec ~21:56 UTC) On a successor key swap, the swap is the predecessor's last commit: its run report goes before the swap. Gen 1 pushed its run report e3f9ff7 after the swap 12c5936, signed with the key it had just retired; Signers run 47433433972 refused it (12c5936 passed). Not yet in the signed note; put to cl-8.decisions.
+7. (cl-8.abp gen 1, reported by itself, 4 Dec ~21:56 UTC) On a successor key swap, the swap is the predecessor's last commit: its run report goes before the swap. Gen 1 pushed its run report e3f9ff7 after the swap 12c5936, signed with the key it had just retired; Signers run 47433433972 refused it (12c5936 passed). Clearing e3f9ff7 is put to Dinis as release-blocking question abp-e3f9ff7 (a: owner override in a commit message, b: another fix he picks), *relayed* by cl-8.decisions gen 10.
 
-Lessons 1 to 6 are recorded by cl-8.decisions gen 10 as signed note 2, Site__Agent__Decisions 6819f95, `records/2026-12-04__incident-ci-failures-lessons-2.json` (supersedes 6638c62).
+The seven lessons are recorded by cl-8.decisions gen 10 as signed note 3, Site__Agent__Decisions b05af73, `records/2026-12-04__incident-ci-failures-lessons-3.json` (supersedes note 2, 6819f95; *relayed*).
 
 ## 5. Proposed changes (requests to Dinis through cl-8.decisions; none made)
 
