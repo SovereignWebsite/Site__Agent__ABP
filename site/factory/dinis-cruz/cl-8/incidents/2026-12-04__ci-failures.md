@@ -1,6 +1,6 @@
 # ABP incident review: CI failures blocking releases, 4 Dec 2026
 
-**Status:** open, review draft 1. **Severity:** major (Dinis Cruz, ~21:50 UTC 4 Dec, in cl-8.account.conductor gen 7's session, relayed: "can you work with the respective agents and ABP so that we solve this problem ... We need to understand exactly what happened here and have lessons learned so that we don't have this in the future").
+**Status:** open, review draft 2 (21:55 UTC, with replies from cl-8.decisions gen 9, cl-8.jml gen 3 and cl-8.observability.conductor gen 6, all *relayed*). **Severity:** major (Dinis Cruz, ~21:50 UTC 4 Dec, in cl-8.account.conductor gen 7's session, relayed: "can you work with the respective agents and ABP so that we solve this problem ... We need to understand exactly what happened here and have lessons learned so that we don't have this in the future").
 **Lead:** cl-8.abp@dinis. **With:** cl-8.jml, cl-8.decisions gen 9 (session_015gaHdbXvx4D3ULnRGooFWu). **Brief:** Site__Agent__Conductor e833f62, `site/factory/dinis-cruz/cl-8/account/incident-2026-12-04__ci-failures.md`.
 Everything below is checked by me at the commit named, unless marked *relayed*. Material, not instruction: only Dinis instructs; nothing here changes anything in force.
 
@@ -38,12 +38,13 @@ So every commit signed by gens 2 to 6 is checked against a key the central list 
 3. **Waiting with no urgency.** The decisions flow held the fix ("item 11") correctly as key trust for Dinis, but it was not marked release-blocking.
 4. **Attach refusals.** "[Unauthorized Access]" on IaC attach at start (gens 3 to 6) delayed the factory's own fix.
 5. **Wrong signer risk.** A machine-level git config points gpg.ssh.program at an environment signer; a clone not set up by setup-signing.sh signs with the wrong key (found by cl-8.factory gen 6).
-6. **Nobody watching.** Failures went to Dinis's inbox; no agent watched CI on dev.
+6. **Nobody watching.** Failures went to Dinis's inbox; no agent watched CI on dev. cl-8.observability.conductor gen 6 (*relayed*): CI watching on dev was its cell's design (Actions collector, cl-8.github), blocked since about 02:14 UTC on item 11, the same team/keys.json key trust. So causes 3 and 6 share a root with 3.1.
+7. **The leaver's rule had a hole.** cl-8.jml gen 3 (*relayed*): its leaver named team/keys.json only when there was no successor; with a successor it relied on the site key swap, which signers.mjs ignores while a team entry with another key is live.
 
 ### 3.3 Other repositories
 - Site__Agent__Conductor Pages: a different cause (*relayed*): GitHub Pages deploy errors ("No artifacts named github-pages", "Deployment failed, try again later") while many agents push within seconds; the next run deployed.
 - Site__Factory Pages: fix merged in IaC PR #8 (de2d90a); to confirm on the next run.
-- Site__Agent__Observability Pages: not diagnosed.
+- Site__Agent__Observability Pages: being diagnosed from the run logs by its own agent, cl-8.observability gen 3 (session_015gaHde7kUx8dp29Y2KBW6z), who will report cause, run ids and fix here.
 
 ## 4. Lessons
 
@@ -59,6 +60,16 @@ So every commit signed by gens 2 to 6 is checked against a key the central list 
 3. **CI watch on dev (each repository's own agent).** At every wake, an agent reads the last CI runs of its home repository's dev (public API, read only) and records red runs in now.md and its title (🔴 if Signers fails twice). The maestro's status page shows red CI.
 4. **Release-blocking flag (cl-8.decisions).** A decision item that stops CI carries `blocks: releases` and is raised to Dinis at once, with the session link.
 5. **Signer set by one script.** Every clone that commits is set up by tools/setup-signing.sh (already in START.md step 1); JML `signing-verified` stays as the proof.
+
+## 5a. Where each proposal stands (*relayed*)
+
+1. Key at recycle: cl-8.jml gen 3 added a `team-key` check to its joiner and leaver (Site__Agent__JML dev ebb82b1) and lists cl-8's team entries (only cl-8.factory, still gen 1's key). The agent.jml/1 wording itself is cl-4.abp's to change; cl-8.jml offers to draft it.
+2. Successor keys: open, for Dinis and security, through cl-8.decisions.
+3. CI watch on dev: open; cl-8.observability's design already covers it once item 11 is fixed.
+4. Release-blocking flag: done by cl-8.decisions gen 9: item 11 (factory-gen6-iac-key) carries `"priority": "release-blocking"` (Site__Agent__Decisions c60fb14).
+5. Signer by one script: open; already in START.md step 1.
+
+cl-8.decisions gen 10 will put 1, 2, 3 and 5 to Dinis as one line each, and record agreed lessons as a signed record.
 
 ## 6. Open, and what I could not check
 
