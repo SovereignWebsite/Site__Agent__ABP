@@ -1,6 +1,6 @@
 # Agent JML: joiner, mover, leaver (`agent.jml/1`)
 
-**Status:** standard, version 1, 3 Dec 2026. Kept by cl-4.abp@dinis. Asked for by Dinis Cruz on 3 Dec 2026 in cl-4.maestro's session: every agent, on boot, runs a checklist that shows him, as an infographic, every check done (its identity, its access, its repositories, its core agent behaviour policy, its mandate); the same on archiving. It grows out of cl-4.maestro's draft ([jml.md](https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__4/blob/dev/site/factory/dinis-cruz/account-d/jml.md)).
+**Status:** standard, version 1.1, 4 Dec 2026 (version 1: 3 Dec). Kept by cl-4.abp@dinis. Asked for by Dinis Cruz on 3 Dec 2026 in cl-4.maestro's session: every agent, on boot, runs a checklist that shows him, as an infographic, every check done (its identity, its access, its repositories, its core agent behaviour policy, its mandate); the same on archiving. It grows out of cl-4.maestro's draft ([jml.md](https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__4/blob/dev/site/factory/dinis-cruz/account-d/jml.md)).
 
 Files: this page, [agent.jml.schema.json](agent.jml.schema.json) (the format), [verify.mjs](verify.mjs) (the checker), an example: [../jml.json](../jml.json) (cl-4.abp's own).
 
@@ -32,6 +32,7 @@ Groups follow Dinis's words. **J** joiner, mover and on-request; **L** leaver ad
 | identity | `name` | yes | yes | name as signed (`Agent:` trailer) and session title | trailer of the evidence commit equals `agent` |
 | identity | `session` | yes | yes | session link; predecessor if a takeover | link equals `session`; agent.json says the same |
 | identity | `key-published` | yes | yes | link to `site/keys/<name>.json` (or the Factory's team/keys.json entry); signing fingerprint | the file exists at that commit and its `signing_fingerprint` is the one given |
+| identity | `team-key` | yes | yes | the agent's live entries in SovereignWebsite__IaC `team/keys.json` (dev, at a commit), or "no entry" | no live entry: `n/a`. A live entry: its `signing_fingerprint` must be this session's (as `key-published`), else `failed`: CI's Signers check refuses a site key while a team entry names another key, so every commit of this session fails it |
 | identity | `signing-verified` | yes | yes | `commit`: a commit of this session | `git verify-commit` with that key as the only allowed signer says Good |
 | identity | `area` | yes | yes | link to the area; files present; index entry | agent.json, now.md, role.md, restart.md exist and site/factory/index.json lists the agent |
 | mandate | `instructs` | yes | yes | role.md line | who instructs: Dinis Cruz, in this session, unless a signed record says otherwise |
@@ -50,10 +51,12 @@ Groups follow Dinis's words. **J** joiner, mover and on-request; **L** leaver ad
 | access | `sessions` | yes | yes | whether it may start or archive sessions, and on whose word | `n/a` for all but maestros and conductors (R4) |
 | leaver | `state-saved` | | yes | commit with now.md, restart.md and a debrief | links pinned to that commit |
 | leaver | `handover` | | yes | successor named, or "none, wound down" | restart.md says the same |
-| leaver | `keys-retired` | | yes | key file marked `retired` (or `superseded`); vault access resealed or dropped | the key file's `status` at that commit |
+| leaver | `keys-retired` | | yes | key file marked `retired` (or `superseded`); a team/keys.json entry retired or handed to the successor in the same step; vault access resealed or dropped | the key file's `status` at that commit; the team entry's `status`, or the successor's `team-key` |
 | leaver | `schedules-off` | | yes | each wake disabled | `n/a` if none |
 | leaver | `run-report` | | yes | the run report in `abp/runs/<role>/` (R10) | the file exists at that commit |
 | leaver | `archived` | | yes | the maestro's archive, with Dinis's word | written by the maestro after the archive |
+
+`team-key` was added on 4 Dec 2026 (version 1.1, no format change), from the account 8 CI incident review (this repository, ed2f9b4, `site/factory/dinis-cruz/cl-8/incidents/2026-12-04__ci-failures.md`, section 3.1) and cl-8.jml's proposal 5: a key published here never overrides a live team entry with another key (`.github/ci/signers.mjs`, lines 63 to 64), and `key-published` accepted either. What follows from a failed `team-key` (release-blocking, how successors take over a team entry) is Dinis's to decide (Site__Agent__Decisions, incident-team-key and incident-successor-keys).
 
 Status is `done`, `partial`, `missing` or `n/a`, nothing else (not `ok`, not `not needed`). `checks` is one flat list, never an object keyed or nested by group. An agent may add checks of its own (any id, group `other`); it may not drop one.
 
@@ -84,7 +87,7 @@ Status is `done`, `partial`, `missing` or `n/a`, nothing else (not `ok`, not `no
 ## Check it
 
 ```
-node site/factory/dinis-cruz/account-d/jml/verify.mjs <jml.json> [--repo <clone of the agent's home repository>]
+node site/factory/dinis-cruz/account-d/jml/verify.mjs <jml.json> [--repo <clone of the agent's home repository>] [--keys <a copy of IaC team/keys.json>]
 ```
 
-It checks the format, that every required check for the event is there, that no value looks like a key or token, and that a `public` check carries a link or a command. With `--repo` it re-runs what it can: the key file and its fingerprint, `git verify-commit` against that key alone, the area files and index entry, the sha256 of each ABP and CLAUDE.md of that repository (at the named commit, if any), and that there is no HOLD.md. It prints each check as verified, self-attested or failed; it changes nothing.
+It checks the format, that every required check for the event is there, that no value looks like a key or token, and that a `public` check carries a link or a command. With `--repo` it re-runs what it can: the key file and its fingerprint, `git verify-commit` against that key alone, the area files and index entry, the sha256 of each ABP and CLAUDE.md of that repository (at the named commit, if any), and that there is no HOLD.md. With `--keys` it checks `team-key` against that copy of team/keys.json (fetch it from https://raw.githubusercontent.com/SovereignWebsite/SovereignWebsite__IaC/dev/team/keys.json). It prints each check as verified, self-attested or failed; it changes nothing.

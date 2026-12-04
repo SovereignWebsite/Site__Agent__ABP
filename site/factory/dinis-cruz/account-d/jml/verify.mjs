@@ -9,15 +9,16 @@ import { tmpdir } from 'node:os';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 
-const [file] = process.argv.slice(2).filter((a, i, all) => !a.startsWith('--') && all[i - 1] !== '--repo');
+const [file] = process.argv.slice(2).filter((a, i, all) => !a.startsWith('--') && all[i - 1] !== '--repo' && all[i - 1] !== '--keys');
 const repo = process.argv.includes('--repo') ? process.argv[process.argv.indexOf('--repo') + 1] : null;
+const keysFile = process.argv.includes('--keys') ? process.argv[process.argv.indexOf('--keys') + 1] : null;
 if (!file) { console.error('usage: node verify.mjs <jml.json> [--repo <dir>]'); process.exit(2); }
 const raw = readFileSync(file, 'utf8');
 const j = JSON.parse(raw);
 const out = [];
 const say = (id, verdict, why) => out.push({ id, verdict, why });
 
-const CORE = ['name', 'session', 'key-published', 'signing-verified', 'area', 'instructs', 'mandate', 'reports-to', 'role',
+const CORE = ['name', 'session', 'key-published', 'team-key', 'signing-verified', 'area', 'instructs', 'mandate', 'reports-to', 'role',
   'abp', 'grant', 'claude-md', 'hold', 'repos', 'connectors', 'secrets', 'vaults', 'schedules', 'sessions'];
 const LEAVER = ['state-saved', 'handover', 'keys-retired', 'schedules-off', 'run-report', 'archived'];
 const STATUS = ['done', 'partial', 'missing', 'n/a'];
@@ -30,7 +31,7 @@ if (j.event === 'mover' && !j.change) say('format', 'failed', 'a mover says what
 const checks = Array.isArray(j.checks) ? j.checks : [];
 if (!Array.isArray(j.checks)) say('format', 'failed', 'checks must be a flat list of {group, id, label, status, proof, evidence, note}, not an object keyed or nested by group');
 const byId = Object.fromEntries(checks.map((c) => [c.id, c]));
-for (const id of [...CORE, ...(j.event === 'leaver' ? LEAVER : [])]) if (!byId[id]) say(id, 'failed', 'required check is absent');
+for (const id of [...CORE, ...(j.event === 'leaver' ? LEAVER : [])]) if (!byId[id]) say(id, 'failed', id === 'team-key' ? 'required check is absent (added 4 Dec 2026, version 1.1: does a live team/keys.json entry name this key?)' : 'required check is absent');
 
 // No secrets: values that look like keys or tokens
 const SECRET = /-----BEGIN [A-Z ]*PRIVATE KEY|gh[pousr]_[A-Za-z0-9]{20,}|github_pat_\w{20,}|sk-ant-[\w-]{10,}|AKIA[0-9A-Z]{16}|xox[baprs]-[\w-]{10,}|eyJ[\w-]{20,}\.[\w-]{20,}\./;
@@ -93,6 +94,17 @@ if (repo) {
     }
   }
   if (byId.hold) say('hold', existsSync(join(repo, 'HOLD.md')) ? 'failed' : 'verified', existsSync(join(repo, 'HOLD.md')) ? 'HOLD.md exists: the agent must stop' : 'no HOLD.md');
+}
+
+// team-key: a live entry in the Factory's team/keys.json must name this session's signing key (CI's Signers ignores a site key otherwise)
+if (keysFile) {
+  const team = JSON.parse(readFileSync(keysFile, 'utf8'));
+  const liveE = (team.keys || []).filter((k) => k.agent === j.agent && k.status !== 'superseded' && k.status !== 'retired');
+  const mine = JSON.stringify(byId['key-published'] || {}).match(/sha256:[0-9a-f]{16}/g) || [];
+  const tk = byId['team-key'];
+  if (!liveE.length) say('team-key', tk && tk.status !== 'n/a' && tk.status !== 'done' ? 'failed' : 'verified', `no live entry for ${j.agent}; checklist says ${tk ? tk.status : 'nothing'}`);
+  else if (liveE.some((k) => mine.includes(k.signing_fingerprint))) say('team-key', 'verified', `live entry names this key (${liveE.map((k) => k.signing_fingerprint).join(', ')})`);
+  else say('team-key', 'failed', `live entry names ${liveE.map((k) => k.signing_fingerprint).join(', ')}, this session signs with ${mine.join(', ') || 'no key given'}: CI's Signers will refuse its commits`);
 }
 
 const failed = out.filter((o) => o.verdict === 'failed');

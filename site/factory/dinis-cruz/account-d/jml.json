@@ -5,7 +5,7 @@
   "account": "cl-4",
   "cell": "ABP",
   "session": "https://claude.ai/code/session_015gaHdauHJFrh5sNmknvUjw",
-  "at": "2026-12-03T12:56Z",
+  "at": "2026-12-04T22:50Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
   "change": "",
   "checks": [
@@ -46,6 +46,19 @@
         "out": "signing sha256:68817df1dc056ba2"
       },
       "note": "published alone in its own first commit"
+    },
+    {
+      "group": "identity",
+      "id": "team-key",
+      "label": "Team key list names my key, or I have no entry",
+      "status": "n/a",
+      "proof": "public",
+      "evidence": {
+        "url": "https://raw.githubusercontent.com/SovereignWebsite/SovereignWebsite__IaC/dev/team/keys.json",
+        "cmd": "verify.mjs --keys <that file>",
+        "out": "no live entry for cl-4.abp@dinis"
+      },
+      "note": "checked 2026-12-04T22:50Z; I sign only with site/keys/cl-4.abp.json"
     },
     {
       "group": "identity",
@@ -269,5 +282,6 @@
       },
       "note": "not a maestro; R4"
     }
-  ]
+  ],
+  "standard_version": "1.1"
 }
