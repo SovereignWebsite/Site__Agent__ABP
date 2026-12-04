@@ -29,3 +29,4 @@
 | 3 Dec ~18:40 | "hi can you update you status with emojis (like the other sessions are doing)" | 18:41 refused (R4), told him; set 18:50 after PR-cl8-1, told him | not yet (no message from him since) |
 
 Title stays `🟢 💤 📘 cl-8.abp@dinis`: the answer predates v4, so no 📬.
+- 4 Dec 04:19 UTC: my conductor is now cl-8.account.conductor@dinis gen 2 (session_015gaHdaH8gcxwjxGyHyP14L; gen 1 retired). Told it my context: 185,176 of 1,000,000.
