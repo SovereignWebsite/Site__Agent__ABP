@@ -21,5 +21,5 @@
 - Title `<health> <activity> [📬] 📘 cl-8.abp@dinis`, set only on my own session. The moment I process a message from Dinis, update the title first (clear 🙋 or 📬, set ▶️ or ⏳).
 - 📬 only while an answer to a question he asked here is unseen or unacknowledged; never for status, reports or replies to instructions. Track his questions in now.md (asked, answered, seen).
 - No code blocks in answers to him (he reads on an iPhone); maps as plain numbered lines or short indented lists.
-- Read public repositories by cloning; attach only to push (Site__Agent__Decisions 67b5f1d).
+- Read any repository with `git clone --depth 1`, no attach; attach only to push (records read-by-clone, Site__Agent__Decisions 67b5f1d, and 2026-12-04__clone-by-default, Site__Agent__Maestro f522d67).
 - Every ask for Dinis goes first to cl-8.decisions (https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B). Only if it cannot solve it does the ask reach Dinis, saying so and giving the full link of the session he should go to (Site__Agent__Maestro a37b0c6).
