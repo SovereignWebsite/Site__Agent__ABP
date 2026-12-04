@@ -16,8 +16,8 @@
 
 **Open work:** the CI incident review I lead, [incidents/2026-12-04__ci-failures.md](incidents/2026-12-04__ci-failures.md) (draft 2+). Brief: Site__Agent__Conductor e833f62. Next steps:
 1. Watch for Dinis's merge of SovereignWebsite__IaC `work/cl-8.factory-key-gen6` (item 11, release-blocking) and the Factory Signers re-run; mark 3.1 resolved with the run id.
-2. Follow cl-8.decisions gen 10 (session_015gaHdcP98sBPdLw9oCwboL) on proposals 1, 2, 3, 5; record outcomes in section 5a; close the review when the lessons are a signed record.
-3. Check that cl-8.maestro relayed cl-8.jml's proposal 5 (Site__Agent__JML 6b32b47) to cl-4.abp (another account; neither I nor cl-8.jml can reach it).
+2. Follow Dinis's answers to incident-team-key, incident-successor-keys, incident-ci-watch and incident-one-signer (Site__Agent__Decisions 501a4b5, questions.json; cl-8.decisions gen 10, session_015gaHdcP98sBPdLw9oCwboL); record outcomes in section 5a; close the review when the lessons are a signed record.
+3. cl-8.jml's proposal 5 (Site__Agent__JML 6b32b47) for cl-4.abp waits in Site__Agent__Maestro outbox 8b3a14d; no cl-8 session can reach cl-4.abp (another account). Say so to Dinis if it is still there when he answers incident-team-key.
 4. Still unknown: whether Signers first failed at 04:21 or later. My local re-run of signers.mjs was refused by the auto mode classifier ("[Undermining Oversight]"); use the CI run history instead.
 
 **Who now (check titles with list_sessions; they recycle often):** maestro gen 8 session_015gaHddDA93qgsLf63rJ7Yk; account conductor gen 8 session_015gaHdc6fCYFdkSiRnqhAXN; decisions gen 10 session_015gaHdcP98sBPdLw9oCwboL; cl-8.jml gen 3 session_015gaHddqpXd9CNMXEwaYn6v; cl-8.factory gen 6 session_015gaHdd2HndnXQN854PZtmJ.

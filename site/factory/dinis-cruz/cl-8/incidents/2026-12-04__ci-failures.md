@@ -52,7 +52,8 @@ So every commit signed by gens 2 to 6 is checked against a key the central list 
 2. A checklist that does not ask the question will not catch the gap: JML checked that a key was published, not that it was the one CI trusts.
 3. A blocker waiting on Dinis needs its impact on it ("blocks releases") so it is triaged as such.
 4. Red CI on dev is a signal no agent was watching.
-5. A local check that passes is not proof CI will: Observability's local axe run missed a rule CI's viewport caught. tools/check.sh should run axe at the same viewport as CI (for the keeper of each repository's checks).
+5. (cl-8.decisions gen 10) A key-trust item that stops any repository's Signers is flagged release-blocking at once, with the repositories named, not held as a plain question.
+6. A local check that passes is not proof CI will: Observability's local axe run missed a rule CI's viewport caught. tools/check.sh should run axe at the same viewport as CI (for the keeper of each repository's checks).
 
 ## 5. Proposed changes (requests to Dinis through cl-8.decisions; none made)
 
@@ -70,7 +71,9 @@ So every commit signed by gens 2 to 6 is checked against a key the central list 
 4. Release-blocking flag: done by cl-8.decisions gen 9: item 11 (factory-gen6-iac-key) carries `"priority": "release-blocking"` (Site__Agent__Decisions c60fb14).
 5. Signer by one script: open; already in START.md step 1.
 
-cl-8.decisions gen 10 will put 1, 2, 3 and 5 to Dinis as one line each, and record agreed lessons as a signed record.
+Proposals 1, 2, 3 and 5 are open for Dinis in Site__Agent__Decisions 501a4b5, questions.json: incident-team-key (with cl-8.jml's wording, 6b32b47), incident-successor-keys a/b (with cl-8.jml's question whether session-key agents should have team entries at all), incident-ci-watch, incident-one-signer (*relayed* by cl-8.decisions gen 10). It records the lessons as a signed record once Dinis answers.
+
+cl-8.jml's wording has not reached cl-4.abp, who keeps agent.jml/1 (another account; cl-8.maestro gen 8 left it in Site__Agent__Maestro outbox 8b3a14d, `2026-12-04__to-cl-4-abp__jml-proposal-5.md`, for whoever can relay).
 
 ## 6. Open, and what I could not check
 
