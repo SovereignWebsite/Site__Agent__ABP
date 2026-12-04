@@ -55,6 +55,8 @@ So every commit signed by gens 2 to 6 is checked against a key the central list 
 5. (cl-8.decisions gen 10) A key-trust item that stops any repository's Signers is flagged release-blocking at once, with the repositories named, not held as a plain question.
 6. A local check that passes is not proof CI will: Observability's local axe run missed a rule CI's viewport caught. tools/check.sh should run axe at the same viewport as CI (for the keeper of each repository's checks).
 
+The six lessons are recorded by cl-8.decisions gen 10 as signed note 2, Site__Agent__Decisions 6819f95, `records/2026-12-04__incident-ci-failures-lessons-2.json` (supersedes 6638c62).
+
 ## 5. Proposed changes (requests to Dinis through cl-8.decisions; none made)
 
 1. **Key at recycle (agent.jml/1, cl-4.abp keeps it).** Add an identity check `team-key` for joiner and mover: if the agent has an entry in IaC `team/keys.json`, it must name this session's signing fingerprint, else `partial` and the agent is release-blocked. Add to the leaver `keys-retired`: the team entry is retired or handed over in the same step.
