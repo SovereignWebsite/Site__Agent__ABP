@@ -1,7 +1,7 @@
 #!/usr/bin/env node
-// Refuse any file over 2 MB (2,097,152 bytes) on its way to Git, unless a decision record signed off by Dinis Cruz
+// Refuse any file over 500 KB (512,000 bytes) on its way to Git, unless a decision record signed off by Dinis Cruz
 // names it by path and sha256. Draft by c.abp, 29 Nov 2026, from Dinis Cruz's rule as relayed by c.maestro and
-// conductor.c: first "no agent should be pushing to GitHub anything bigger than 500K, at all" (~12:10 UTC), then 2 MB per file (~13:55 UTC).
+// conductor.c: 500 KB (~12:10 UTC), then 2 MB (~13:55 UTC); R13 in abp/policies.json now says 500 KB, Dinis Cruz, 30 Nov 2026.
 //   node size-check.mjs --staged             what is staged now (a pre-commit step)
 //   node size-check.mjs <base> <head>        every blob new in base..head, in EVERY commit, not only the tip (CI);
 //                                            base '-' checks the whole history of head
@@ -13,7 +13,7 @@
 // record is checked by review (and by CI if records may only be changed by a signed commit from a key Dinis holds).
 // Exit 0: nothing refused. Exit 1: something refused (each listed). Exit 2: the check itself failed (fail closed).
 import { execFileSync } from 'node:child_process'; import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto'
-const LIMIT = Number(process.env.SIZE_LIMIT_BYTES || 2097152)
+const LIMIT = Number(process.env.SIZE_LIMIT_BYTES || 512000)
 const RECORDS = process.env.SIZE_RECORDS || 'decisions/size-exceptions'
 const git = (a, input) => execFileSync('git', a, { maxBuffer: 1 << 30, input })
 const ZERO = /^0+$/

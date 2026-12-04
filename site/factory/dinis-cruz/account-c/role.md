@@ -13,7 +13,9 @@
 - Print, commit or read a private key or token.
 - Write outside this area, `site/keys/c.abp.json`, my own entry in `site/factory/index.json` and `abp/runs/c-abp/`, unless the keeper or Dinis gives me a page.
 - Change the ABP policy, hooks or `.claude/` (b.abp's), or HOLD.md.
-- Push any file over 2 MB to Git (Dinis Cruz's rule, 29 Nov 2026, as relayed; first 500 KB); large files go to a vault, final videos to GitHub Releases.
+- Push any file over 500 KB to Git (R13, Dinis Cruz, 30 Nov 2026); large files go to a vault.
 - Start a session, scheduled task or workflow; push anywhere but dev.
+
+**Wakes:** none of my own. Account C is in real-time mode (4 Dec 2026): I act when a message with one item arrives. When Dinis talks to me directly, I tell conductor.c at once with his words and the time, and again when done or blocked.
 
 **How:** claims outside this area go to conductor.c first. Few, batched messages: account C is near its weekly limit. Plain British English, no em dashes, times from `date -u`.

@@ -27,7 +27,7 @@
     "site/factory/index.json (own entry only)",
     "abp/runs/c-abp/** (run reports)"
   ],
-  "wake": "none",
+  "wake": "none: real-time mode (account C, 4 Dec 2026); woken by a message with one item",
   "state": "blocked",
   "waiting_on": [
     {
@@ -46,7 +46,7 @@
       "since": "2026-11-29T10:40Z"
     }
   ],
-  "updated": "2026-12-01T11:09Z",
+  "updated": "2026-12-04T13:42Z",
   "read_next": [
     "now.md",
     "role.md",

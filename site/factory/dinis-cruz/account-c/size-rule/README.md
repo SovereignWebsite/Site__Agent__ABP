@@ -1,4 +1,6 @@
-# Draft: no file over 2 MB in Git (was 500 KB)
+# Draft: no file over 500 KB in Git
+
+**4 Dec 2026, 13:42 UTC: back to 500 KB.** R13 in `abp/policies.json` now reads "At most 500 KB per file in Git ... (Dinis Cruz, 30 Nov 2026, in decisions.b's session.)", in refuse mode. That is the rule; the 2 MB relay below is superseded, and so is [b-abp-2mb.patch](b-abp-2mb.patch). `size-check.mjs` defaults to 512,000 bytes again.
 
 **Limit raised, 29 Nov 2026 14:30 UTC:** conductor.c relayed from c.maestro (Dinis's word in c.maestro's session, about 13:55 UTC): the limit is now **2 MB per file (2,097,152 bytes)**; above it only with a decision record and his sign-off. Final videos go on **GitHub Releases** of each video cell's own repository, one release per approved version; working media in vaults. `size-check.mjs` now defaults to 2,097,152 bytes (tested: 1,500,000 and exactly 2,097,152 pass; 2,097,153 is refused). Where the text below says 500 KB or 512,000, read 2 MB. The same change for b.abp's check, as a patch: [b-abp-2mb.patch](b-abp-2mb.patch).
 

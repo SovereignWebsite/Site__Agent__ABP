@@ -22,6 +22,8 @@ Updated 29 Nov 2026, 10:40 UTC (`date -u`).
 
 **1 Dec, 11:09 UTC:** conductor.c refreshed again; its fifth session is session_01Kw9UwD3L8zyf39bRYUrKqc (agent.json `reports_to`). Nothing else new.
 
+**4 Dec, 13:42 UTC:** account C is in real-time mode (conductor.c, relaying c.maestro, Dinis about 13:35 UTC): woken only by a message with one item; when Dinis talks to me directly, tell conductor.c at once with his words and the time. I hold no timer wakes (never set one). The size rule is 500 KB again (R13, Dinis 30 Nov); my check updated, the 2 MB patch withdrawn.
+
 **Open:**
 - **Blocked: I could not tell conductor.c.** 29 Nov about 10:40 UTC, `send_message` to conductor.c was denied by this repository's hook: "ABP R4: send_message: no session or schedule without the owner." No c-abp role grants it. Not worked round. Dinis: please relay to conductor.c that the pack is at commit 1f9af65, or ask b.abp to grant c-abp `claude-code-remote__send_message`.
 - Waiting for the film lead's questions, in batches, through conductor.c.
