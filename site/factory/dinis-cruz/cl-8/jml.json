@@ -1,13 +1,13 @@
 {
   "schema": "agent.jml/1",
-  "event": "joiner",
+  "event": "mover",
   "agent": "cl-8.abp@dinis",
   "account": "cl-8",
   "cell": "governance",
   "session": "https://claude.ai/code/session_015gaHdcZxXDiojSYYZHfQcK",
-  "at": "2026-12-03T15:55Z",
+  "at": "2026-12-04T01:54Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
-  "change": "",
+  "change": "grant: Dinis added a cl-8-abp role to abp/policies.json (b038d5e); the policy file's sha256 changed with it",
   "checks": [
     {
       "group": "identity",
@@ -129,13 +129,13 @@
       "evidence": {
         "items": [
           {
-            "repo": "SovereignWebsite/Site__Agent__ABP@0a1f5d0",
+            "repo": "SovereignWebsite/Site__Agent__ABP@b038d5e",
             "path": "abp/policies.json",
-            "sha256": "12bc23d40383b11b",
-            "note": "v0.2.0, mode observe, breakers on R3, R6, R8, R5"
+            "sha256": "8b6271891223115e",
+            "note": "v0.2.0, mode observe, breakers on R3, R6, R8, R5; role cl-8-abp"
           },
           {
-            "repo": "SovereignWebsite/Site__Agent__ABP@0a1f5d0",
+            "repo": "SovereignWebsite/Site__Agent__ABP@b038d5e",
             "path": "site/policy/abp.json",
             "sha256": "f83795878d9f0048"
           }
@@ -147,13 +147,13 @@
       "group": "policy",
       "id": "grant",
       "label": "My grant in the ABP",
-      "status": "partial",
-      "proof": "session",
+      "status": "done",
+      "proof": "public",
       "evidence": {
-        "tool": "SessionStart hook",
-        "result": "This session is UNIDENTIFIED (no agent key)."
+        "url": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/b038d5e/abp/policies.json",
+        "quote": "granted: Dinis Cruz, 4 Dec 2026 ~01:52 UTC, in cl-8.maestro's session ... \"the answer is, of course, yes to all of them\""
       },
-      "note": "no cl-8-abp role in abp/policies.json (roles: a-abp, b-abp). Writes logged, not blocked"
+      "note": "role cl-8-abp: writes my area, my key, site/factory/index.json, abp/runs/**; send_message, read-only session tools, my own title; never starts or archives a session. Hook names this session cl-8-abp-sovereignwebsite"
     },
     {
       "group": "policy",
@@ -164,7 +164,7 @@
       "evidence": {
         "items": [
           {
-            "repo": "SovereignWebsite/Site__Agent__ABP@0a1f5d0",
+            "repo": "SovereignWebsite/Site__Agent__ABP@b038d5e",
             "path": "CLAUDE.md",
             "sha256": "52c688d9e1231754"
           }

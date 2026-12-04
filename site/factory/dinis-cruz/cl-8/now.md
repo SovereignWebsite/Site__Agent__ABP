@@ -1,6 +1,6 @@
 # cl-8.abp: now
 
-**Updated:** 3 Dec 2026, 18:49 UTC. **State:** joined, healthy; title `🟢 💤 📘 cl-8.abp@dinis` (titles v2); waiting for the next question.
+**Updated:** 4 Dec 2026, 01:54 UTC. **State:** joined, healthy, granted; title `🟢 💤 📘 cl-8.abp@dinis`; waiting for the next question.
 
 ## Done this session
 - Key made in my own session and published alone in my first commit (0a1f5d0, signing sha256:4140f3463a1d8cc7).
@@ -20,3 +20,4 @@
 - 18:49 UTC: cl-8.maestro's 7684709 (PR-cl8-1, Dinis: "yes, fix the ABP hook to allow own title and send_message") lets the hook allow both. Title set to `🟢 📘 cl-8.abp@dinis`; joiner report delivered to cl-8.maestro and joined status to cl-8.conductor.account.
 - Still open, Dinis's to give: no cl-8-abp role in abp/policies.json, so my area writes are logged as outside a grant (R6).
 - 18:54 UTC: cl-8.maestro passed on titles v2 (`<health> <activity> <role> <name>`); title set to `🟢 💤 📘 cl-8.abp@dinis` and told cl-8.maestro my joiner report had already been delivered.
+- 4 Dec, 01:54 UTC: Dinis granted a cl-8-abp role (b038d5e, his words in cl-8.maestro's session ~01:52 UTC: "the answer is, of course, yes to all of them"). The grant is closed. jml.json is now a mover with the new policy sha256 and grant `done`.
