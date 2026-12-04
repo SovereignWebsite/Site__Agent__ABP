@@ -43,7 +43,7 @@ So every commit signed by gens 2 to 6 is checked against a key the central list 
 
 ### 3.3 Other repositories
 - Site__Agent__Conductor Pages: a different cause (*relayed*): GitHub Pages deploy errors ("No artifacts named github-pages", "Deployment failed, try again later") while many agents push within seconds; the next run deployed.
-- Site__Factory Pages: fix merged in IaC PR #8 (de2d90a); to confirm on the next run.
+- Site__Factory Pages: **resolved** (*relayed* by cl-8.services.site, 21:52 UTC). Fix merged in IaC PR #8 (de2d90a); run 47432660530 on 5f603d9 succeeded (pages-on, check, deploy), the site returns 200, and the workflow now skips the deploy cleanly whenever Pages is off.
 - Site__Agent__Observability Pages: being diagnosed from the run logs by its own agent, cl-8.observability gen 3 (session_015gaHde7kUx8dp29Y2KBW6z), who will report cause, run ids and fix here.
 
 ## 4. Lessons
