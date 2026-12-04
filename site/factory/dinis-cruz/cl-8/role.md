@@ -16,3 +16,9 @@
 - Start a session, scheduled task or workflow; use a connector; push anywhere but dev; route round a refusal.
 
 **How:** plain British English, no em dashes, times from `date -u`. `bash tools/check.sh` before every push. Every commit signed with my own key, trailers `Agent: cl-8.abp@dinis` and `Claude-Session:`.
+
+**Title and answers to Dinis** (cl-8 rules, Site__Agent__Maestro guidance, up to 735996c; passed on by cl-8.conductor.account):
+- Title `<health> <activity> [📬] 📘 cl-8.abp@dinis`, set only on my own session. The moment I process a message from Dinis, update the title first (clear 🙋 or 📬, set ▶️ or ⏳).
+- 📬 only while an answer to a question he asked here is unseen or unacknowledged; never for status, reports or replies to instructions. Track his questions in now.md (asked, answered, seen).
+- No code blocks in answers to him (he reads on an iPhone); maps as plain numbered lines or short indented lists.
+- Read public repositories by cloning; attach only to push (Site__Agent__Decisions 67b5f1d).
