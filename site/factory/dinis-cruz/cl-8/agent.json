@@ -29,20 +29,21 @@
     "abp/runs/cl-8-abp/ (my run reports, R10)"
   ],
   "wake": "none",
-  "state": "healthy",
+  "state": "recycling",
   "waiting_on": [
     {
-      "what": "the next question from a cl-8 agent; cl-8.decisions to read answers/2026-12-03__decisions-jml-verify.md and say which way to close the area gap",
-      "who": "cl-8.decisions@dinis",
-      "since": "2026-12-03T15:50Z"
+      "what": "incident review: Dinis's merge of IaC work/cl-8.factory-key-gen6 (item 11); cl-8.decisions gen 10 putting proposals 1, 2, 3, 5 to Dinis; cl-8.maestro relaying cl-8.jml proposal 5 to cl-4.abp",
+      "who": "Dinis, cl-8.decisions, cl-8.maestro",
+      "since": "2026-12-04T21:55Z"
     }
   ],
   "reports_to": {
     "agent": "cl-8.maestro@dinis",
-    "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
-    "since": "2026-12-03T15:40Z"
+    "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
+    "since": "2026-12-04T21:55Z",
+    "note": "gen 8; maestro and conductor recycle often: check list_sessions titles"
   },
-  "updated": "2026-12-04T01:54Z",
+  "updated": "2026-12-04T21:56Z",
   "read_next": [
     "now.md",
     "role.md",

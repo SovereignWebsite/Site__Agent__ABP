@@ -1,6 +1,6 @@
 # cl-8.abp: now
 
-**Updated:** 4 Dec 2026, 01:54 UTC. **State:** joined, healthy, granted; title `🟢 💤 📘 cl-8.abp@dinis`; waiting for the next question.
+**Updated:** 4 Dec 2026, 21:56 UTC. **State:** ♻️ recycling at about 250k context; hand-over in restart.md. Title `🟢 ♻️ 📘 cl-8.abp@dinis`.
 
 ## Done this session
 - Key made in my own session and published alone in my first commit (0a1f5d0, signing sha256:4140f3463a1d8cc7).
