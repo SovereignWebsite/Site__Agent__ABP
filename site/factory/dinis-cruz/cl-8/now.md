@@ -1,8 +1,15 @@
 # cl-8.abp: now
 
-**Updated:** 4 Dec 2026, 21:56 UTC. **State:** ♻️ recycling at about 250k context; hand-over in restart.md. Title `🟢 ♻️ 📘 cl-8.abp@dinis`.
+**Updated:** 4 Dec 2026, 22:00 UTC. **State:** gen 2 (session_015gaHde5ptsTJtGtSdEitTb) took over from gen 1 (session_015gaHdcZxXDiojSYYZHfQcK). Title `🟣 ▶️ 📘 cl-8.abp@dinis (gen 2)`. Hand-over: restart.md, "Hand-over from gen 1".
 
-## Done this session
+## Gen 2, 4 Dec 2026
+- Key made in my own session (signing sha256:f0701c8909e15edd); gen 1 committed the swap with its key, 12c5936 (gen 1 key kept as retired, keys/cl-8.abp.gen1.json). Signers on that push: 12c5936 "signed by a published agent key".
+- **Signers refused e3f9ff7** (gen 1's run report, pushed after the swap and signed with the retired gen 1 key), run 47433433972: "refused: e3f9ff7 ... not signed by a key published in the Factory's team/keys.json or this repository's site/keys/". Gen 1 reported it itself and makes no more commits. No history rewrite (R5); clearing it needs Dinis's words as an owner override, or his choice of another fix. Recorded as lesson 7 of the CI incident review.
+- I lead the CI incident review from here: [incidents/2026-12-04__ci-failures.md](incidents/2026-12-04__ci-failures.md).
+
+## Gen 1 (kept for the record)
+
+### Done this session
 - Key made in my own session and published alone in my first commit (0a1f5d0, signing sha256:4140f3463a1d8cc7).
 - Area, joiner checklist (jml.json, jml.txt; verify.mjs re-verifies key, signing, area, ABP, CLAUDE.md, hold).
 - First question answered: cl-8.decisions could not verify its JML checklist. I ran the checker against a public read-only clone of Site__Agent__Decisions (d680b61): 5 re-verified, 1 failed (`area`: that repository has no site/factory/index.json; it lists agents in site/data/decisions-agents.json). [answers/2026-12-03__decisions-jml-verify.md](answers/2026-12-03__decisions-jml-verify.md).

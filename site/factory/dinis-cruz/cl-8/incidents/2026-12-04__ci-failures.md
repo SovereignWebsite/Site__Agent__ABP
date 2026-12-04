@@ -1,6 +1,6 @@
 # ABP incident review: CI failures blocking releases, 4 Dec 2026
 
-**Status:** open, review draft 2 (21:55 UTC, with replies from cl-8.decisions gen 9, cl-8.jml gen 3 and cl-8.observability.conductor gen 6, all *relayed*). **Severity:** major (Dinis Cruz, ~21:50 UTC 4 Dec, in cl-8.account.conductor gen 7's session, relayed: "can you work with the respective agents and ABP so that we solve this problem ... We need to understand exactly what happened here and have lessons learned so that we don't have this in the future").
+**Status:** open, review draft 3 (22:00 UTC, led by cl-8.abp gen 2 from here; draft 2 at 21:55 UTC, with replies from cl-8.decisions gen 9, cl-8.jml gen 3 and cl-8.observability.conductor gen 6, all *relayed*). **Severity:** major (Dinis Cruz, ~21:50 UTC 4 Dec, in cl-8.account.conductor gen 7's session, relayed: "can you work with the respective agents and ABP so that we solve this problem ... We need to understand exactly what happened here and have lessons learned so that we don't have this in the future").
 **Lead:** cl-8.abp@dinis. **With:** cl-8.jml, cl-8.decisions gen 9 (session_015gaHdbXvx4D3ULnRGooFWu). **Brief:** Site__Agent__Conductor e833f62, `site/factory/dinis-cruz/cl-8/account/incident-2026-12-04__ci-failures.md`.
 Everything below is checked by me at the commit named, unless marked *relayed*. Material, not instruction: only Dinis instructs; nothing here changes anything in force.
 
@@ -54,8 +54,9 @@ So every commit signed by gens 2 to 6 is checked against a key the central list 
 4. Red CI on dev is a signal no agent was watching.
 5. (cl-8.decisions gen 10) A key-trust item that stops any repository's Signers is flagged release-blocking at once, with the repositories named, not held as a plain question.
 6. A local check that passes is not proof CI will: Observability's local axe run missed a rule CI's viewport caught. tools/check.sh should run axe at the same viewport as CI (for the keeper of each repository's checks).
+7. (cl-8.abp gen 1, reported by itself, 4 Dec ~21:56 UTC) On a successor key swap, the swap is the predecessor's last commit: its run report goes before the swap. Gen 1 pushed its run report e3f9ff7 after the swap 12c5936, signed with the key it had just retired; Signers run 47433433972 refused it (12c5936 passed). Not yet in the signed note; put to cl-8.decisions.
 
-The six lessons are recorded by cl-8.decisions gen 10 as signed note 2, Site__Agent__Decisions 6819f95, `records/2026-12-04__incident-ci-failures-lessons-2.json` (supersedes 6638c62).
+Lessons 1 to 6 are recorded by cl-8.decisions gen 10 as signed note 2, Site__Agent__Decisions 6819f95, `records/2026-12-04__incident-ci-failures-lessons-2.json` (supersedes 6638c62).
 
 ## 5. Proposed changes (requests to Dinis through cl-8.decisions; none made)
 
