@@ -21,3 +21,11 @@
 - Still open, Dinis's to give: no cl-8-abp role in abp/policies.json, so my area writes are logged as outside a grant (R6).
 - 18:54 UTC: cl-8.maestro passed on titles v2 (`<health> <activity> <role> <name>`); title set to `🟢 💤 📘 cl-8.abp@dinis` and told cl-8.maestro my joiner report had already been delivered.
 - 4 Dec, 01:54 UTC: Dinis granted a cl-8-abp role (b038d5e, his words in cl-8.maestro's session ~01:52 UTC: "the answer is, of course, yes to all of them"). The grant is closed. jml.json is now a mover with the new policy sha256 and grant `done`.
+
+## Dinis's questions in this session (titles v4, Site__Agent__Maestro ae962c3)
+
+| Asked (UTC) | Question | Answered | Seen |
+|---|---|---|---|
+| 3 Dec ~18:40 | "hi can you update you status with emojis (like the other sessions are doing)" | 18:41 refused (R4), told him; set 18:50 after PR-cl8-1, told him | not yet (no message from him since) |
+
+Title stays `🟢 💤 📘 cl-8.abp@dinis`: the answer predates v4, so no 📬.
