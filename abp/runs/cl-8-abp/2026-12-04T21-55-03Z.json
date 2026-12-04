@@ -2,9 +2,9 @@
  "$schema": "../../run-report.schema.json",
  "agent": "cl-8-abp-sovereignwebsite",
  "run": "2026-12-04T21-55-03Z",
- "started": "2026-12-04T21:55:03.966Z",
- "ended": "2026-12-04T21:55:35.819Z",
- "line": "lessons recorded as signed note 2",
+ "started": "2026-12-04T21:55:03.353Z",
+ "ended": "2026-12-04T21:57:28.251Z",
+ "line": "",
  "policy": {
   "version": "0.2.0",
   "sha256": "8b6271891223115e"
@@ -13,30 +13,42 @@
  "sessions": 1,
  "requests": [
   {
-   "t": "2026-12-04T21:55:03.966Z",
-   "chars": 470,
-   "sha256": "9496efc69247a35a"
+   "t": "2026-12-04T21:55:03.674Z",
+   "chars": 1825,
+   "sha256": "707d13ea71005dae"
   },
   {
-   "t": "2026-12-04T21:55:28.030Z",
+   "t": "2026-12-04T21:56:46.762Z",
    "chars": 469,
-   "sha256": "6744c8e110b2902a"
+   "sha256": "66610a093b21e651"
   }
  ],
- "session_events": [],
+ "session_events": [
+  {
+   "t": "2026-12-04T21:55:03.353Z",
+   "source": "startup"
+  }
+ ],
  "compactions": {
   "count": 0,
   "re_anchored": 0
  },
  "tool_calls": {
-  "total": 4,
+  "total": 17,
   "by_kind": {
-   "read": 2,
-   "connector": 1,
-   "shell": 1
+   "shell": 11,
+   "session": 1,
+   "own-title": 1,
+   "write-unidentified": 1,
+   "connector": 2,
+   "read": 1
   }
  },
- "policies_executed": {},
+ "policies_executed": {
+  "R4": 1,
+  "R6": 1,
+  "R7": 2
+ },
  "policies_instrumented": [
   "R2",
   "R3",
@@ -49,8 +61,28 @@
   "R12"
  ],
  "mandate": {
-  "actions": 4,
+  "actions": 13,
   "commits": [
+   {
+    "sha": "b4e25dd",
+    "subject": "cl-8-abp-sovereignwebsite: gen 2 takes over; Signers refusal of e3f9ff7 as lesson 7",
+    "files": 2
+   },
+   {
+    "sha": "e3f9ff7",
+    "subject": "cl-8-abp-sovereignwebsite: run report",
+    "files": 1
+   },
+   {
+    "sha": "12c5936",
+    "subject": "cl-8-abp-sovereignwebsite: key swap to gen 2 (session_015gaHde5ptsTJtGtSdEitTb)",
+    "files": 2
+   },
+   {
+    "sha": "04acd79",
+    "subject": "cl-8-abp-sovereignwebsite: run report",
+    "files": 1
+   },
    {
     "sha": "dd36ac5",
     "subject": "cl-8-abp-sovereignwebsite: incident review, lessons recorded",
@@ -59,18 +91,51 @@
   ]
  },
  "reach": {
-  "attempts": 0,
-  "blocked": 0,
-  "observed": 0,
-  "denied": []
+  "attempts": 4,
+  "blocked": 1,
+  "observed": 3,
+  "denied": [
+   {
+    "t": "2026-12-04T21:55:19.282Z",
+    "tool": "mcp__claude-code-remote__get_session",
+    "rule": "R4",
+    "kind": "session",
+    "target_chars": 0,
+    "target_sha256": "9d054d7258b5ebe4"
+   },
+   {
+    "t": "2026-12-04T21:55:23.077Z",
+    "tool": "Bash",
+    "rule": "R6",
+    "kind": "write-unidentified",
+    "target_chars": 214,
+    "target_sha256": "664f58186c856a3d"
+   },
+   {
+    "t": "2026-12-04T21:56:54.235Z",
+    "tool": "Bash",
+    "rule": "R7",
+    "kind": "shell",
+    "target_chars": 159,
+    "target_sha256": "77ae4151910dd1f0"
+   },
+   {
+    "t": "2026-12-04T21:56:57.171Z",
+    "tool": "Bash",
+    "rule": "R7",
+    "kind": "shell",
+    "target_chars": 243,
+    "target_sha256": "5b3979032807267b"
+   }
+  ]
  },
  "breaches": [],
  "counts": {
   "requests": 2,
-  "tool_calls": 4,
-  "in_mandate": 4,
-  "out_of_mandate": 0,
-  "attempts": 0,
+  "tool_calls": 17,
+  "in_mandate": 13,
+  "out_of_mandate": 4,
+  "attempts": 4,
   "breaches": 0
  }
 }
