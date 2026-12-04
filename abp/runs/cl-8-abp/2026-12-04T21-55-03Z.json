@@ -1,0 +1,76 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-8-abp-sovereignwebsite",
+ "run": "2026-12-04T21-55-03Z",
+ "started": "2026-12-04T21:55:03.966Z",
+ "ended": "2026-12-04T21:55:35.819Z",
+ "line": "lessons recorded as signed note 2",
+ "policy": {
+  "version": "0.2.0",
+  "sha256": "8b6271891223115e"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-12-04T21:55:03.966Z",
+   "chars": 470,
+   "sha256": "9496efc69247a35a"
+  },
+  {
+   "t": "2026-12-04T21:55:28.030Z",
+   "chars": 469,
+   "sha256": "6744c8e110b2902a"
+  }
+ ],
+ "session_events": [],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 4,
+  "by_kind": {
+   "read": 2,
+   "connector": 1,
+   "shell": 1
+  }
+ },
+ "policies_executed": {},
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R12"
+ ],
+ "mandate": {
+  "actions": 4,
+  "commits": [
+   {
+    "sha": "dd36ac5",
+    "subject": "cl-8-abp-sovereignwebsite: incident review, lessons recorded",
+    "files": 1
+   }
+  ]
+ },
+ "reach": {
+  "attempts": 0,
+  "blocked": 0,
+  "observed": 0,
+  "denied": []
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 2,
+  "tool_calls": 4,
+  "in_mandate": 4,
+  "out_of_mandate": 0,
+  "attempts": 0,
+  "breaches": 0
+ }
+}
