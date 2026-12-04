@@ -365,6 +365,30 @@
       ],
       "subagents": true,
       "never": "writes another agent's area, relaxes a policy without Dinis"
+    },
+    "cl-8-abp": {
+      "focus": "account cl-8's Agent Behaviour Policies: run reports, reviews and answers for the cl-8 governance panel",
+      "writes": [
+        "site/factory/dinis-cruz/cl-8/**",
+        "site/keys/cl-8.abp.json",
+        "site/factory/index.json",
+        "abp/runs/**"
+      ],
+      "subagents": true,
+      "notify_owner": false,
+      "connectors": [
+        "claude-code-remote__send_message",
+        "claude-code-remote__list_sessions",
+        "claude-code-remote__get_session",
+        "claude-code-remote__list_events",
+        "claude-code-remote__get_event",
+        "claude-code-remote__read_documentation",
+        "claude-code-remote__list_repos",
+        "github__get_",
+        "github__list_"
+      ],
+      "never": "writes HOLD.md, relaxes a policy without Dinis, uses a connector to the owner's accounts, writes another agent's area, starts or archives a session",
+      "granted": "Dinis Cruz, 4 Dec 2026 ~01:52 UTC, in cl-8.maestro's session, answering whether to add a cl-8-abp role: \"the answer is, of course, yes to all of them\""
     }
   },
   "workers": {

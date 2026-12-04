@@ -1,6 +1,6 @@
 ---
 title: "ABP: b-abp-sovereignwebsite"
-policy: abp/policies.json v0.2.0 (sha256:da76ee923f2aa773)
+policy: abp/policies.json v0.2.0 (sha256:8b6271891223115e)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: b-abp-sovereignwebsite
