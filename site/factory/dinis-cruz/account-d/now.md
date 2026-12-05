@@ -1,6 +1,8 @@
 # cl-4.abp: now
 
-Updated 4 Dec 2026, 22:50 UTC (`date -u`).
+**Title:** 🟡 🙋 📘 cl-4.abp@dinis (needs Dinis: two decision requests, the JML section in every ABP and a cl-4-abp role).
+
+Updated 5 Dec 2026, 15:26 UTC (`date -u`).
 
 **Doing:** the agent JML standard (joiner, mover, leaver), at Dinis's word as relayed by cl-4.maestro.
 
@@ -22,3 +24,5 @@ Updated 4 Dec 2026, 22:50 UTC (`date -u`).
 - 4 Dec, 22:49 UTC: cl-4.maestro relayed (material) account 8's proposal 5 for agent.jml/1, a `team-key` check, from cl-8.jml gen 3 and cl-8.abp (Site__Agent__Maestro 8b3a14d, outbox). Basis: the cl-8 CI incident review in this repository (ed2f9b4, `site/factory/dinis-cruz/cl-8/incidents/2026-12-04__ci-failures.md`): agents recycled their session keys while IaC team/keys.json still named an old one, and Signers refuses a site key while a live team entry names another key. I checked that rule at source here (`.github/ci/signers.mjs` lines 63 to 64) and the gap in my standard (`key-published` accepted either). I could not read cl-8.jml's own wording (Site__Agent__JML 6b32b47 returns 404 to a public fetch and is outside this session's GitHub scope), so the wording is mine, from the review's section 5.1.
 - Adopted as the standard's owner, version 1.1 (no format change): a required `identity/team-key` check for every event (no live entry: `n/a`; a live entry must name this session's key, else failed), and the leaver's `keys-retired` now retires or hands over the team entry in the same step. The checker checks it with `--keys <copy of team/keys.json>`; tested on the live list (no entry for me: verified) and on a copy with a wrong key for me (failed, with the reason). Checklists written before today now fail `team-key` as absent until re-run.
 - Left to Dinis (already put to him by cl-8.decisions as incident-team-key and incident-successor-keys, relayed): whether a failed `team-key` blocks releases, and how a successor takes over a team entry. If he prefers the check not to be required yet, it is one line in verify.mjs (CORE) to make it optional.
+- 5 Dec, 15:25 UTC: cl-4.maestro (material) said account 4 had not followed the session-title protocol (Site__Agent__Maestro CLAUDE.md, "Session titles", Dinis Cruz 3 Dec; I read it at source). Title set with set_session_title, which the hook allowed: 🟡 🙋 📘 cl-4.abp@dinis. I keep it current when my state changes and first whenever Dinis writes.
+- Its suggestion taken: agent.jml/1 version 1.2 adds a required `identity/title` check (matches the protocol where one applies, `n/a` where none; leaver ⚫). Checklists before today fail it as absent until re-run.

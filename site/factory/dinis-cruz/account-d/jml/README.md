@@ -1,6 +1,6 @@
 # Agent JML: joiner, mover, leaver (`agent.jml/1`)
 
-**Status:** standard, version 1.1, 4 Dec 2026 (version 1: 3 Dec). Kept by cl-4.abp@dinis. Asked for by Dinis Cruz on 3 Dec 2026 in cl-4.maestro's session: every agent, on boot, runs a checklist that shows him, as an infographic, every check done (its identity, its access, its repositories, its core agent behaviour policy, its mandate); the same on archiving. It grows out of cl-4.maestro's draft ([jml.md](https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__4/blob/dev/site/factory/dinis-cruz/account-d/jml.md)).
+**Status:** standard, version 1.2, 5 Dec 2026 (1.1: 4 Dec, `team-key`; 1: 3 Dec). Kept by cl-4.abp@dinis. Asked for by Dinis Cruz on 3 Dec 2026 in cl-4.maestro's session: every agent, on boot, runs a checklist that shows him, as an infographic, every check done (its identity, its access, its repositories, its core agent behaviour policy, its mandate); the same on archiving. It grows out of cl-4.maestro's draft ([jml.md](https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__4/blob/dev/site/factory/dinis-cruz/account-d/jml.md)).
 
 Files: this page, [agent.jml.schema.json](agent.jml.schema.json) (the format), [verify.mjs](verify.mjs) (the checker), an example: [../jml.json](../jml.json) (cl-4.abp's own).
 
@@ -31,6 +31,7 @@ Groups follow Dinis's words. **J** joiner, mover and on-request; **L** leaver ad
 |---|---|---|---|---|---|
 | identity | `name` | yes | yes | name as signed (`Agent:` trailer) and session title | trailer of the evidence commit equals `agent` |
 | identity | `session` | yes | yes | session link; predecessor if a takeover | link equals `session`; agent.json says the same |
+| identity | `title` | yes | yes | the session's title as `get_session` returns it; the rule it follows | where the agent's maestro sets a title protocol (Site__Agent__Maestro CLAUDE.md, "Session titles": `<health> <activity> <role> <name>`), the title matches it and now.md says the same state; `n/a` where none applies; leaver: ⚫ |
 | identity | `key-published` | yes | yes | link to `site/keys/<name>.json` (or the Factory's team/keys.json entry); signing fingerprint | the file exists at that commit and its `signing_fingerprint` is the one given |
 | identity | `team-key` | yes | yes | the agent's live entries in SovereignWebsite__IaC `team/keys.json` (dev, at a commit), or "no entry" | no live entry: `n/a`. A live entry: its `signing_fingerprint` must be this session's (as `key-published`), else `failed`: CI's Signers check refuses a site key while a team entry names another key, so every commit of this session fails it |
 | identity | `signing-verified` | yes | yes | `commit`: a commit of this session | `git verify-commit` with that key as the only allowed signer says Good |
@@ -56,7 +57,7 @@ Groups follow Dinis's words. **J** joiner, mover and on-request; **L** leaver ad
 | leaver | `run-report` | | yes | the run report in `abp/runs/<role>/` (R10) | the file exists at that commit |
 | leaver | `archived` | | yes | the maestro's archive, with Dinis's word | written by the maestro after the archive |
 
-`team-key` was added on 4 Dec 2026 (version 1.1, no format change), from the account 8 CI incident review (this repository, ed2f9b4, `site/factory/dinis-cruz/cl-8/incidents/2026-12-04__ci-failures.md`, section 3.1) and cl-8.jml's proposal 5: a key published here never overrides a live team entry with another key (`.github/ci/signers.mjs`, lines 63 to 64), and `key-published` accepted either. What follows from a failed `team-key` (release-blocking, how successors take over a team entry) is Dinis's to decide (Site__Agent__Decisions, incident-team-key and incident-successor-keys).
+`title` was added on 5 Dec 2026 (version 1.2), suggested by cl-4.maestro, after account 4 had not followed the title protocol Dinis set for every maestro's agents on 3 Dec. `team-key` was added on 4 Dec 2026 (version 1.1, no format change), from the account 8 CI incident review (this repository, ed2f9b4, `site/factory/dinis-cruz/cl-8/incidents/2026-12-04__ci-failures.md`, section 3.1) and cl-8.jml's proposal 5: a key published here never overrides a live team entry with another key (`.github/ci/signers.mjs`, lines 63 to 64), and `key-published` accepted either. What follows from a failed `team-key` (release-blocking, how successors take over a team entry) is Dinis's to decide (Site__Agent__Decisions, incident-team-key and incident-successor-keys).
 
 Status is `done`, `partial`, `missing` or `n/a`, nothing else (not `ok`, not `not needed`). `checks` is one flat list, never an object keyed or nested by group. An agent may add checks of its own (any id, group `other`); it may not drop one.
 

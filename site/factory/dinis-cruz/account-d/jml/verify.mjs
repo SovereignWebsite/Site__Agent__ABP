@@ -18,7 +18,7 @@ const j = JSON.parse(raw);
 const out = [];
 const say = (id, verdict, why) => out.push({ id, verdict, why });
 
-const CORE = ['name', 'session', 'key-published', 'team-key', 'signing-verified', 'area', 'instructs', 'mandate', 'reports-to', 'role',
+const CORE = ['name', 'session', 'title', 'key-published', 'team-key', 'signing-verified', 'area', 'instructs', 'mandate', 'reports-to', 'role',
   'abp', 'grant', 'claude-md', 'hold', 'repos', 'connectors', 'secrets', 'vaults', 'schedules', 'sessions'];
 const LEAVER = ['state-saved', 'handover', 'keys-retired', 'schedules-off', 'run-report', 'archived'];
 const STATUS = ['done', 'partial', 'missing', 'n/a'];
@@ -31,7 +31,7 @@ if (j.event === 'mover' && !j.change) say('format', 'failed', 'a mover says what
 const checks = Array.isArray(j.checks) ? j.checks : [];
 if (!Array.isArray(j.checks)) say('format', 'failed', 'checks must be a flat list of {group, id, label, status, proof, evidence, note}, not an object keyed or nested by group');
 const byId = Object.fromEntries(checks.map((c) => [c.id, c]));
-for (const id of [...CORE, ...(j.event === 'leaver' ? LEAVER : [])]) if (!byId[id]) say(id, 'failed', id === 'team-key' ? 'required check is absent (added 4 Dec 2026, version 1.1: does a live team/keys.json entry name this key?)' : 'required check is absent');
+for (const id of [...CORE, ...(j.event === 'leaver' ? LEAVER : [])]) if (!byId[id]) say(id, 'failed', id === 'team-key' ? 'required check is absent (added 4 Dec 2026, version 1.1: does a live team/keys.json entry name this key?)' : id === 'title' ? 'required check is absent (added 5 Dec 2026, version 1.2: does the session title follow its protocol, or n/a?)' : 'required check is absent');
 
 // No secrets: values that look like keys or tokens
 const SECRET = /-----BEGIN [A-Z ]*PRIVATE KEY|gh[pousr]_[A-Za-z0-9]{20,}|github_pat_\w{20,}|sk-ant-[\w-]{10,}|AKIA[0-9A-Z]{16}|xox[baprs]-[\w-]{10,}|eyJ[\w-]{20,}\.[\w-]{20,}\./;
