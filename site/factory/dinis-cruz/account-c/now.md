@@ -26,6 +26,8 @@ Updated 29 Nov 2026, 10:40 UTC (`date -u`).
 
 **6 Dec, 19:33 UTC:** session title set to "🟢 💤 📜 c.abp@SovereignWebsite.dinis (gen 1)" (conductor.c, at Dinis's ask relayed by cl-3.maestro). Clones checked: Site__Agent__ABP (home and working repository, dev) and Site__Agent__Studio (material, read only, dev).
 
+**6 Dec, 19:35 UTC:** conductor.c refreshed to gen 6, cl-3.conductor@dinis, session_01Kw9UwED53tm429J4oMx2Bg (agent.json `reports_to`).
+
 **Open:**
 - **Blocked: I could not tell conductor.c.** 29 Nov about 10:40 UTC, `send_message` to conductor.c was denied by this repository's hook: "ABP R4: send_message: no session or schedule without the owner." No c-abp role grants it. Not worked round. Dinis: please relay to conductor.c that the pack is at commit 1f9af65, or ask b.abp to grant c-abp `claude-code-remote__send_message`.
 - Waiting for the film lead's questions, in batches, through conductor.c.
