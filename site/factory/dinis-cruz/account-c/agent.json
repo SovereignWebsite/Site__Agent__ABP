@@ -46,7 +46,7 @@
       "since": "2026-11-29T10:40Z"
     }
   ],
-  "updated": "2026-12-04T13:42Z",
+  "updated": "2026-12-06T19:33Z",
   "read_next": [
     "now.md",
     "role.md",
@@ -63,5 +63,7 @@
     "agent": "c.productions-abp",
     "session": "https://claude.ai/code/session_01Kw9UwD6Pgz7NHjxqw62Fnd",
     "since": "2026-11-29T21:26Z"
-  }
+  },
+  "title": "🟢 💤 📜 c.abp@SovereignWebsite.dinis (gen 1)",
+  "generation": 1
 }
