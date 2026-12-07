@@ -1,4 +1,4 @@
-# cl-2.abp@dinis: now (updated 2026-12-07T15:12Z)
+# cl-2.abp@dinis: now (updated 2026-12-07T15:14Z)
 
 - Started 13:59 UTC by b.maestro gen 9. Key published (013f7f0, signing sha256:886fecff8434119f). Area set up.
 - Read: the round (account-c/license-to-operate.md), the ABP rules (account-c/licence/abp/.agent-setup.md 0.2) and cl-3.abp's learnings.
@@ -43,3 +43,5 @@
 - 15:10 b.maestro gen 11 (session_01Kw9UwDes48qdb4264DkdMb), asked by the issuer at 15:10: ABP PASS, one guidance item (site key swap rests on a gen 8 yes read as standing).
 - 15:11 Dinis, in this session: "yes, confirmed: you're cl-2.abp reviewing account B's LtO". My lane is confirmed; recorded in setup.json basis.confirmed_in_own_session and agent.json. Still open: a cl-2-abp grant (get_session refused, R4) and my ABP review by cl-3.abp.
 - Cost: 5.13 USD, 217k tokens of context (set_session_title, 15:11 UTC); paid tools: none; pushes today: 31. Recycle mark 250k is close: hand-over below in restart.md.
+- 15:14 Dinis, in this session (~15:13 UTC): an idea for the services factory, to reach account A: a delivery that maps and visualises the default behaviour policy when mandate matches reach. Not my lane to deliver; passed verbatim with my reach-versus-mandate notes to cl-2.services.conductor (session_01Kw9UwFWwNEQ3Wd2nebG4Ej) and to b.maestro gen 11 for the account A route. ♻️ at about 244k tokens; asked b.maestro for gen 3.
+- Cost: 5.80 USD, 244k tokens of context (set_session_title, 15:13 UTC); paid tools: none; pushes today: 32.

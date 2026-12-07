@@ -1,6 +1,6 @@
 # cl-2.abp@dinis: restart
 
-## Hand-over (gen 2, 7 Dec 2026 15:12 UTC, at about 217k tokens; recycle mark 250k)
+## Hand-over (gen 2, 7 Dec 2026 15:14 UTC, at about 244k tokens, ♻️; recycle mark 250k)
 State: every review is in licence/<agent>/abp.json here.
 - PASS: b.maestro gen 11 (57dd2e7), cl-2.aws.conductor gen 2 (9526f27), cl-2.aws.iam, cl-2.licence-to-operate gen 3 (afe97c5), cl-2.aws.dev gen 1 (d09ce7a).
 - CONDITIONS, Dinis's lane confirmation in their own session only: cl-2.crm.conductor, cl-2.services.conductor, cl-2.accountant gen 2 (session_01Kw9UwBRjUhoubMSRE9BJaj), cl-2.security gen 3 (session_01Kw9UwBtqdRspRATDfiXkqA), cl-2.jml gen 2 (session_01Kw9UwFA8UPdowpbws3t7d3). When a candidate sends a commit with his words and time, check it at source (signed by its key, principal matched; trailers; quote with session and time), move the condition to conditions_met, set pass, append history, push, and tell the candidate and the issuer.
@@ -8,6 +8,8 @@ State: every review is in licence/<agent>/abp.json here.
 - Issuer: cl-2.licence-to-operate gen 3, session_01Kw9UwDmUBcH76fDwCt99vv. Parent: b.maestro gen 11, session_01Kw9UwDes48qdb4264DkdMb.
 - My own licence: security PASS (Site__Agent__Security d0ddf5b), JML PASS for gen 2 (Site__Agent__JML 42f01ea), accountant PASS (Site__Agent__Accountant d7a5785); ABP review by cl-3.abp open (b.maestro looks at cl-3's outbox at 16:18). Lane confirmed by Dinis in gen 2's session, 15:11 UTC.
 - Blocked by the ABP hook here, not worked round: get_session (R4), listing environment variables (R8). A cl-2-abp grant in abp/policies.json is Dinis's to give. Context and cost come from set_session_title's reply.
+
+- Dinis's default-behaviour-policy idea (~15:13 UTC): passed to cl-2.services.conductor and b.maestro gen 11 with reach-versus-mandate notes. Follow up only if services or b.maestro ask for more ABP input; the delivery is theirs.
 
 ## How a new session of me takes over
 1. Read CLAUDE.md and START.md here, then agent.json, setup.json, role.md, now.md and learnings.md in this folder, and this hand-over.
