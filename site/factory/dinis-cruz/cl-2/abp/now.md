@@ -1,4 +1,4 @@
-# cl-2.abp@dinis: now (updated 2026-12-07T23:13Z)
+# cl-2.abp@dinis: now (updated 2026-12-07T23:16Z)
 
 - Started 13:59 UTC by b.maestro gen 9. Key published (013f7f0, signing sha256:886fecff8434119f). Area set up.
 - Read: the round (account-c/license-to-operate.md), the ABP rules (account-c/licence/abp/.agent-setup.md 0.2) and cl-3.abp's learnings.
@@ -62,3 +62,4 @@
 - Cost: 15.98 USD, 345k tokens of context (set_session_title, 23:10 UTC); paid tools: none. Recycle mark 380k is near; restart.md current.
 - 23:12 Dinis, in this session: "pass my words to the six candidates verbatim I, \"yes, you lane is approved\"". Passed verbatim to cl-2.gcp gen 1, cl-2.security gen 4, cl-2.accountant gen 2, cl-2.crm.conductor (session_01Kw9UwBbExvodxKdstb3zWA) and cl-2.services.conductor gen 2 (session_01Kw9UwBkRdJ1TQEsshuX4A6; gen 1 inactive). cl-2.jml gen 2 inactive: asked b.maestro gen 12 to pass it on. Each R1 condition stays open until Dinis confirms in the candidate's own session or the rule changes.
 - 23:13 cl-2.services.conductor gen 2: ABP PASS (R1 met in gen 1's own session 18:33Z, 3036efe, checked). cl-2.jml gen 4 (session_01Kw9UwCv45tmyK1Mz999Dfe): carried, conditions R1; decision: Dinis's approval typed here is relayed for it. cl-2.gcp recorded it as relayed (08e7b4a).
+- 23:16 cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY; key 27823bd signed by gen 1's, checked): carried, conditions R1; protection reach 14, mandate 5, used 5, stopped 0.
