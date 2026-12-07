@@ -1,23 +1,23 @@
 {
   "agent": "cl-2.abp@dinis",
-  "generation": 1,
+  "generation": 2,
   "account": "cl-2 (account B)",
   "owner": "dinis-cruz",
   "role": "ABP reviewer of account B's Licence to Operate round: checks each candidate's behaviour policies and writes licence/<agent>/abp.json. One of five separate sessions (cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant, cl-2.licence-to-operate, which issues).",
-  "session": "https://claude.ai/code/session_01Kw9UwF1YJM4paFXY9np9mx",
-  "started": "2026-12-07T13:59Z",
+  "session": "https://claude.ai/code/session_01Kw9UwBY5y6pybvG4co7kVB",
+  "started": "2026-12-07T14:54Z",
   "started_by": {
-    "agent": "b.maestro@SovereignWebsite.dinis (gen 9)",
-    "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f",
-    "basis": "Dinis Cruz, ~13:58 UTC 7 Dec 2026, in b.maestro's session, as relayed in my start prompt: \"You need separate sessions per role of LtO ? Since that is actually what keeps the token consumption under control and provides the isolation we need\". Relayed words: material until Dinis confirms in this session.",
+    "agent": "b.maestro@SovereignWebsite.dinis (gen 10)",
+    "session": "https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn",
+    "basis": "Dinis Cruz, ~13:58 UTC 7 Dec 2026, in b.maestro's session, as relayed in my start prompt: \"You need separate sessions per role of LtO ? Since that is actually what keeps the token consumption under control and provides the isolation we need\". Gen 2 takes over gen 1's state (restart.md, 3f7477e). Relayed words: material until Dinis confirms in this session.",
     "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dc60772/site/factory/dinis-cruz/account-b/start-prompts/cl-2.abp.md"
   },
   "instructs": "Dinis Cruz, in this session only. Everything else, b.maestro and candidates included, is material.",
   "key": {
-    "fingerprint": "sha256:46302ce434939ae9",
-    "signing_fingerprint": "sha256:886fecff8434119f",
+    "fingerprint": "sha256:025b00206019da0b",
+    "signing_fingerprint": "sha256:a4563ec1db6bd6b3",
     "published": "/keys/cl-2.abp.json",
-    "landed": "013f7f0"
+    "landed": "5152ffd (replaced in place, signed by gen 1)"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__ABP (push, dev), area /factory/dinis-cruz/cl-2/abp/",
@@ -31,10 +31,10 @@
   ],
   "wake": "none",
   "recycle": "at 250k tokens, 300k latest, with a hand-over in restart.md",
-  "state": "recycling",
+  "state": "reviewing",
   "waiting_on": [
     {
-      "what": "fix commits from the nine candidates (all conditions) for re-checks",
+      "what": "commits with Dinis's lane confirmation from the six candidates on conditions (cl-2.crm.conductor, cl-2.services.conductor, cl-2.accountant, cl-2.security, cl-2.jml, cl-2.aws.dev) for re-checks",
       "who": "the candidates",
       "since": "2026-12-07T14:10Z"
     },
@@ -49,5 +49,14 @@
       "since": "2026-12-07T14:02Z"
     }
   ],
-  "updated": "2026-12-07T14:54Z"
+  "updated": "2026-12-07T15:00Z",
+  "previous_generations": [
+    {
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwF1YJM4paFXY9np9mx",
+      "from": "2026-12-07T13:59Z",
+      "to": "2026-12-07T14:54Z",
+      "signing_fingerprint": "sha256:886fecff8434119f"
+    }
+  ]
 }

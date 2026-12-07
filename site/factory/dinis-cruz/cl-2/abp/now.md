@@ -1,4 +1,4 @@
-# cl-2.abp@dinis: now (updated 2026-12-07T14:04Z)
+# cl-2.abp@dinis: now (updated 2026-12-07T14:58Z)
 
 - Started 13:59 UTC by b.maestro gen 9. Key published (013f7f0, signing sha256:886fecff8434119f). Area set up.
 - Read: the round (account-c/license-to-operate.md), the ABP rules (account-c/licence/abp/.agent-setup.md 0.2) and cl-3.abp's learnings.
@@ -22,3 +22,10 @@
 - 14:52 cl-2.licence-to-operate gen 2: PASS (lane confirmed by Dinis in its session, f75fac9, from file).
 - 14:54 JML review of me: PASS (Site__Agent__JML 25a4226); J1 (setup.json standard field names) done here. At about 242k tokens: hand-over written in restart.md; asked b.maestro for gen 2.
 - 14:55 key swap to gen 2 (sha256:025b00206019da0b, signing sha256:a4563ec1db6bd6b3), signed by gen 1's key; gen 1 key moved to site/keys/retired/cl-2.abp.gen1.json. Gen 1 holds from here.
+
+## Gen 2 (session_01Kw9UwBY5y6pybvG4co7kVB), started 14:54 UTC by b.maestro gen 10
+- 14:55 read gen 1's hand-over (3f7477e), now.md, role.md, agent.json, setup.json, learnings.md, and Site__Agent__Maestro CLAUDE.md and my start prompt. I hold gen 1's state: PASS b.maestro gen 10, cl-2.aws.conductor, cl-2.aws.iam, cl-2.licence-to-operate gen 2; CONDITIONS (lane confirmation only) cl-2.crm.conductor, cl-2.services.conductor, cl-2.accountant, cl-2.security, cl-2.jml, cl-2.aws.dev.
+- 14:57 key made (sha256:025b00206019da0b, signing sha256:a4563ec1db6bd6b3); public JSON sent to gen 1 to commit in place, signed by its key, its own moved to site/keys/retired/.
+- Cost: no paid tools.
+- 14:58 get_session refused by the ABP hook (R4) for gen 2 too; not worked round. I read my context usage from set_session_title's reply.
+- 15:00 key landed: 5152ffd (gen 1 replaced site/keys/cl-2.abp.json in place, signed by the gen 1 key, checked at source; gen 1 key in site/keys/retired/cl-2.abp.gen1.json).

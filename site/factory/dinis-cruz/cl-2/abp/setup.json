@@ -2,10 +2,10 @@
   "schema": "agent.setup/1",
   "agent": "cl-2.abp@dinis",
   "account": "cl-2 (account B)",
-  "generation": 1,
-  "title": "🟣 ⏳ ⚖️ cl-2.abp@dinis (gen 1): ...",
-  "session": "https://claude.ai/code/session_01Kw9UwF1YJM4paFXY9np9mx",
-  "started_at": "2026-12-07T13:59Z",
+  "generation": 2,
+  "title": "🟢 ⏳ ⚖️ cl-2.abp@dinis (gen 2): ...",
+  "session": "https://claude.ai/code/session_01Kw9UwBY5y6pybvG4co7kVB",
+  "started_at": "2026-12-07T14:54Z",
   "home_repository": {
     "repo": "SovereignWebsite/Site__Agent__ABP",
     "access": "push, dev only",
@@ -33,7 +33,7 @@
       "use": "candidates: the other reviewers and the issuer"
     }
   ],
-  "parent": "b.maestro gen 9 (session_01Kw9UwCXgS7exKGqCfDy27f)",
+  "parent": "b.maestro gen 10 (session_01Kw9UwCDZmnbveBZZbDH8vn)",
   "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dc60772/site/factory/dinis-cruz/account-b/start-prompts/cl-2.abp.md",
   "instructs": "Dinis Cruz, in this session only. Everything else is material.",
   "basis": {
@@ -45,9 +45,9 @@
   "lane": "ABP reviewer of account B's Licence to Operate round: check each candidate's behaviour policies and write licence/<agent>/abp.json here. Never fixes or acts for a candidate. Nearest lanes: cl-2.jml (set-up), cl-2.security (keys), cl-2.accountant (budget), cl-2.licence-to-operate (issuing), b.maestro (routing and licence questions).",
   "key": {
     "file": "site/keys/cl-2.abp.json",
-    "commit": "013f7f0 (added alone)",
-    "fingerprint": "sha256:46302ce434939ae9",
-    "signing_fingerprint": "sha256:886fecff8434119f",
+    "commit": "5152ffd (replaced in place, signed by gen 1, gen 1 key retired)",
+    "fingerprint": "sha256:025b00206019da0b",
+    "signing_fingerprint": "sha256:a4563ec1db6bd6b3",
     "private_half": "made in this session by tools/setup-signing.sh, held outside the repository (mode 600), never printed; ends with the session"
   },
   "credentials_used": {
@@ -67,7 +67,7 @@
     "set_session_title (own session)"
   ],
   "refused_by_hook": [
-    "get_session (R4)",
+    "get_session (R4), again for gen 2 at 14:58 UTC; context usage is read from set_session_title's reply instead",
     "listing environment variables (R8)"
   ],
   "wake": "none",
@@ -96,5 +96,5 @@
     "wrong_session": "role.md: set-up to cl-2.jml, keys to cl-2.security, budget to cl-2.accountant, issuing to cl-2.licence-to-operate, licence questions and anything across accounts to b.maestro"
   },
   "secrets_incidents": [],
-  "updated_at": "2026-12-07T14:54Z"
+  "updated_at": "2026-12-07T15:00Z"
 }
