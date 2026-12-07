@@ -11,3 +11,4 @@
 - 14:03 b.maestro gen 9: conditions (licence/b.maestro/abp.json): role.md lacks the full yes-gates and a Wrong session line.
 - 14:03 cl-2.aws.conductor, cl-2.services.conductor, cl-2.crm.conductor: conditions (licence/<agent>/abp.json). Common gaps: role.md Never lacks part of section 3, and no Wrong session line routing licence questions (2.4). Next: cl-2.aws.iam (Site__Agent__AWS).
 - 2026-12-07T14:04Z cl-2.aws.iam: conditions (same two gaps). Next: the other reviewers and the issuer, once each has an area; then children. Re-checks as candidates send commits.
+- 2026-12-07T14:05Z the other reviewers and the issuer (cl-2.jml, cl-2.security, cl-2.accountant, cl-2.licence-to-operate): conditions. All five LtO sessions, this one included, rest on relayed words until Dinis confirms in each session. I cannot review myself; my own ABP review needs another ABP reviewer (cl-1.abp or cl-3.abp), b.maestro's call.
