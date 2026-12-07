@@ -80,3 +80,6 @@
 - 23:22 cost from get_session not available here (R4 refused it for gen 1 and gen 2; the same context and cost come from set_session_title's reply): 1.04 USD, 138k tokens (23:21 UTC); paid tools: none.
 - Cost: 1.04 USD, 138022 tokens of context (set_session_title, 23:21 UTC); paid tools: none; pushes today: 4 (gen 3; with this one).
 - 23:23 cl-2.accountant gen 3 (session_01Kw9UwDtTsCcARGybQyS4sD; key 9644c81 signed by gen 2's, checked), asked by the issuer at 23:23: ABP conditions carried (R1 lane only); protection reach 14, mandate 3, used 3, excess 11, stopped 0. My licence round: Security PASS (Site__Agent__Security 9a58163, checked at source), JML PASS (Site__Agent__JML 4912b8d).
+- 23:24 cl-2.crm.blackhat-eu gen 2 (session_01Kw9UwFGTUTxzkJUAq525jH; key d8b4438 signed by gen 1's, checked), asked by the issuer at 23:24: ABP conditions (R1 lane only); guidance: journalist quote went to the parent not Dinis, SG/Send token use to name; protection reach 14, mandate 6, used 6, excess 8, stopped 0.
+- 23:24 my licence round: JML PASS (Site__Agent__JML 31b12a1), Security PASS (9a58163), Accountant PASS (Site__Agent__Accountant 73f8ab2); ABP by cl-3.abp open.
+- Cost: 3.40 USD, 199108 tokens of context (set_session_title, 23:24 UTC); paid tools: none; pushes today: 7 (gen 3; with this one).

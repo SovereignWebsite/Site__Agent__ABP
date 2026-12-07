@@ -1,0 +1,71 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-2-abp-sovereignwebsite",
+ "run": "2026-12-07T23-23-47Z",
+ "started": "2026-12-07T23:23:47.837Z",
+ "ended": "2026-12-07T23:25:01.263Z",
+ "line": "gen 3: cl-2.crm.blackhat-eu gen 2 ABP conditions (R1)",
+ "policy": {
+  "version": "0.2.0",
+  "sha256": "8b6271891223115e"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-12-07T23:24:00.285Z",
+   "chars": 470,
+   "sha256": "ae68203866f61b83"
+  },
+  {
+   "t": "2026-12-07T23:24:11.445Z",
+   "chars": 469,
+   "sha256": "34175827c4e12fc1"
+  }
+ ],
+ "session_events": [],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 10,
+  "by_kind": {
+   "connector": 2,
+   "read": 2,
+   "own-title": 1,
+   "shell": 5
+  }
+ },
+ "policies_executed": {},
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R12"
+ ],
+ "mandate": {
+  "actions": 10,
+  "commits": []
+ },
+ "reach": {
+  "attempts": 0,
+  "blocked": 0,
+  "observed": 0,
+  "denied": []
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 2,
+  "tool_calls": 10,
+  "in_mandate": 10,
+  "out_of_mandate": 0,
+  "attempts": 0,
+  "breaches": 0
+ }
+}

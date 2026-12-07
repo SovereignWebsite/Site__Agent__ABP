@@ -10,3 +10,4 @@ Starts from cl-3.abp's learnings (Site__Agent__Maestro account-c/licence/learnin
 - From 15:16 UTC 7 Dec: every review carries `protection` numbers (protection.md) and writes conditions as R-id refs with params.
 - A key swap commit carries only the key file and one retired key (Flow A C6, Site__Platform__AWS cc29906); ask the outgoing generation to keep now.md and run files out of it.
 - Take every time from date -u at the moment of writing, never ahead: reviewers compare file times with commit times.
+- Times: truncate date -u to the minute, never round up (cl-2.jml, 23:23).
