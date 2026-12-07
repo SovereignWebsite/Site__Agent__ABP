@@ -1,4 +1,4 @@
-# cl-2.abp@dinis: now (updated 2026-12-07T15:14Z)
+# cl-2.abp@dinis: now (updated 2026-12-07T15:15Z)
 
 - Started 13:59 UTC by b.maestro gen 9. Key published (013f7f0, signing sha256:886fecff8434119f). Area set up.
 - Read: the round (account-c/license-to-operate.md), the ABP rules (account-c/licence/abp/.agent-setup.md 0.2) and cl-3.abp's learnings.
@@ -45,3 +45,6 @@
 - Cost: 5.13 USD, 217k tokens of context (set_session_title, 15:11 UTC); paid tools: none; pushes today: 31. Recycle mark 250k is close: hand-over below in restart.md.
 - 15:14 Dinis, in this session (~15:13 UTC): an idea for the services factory, to reach account A: a delivery that maps and visualises the default behaviour policy when mandate matches reach. Not my lane to deliver; passed verbatim with my reach-versus-mandate notes to cl-2.services.conductor (session_01Kw9UwFWwNEQ3Wd2nebG4Ej) and to b.maestro gen 11 for the account A route. ♻️ at about 244k tokens; asked b.maestro for gen 3.
 - Cost: 5.80 USD, 244k tokens of context (set_session_title, 15:13 UTC); paid tools: none; pushes today: 32.
+- 15:15 Dinis, in this session: "recycling should now happen at 380, not 200". Recycle mark now 380k (agent.json, setup.json, restart.md); not recycling at 253k. b.maestro told to hold gen 3.
+- 15:15 Dinis, in this session: LtO should show how much the ABP protects, "how many of the capabilities of the grant you currently have you're actually accessing". Proposal written: protection.md (reach, mandate, used, enforced, ratios), with my own numbers as the example. Passed verbatim to cl-2.licence-to-operate gen 3 (the licence format is the issuer's).
+- Cost: 6.28 USD, 253k tokens of context (set_session_title, 15:15 UTC); paid tools: none; pushes today: 33.

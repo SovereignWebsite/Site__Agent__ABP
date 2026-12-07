@@ -31,7 +31,7 @@
     "abp/runs/cl-2-abp/"
   ],
   "wake": "none",
-  "recycle": "at 250k tokens, 300k latest, with a hand-over in restart.md",
+  "recycle": "at 380k tokens (Dinis Cruz, 7 Dec 2026 ~15:15 UTC, in this session: \"recycling should now happen at 380, not 200\"), with a hand-over in restart.md",
   "state": "reviewing",
   "waiting_on": [
     {
@@ -50,7 +50,7 @@
       "since": "2026-12-07T14:00Z"
     }
   ],
-  "updated": "2026-12-07T15:12Z",
+  "updated": "2026-12-07T15:16Z",
   "previous_generations": [
     {
       "generation": 1,

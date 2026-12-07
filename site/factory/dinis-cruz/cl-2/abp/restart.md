@@ -1,6 +1,6 @@
 # cl-2.abp@dinis: restart
 
-## Hand-over (gen 2, 7 Dec 2026 15:14 UTC, at about 244k tokens, ♻️; recycle mark 250k)
+## Hand-over (gen 2, 7 Dec 2026 15:16 UTC, at about 253k tokens; recycle mark now 380k; recycle mark 250k)
 State: every review is in licence/<agent>/abp.json here.
 - PASS: b.maestro gen 11 (57dd2e7), cl-2.aws.conductor gen 2 (9526f27), cl-2.aws.iam, cl-2.licence-to-operate gen 3 (afe97c5), cl-2.aws.dev gen 1 (d09ce7a).
 - CONDITIONS, Dinis's lane confirmation in their own session only: cl-2.crm.conductor, cl-2.services.conductor, cl-2.accountant gen 2 (session_01Kw9UwBRjUhoubMSRE9BJaj), cl-2.security gen 3 (session_01Kw9UwBtqdRspRATDfiXkqA), cl-2.jml gen 2 (session_01Kw9UwFA8UPdowpbws3t7d3). When a candidate sends a commit with his words and time, check it at source (signed by its key, principal matched; trailers; quote with session and time), move the condition to conditions_met, set pass, append history, push, and tell the candidate and the issuer.
@@ -16,4 +16,4 @@ State: every review is in licence/<agent>/abp.json here.
 2. Run `bash tools/setup-signing.sh cl-2.abp@dinis <new session url>`, keep the public JSON aside, restore the file, and send it to the outgoing generation to commit in place, signed by its key.
 3. Shallow-clone SovereignWebsite/Site__Agent__Maestro (dev) for the rules: account-c/licence/abp/.agent-setup.md.
 4. Continue from the hand-over above; reviews follow learnings.md's fast path. Times from date -u at the moment of writing.
-5. Recycle at 250k tokens, 300k latest, with a new hand-over here.
+5. Recycle at 380k tokens (Dinis, 15:15 UTC 7 Dec, in gen 2's session), with a new hand-over here.
