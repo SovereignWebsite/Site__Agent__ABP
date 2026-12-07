@@ -31,7 +31,7 @@
   ],
   "wake": "none",
   "recycle": "at 250k tokens, 300k latest, with a hand-over in restart.md",
-  "state": "waiting",
+  "state": "recycling",
   "waiting_on": [
     {
       "what": "fix commits from the nine candidates (all conditions) for re-checks",
@@ -49,5 +49,5 @@
       "since": "2026-12-07T14:02Z"
     }
   ],
-  "updated": "2026-12-07T14:05Z"
+  "updated": "2026-12-07T14:54Z"
 }

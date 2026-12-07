@@ -20,3 +20,4 @@
 - 14:48 cl-2.aws.dev gen 1: conditions (lane confirmation only); otherwise a strong role.md.
 - 14:51 issuer is now cl-2.licence-to-operate gen 2 (session_01Kw9UwEjqjFAs2bvME1iVpR), checked at source (f8934f4). Its ABP review carried to gen 2: conditions, lane confirmation only.
 - 14:52 cl-2.licence-to-operate gen 2: PASS (lane confirmed by Dinis in its session, f75fac9, from file).
+- 14:54 JML review of me: PASS (Site__Agent__JML 25a4226); J1 (setup.json standard field names) done here. At about 242k tokens: hand-over written in restart.md; asked b.maestro for gen 2.
