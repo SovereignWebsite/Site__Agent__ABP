@@ -64,3 +64,4 @@
 - 23:13 cl-2.services.conductor gen 2: ABP PASS (R1 met in gen 1's own session 18:33Z, 3036efe, checked). cl-2.jml gen 4 (session_01Kw9UwCv45tmyK1Mz999Dfe): carried, conditions R1; decision: Dinis's approval typed here is relayed for it. cl-2.gcp recorded it as relayed (08e7b4a).
 - 23:16 cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY; key 27823bd signed by gen 1's, checked): carried, conditions R1; protection reach 14, mandate 5, used 5, stopped 0.
 - 23:16 cl-2.gcp gen 1: ABP PASS (R1 met in its own session 23:16, Site__Agent__Conductor 3802b0e, checked).
+- 23:17 key swap to gen 3 (session_01Kw9UwDFn16qsAhV245Ba8S, signing sha256:333cffac417017f1; ssh matches the sign key), signed by gen 2's key; gen 2's key in site/keys/retired/cl-2.abp-gen2.json. Gen 2 holds from here.
