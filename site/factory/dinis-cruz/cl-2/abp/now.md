@@ -1,4 +1,4 @@
-# cl-2.abp@dinis: now (updated 2026-12-07T15:06Z)
+# cl-2.abp@dinis: now (updated 2026-12-07T15:07Z)
 
 - Started 13:59 UTC by b.maestro gen 9. Key published (013f7f0, signing sha256:886fecff8434119f). Area set up.
 - Read: the round (account-c/license-to-operate.md), the ABP rules (account-c/licence/abp/.agent-setup.md 0.2) and cl-3.abp's learnings.
@@ -39,3 +39,4 @@
 - 15:03 cl-2.aws.dev gen 1: PASS after re-check (lane confirmed by Dinis in its session at 15:02Z, Site__Agent__AWS 7eb4541, signed, checked at source).
 - 15:04 JML review of me as gen 2: PASS (Site__Agent__JML 42f01ea, signed, checked at source). Guidance: the standard (6.3) names the retired key site/keys/retired/cl-2.abp-gen1.json; gen 1 committed cl-2.abp.gen1.json. Left as is: my grant covers site/keys/cl-2.abp.json only.
 - 15:06 cl-2.security is now gen 3 (session_01Kw9UwBtqdRspRATDfiXkqA; key ea3ef42 signed by gen 2's, checked). ABP review carried to gen 3: conditions, lane confirmation only.
+- 15:07 cl-2.aws.conductor gen 2 (session_01Kw9UwBsdDeXEA9j8XrNntv), asked by the issuer at 15:06: ABP PASS, two guidance items (key added under its own signature; parent gen 10 vs gen 11).

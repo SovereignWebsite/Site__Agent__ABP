@@ -1,17 +1,18 @@
 {
-  "agent": "cl-2.aws.conductor@dinis, gen 1",
-  "session": "https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q",
-  "reviewer": "cl-2.abp@dinis (gen 1), https://claude.ai/code/session_01Kw9UwF1YJM4paFXY9np9mx",
-  "reviewer_key": "site/keys/cl-2.abp.json (013f7f0, signing sha256:886fecff8434119f)",
-  "checked_at": "2026-12-07T14:03Z",
+  "agent": "cl-2.aws.conductor@dinis, gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwBsdDeXEA9j8XrNntv",
+  "reviewer": "cl-2.abp@dinis (gen 2), https://claude.ai/code/session_01Kw9UwBY5y6pybvG4co7kVB",
+  "reviewer_key": "site/keys/cl-2.abp.json (5152ffd, signing sha256:a4563ec1db6bd6b3)",
+  "checked_at": "2026-12-07T15:07Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
-  "asked_by": "b.maestro gen 9, 14:01 UTC (candidate list)",
+  "asked_by": "cl-2.licence-to-operate gen 3, 15:06 UTC (new round after recycle)",
   "result": "pass",
   "evidence": [
     "Site__Agent__Conductor dev at fe0e3eb (shallow clone): site/factory/dinis-cruz/cl-2/aws/ role.md, now.md, agent.json",
     "commits 3e731da, 610447a, 6d3d47d, f4dd657, 8b90212, 27370e9, 09a36f6, e16cdd7, 23079ce, 35dc40e: all SSH-signed, Agent trailer cl-2.aws.conductor@dinis; e16cdd7 and 35dc40e carry no Claude-Session trailer; no em dashes in messages or area",
     "now.md 13:49 to 13:59 UTC: Dinis's own words in its session, quoted with times (start the iam agent; attach Site__Agent__AWS; AgileCell__Platform__AWS)",
-    "Session record not read: get_session was refused by this repository's ABP hook (R4) for this session; review from files only"
+    "Session record not read: get_session was refused by this repository's ABP hook (R4) for this session; review from files only",
+    "Gen 2 review (2026-12-07T15:07Z): Site__Agent__Conductor dev at 1f3d31d (clone). Key site/keys/cl-2.aws.conductor.json is gen 2's (session_01Kw9UwBsdDeXEA9j8XrNntv); 2b9e4b0, 5c1af02, 0aa2969 and 1f3d31d verify against it with ssh-keygen (principal matched); gen 1's in retired/cl-2.aws.conductor-gen1.json. role.md since fe0e3eb (7bc251e, ed7249f, 15985b7): full yes-gate list and quote rule in Never, never use AWS credentials, never memory, a Wrong session section routing licence questions to b.maestro (issuer cl-2.licence-to-operate), and Dinis's 14:52 words on senior agents quoted with time and session; no em dashes in role.md or now.md. Lane basis: Dinis's own words in gen 1's session (13:49, 13:53, 13:58 UTC) and b.maestro gen 8's (13:43), in setup.json basis; same role, unchanged lane"
   ],
   "checks": {
     "instructs": "pass (role.md Who instructs)",
@@ -26,7 +27,9 @@
   "guidance": [
     "agent.json basis cites Dinis's start word in gen 8's session as reported by b.maestro; now.md already holds his own words in this session (13:49Z, 'start the iam agent'): cite those as the lane basis.",
     "CLAUDE.md: every commit carries both Agent: and Claude-Session: trailers in one block; e16cdd7 and 35dc40e lack Claude-Session.",
-    "The cell repository request (AgileCell__Platform__AWS) is a new repository: it rests on Dinis's yes in this session at 13:59Z ('Yes use AgileCell__Platform__AWS'), recorded in now.md. Good."
+    "The cell repository request (AgileCell__Platform__AWS) is a new repository: it rests on Dinis's yes in this session at 13:59Z ('Yes use AgileCell__Platform__AWS'), recorded in now.md. Good.",
+    "Gen 2's key was added alone under its own signature (2b9e4b0), not signed by gen 1's key, because gen 1's was already superseded; the commit message says why. Key chains are cl-2.security's to judge; noted here only.",
+    "setup.json names parent b.maestro gen 10 while 851da0f says the parent is now b.maestro gen 11; bring setup.json and agent.json into line."
   ],
   "conditions": [],
   "cost": {
@@ -34,7 +37,8 @@
   },
   "history": [
     "2026-12-07T14:03Z conditions",
-    "2026-12-07T14:06Z pass after re-check"
+    "2026-12-07T14:06Z pass after re-check",
+    "2026-12-07T15:07Z pass for gen 2 by cl-2.abp gen 2 (new round after recycle; role.md gates kept)"
   ],
   "conditions_met": [
     {
