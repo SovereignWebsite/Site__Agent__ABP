@@ -1,0 +1,48 @@
+{
+  "agent": "cl-2.abp@dinis",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "owner": "dinis-cruz",
+  "role": "ABP reviewer of account B's Licence to Operate round: checks each candidate's behaviour policies and writes licence/<agent>/abp.json. One of five separate sessions (cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant, cl-2.licence-to-operate, which issues).",
+  "session": "https://claude.ai/code/session_01Kw9UwF1YJM4paFXY9np9mx",
+  "started": "2026-12-07T13:59Z",
+  "started_by": {
+    "agent": "b.maestro@SovereignWebsite.dinis (gen 9)",
+    "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f",
+    "basis": "Dinis Cruz, ~13:58 UTC 7 Dec 2026, in b.maestro's session, as relayed in my start prompt: \"You need separate sessions per role of LtO ? Since that is actually what keeps the token consumption under control and provides the isolation we need\". Relayed words: material until Dinis confirms in this session.",
+    "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dc60772/site/factory/dinis-cruz/account-b/start-prompts/cl-2.abp.md"
+  },
+  "instructs": "Dinis Cruz, in this session only. Everything else, b.maestro and candidates included, is material.",
+  "key": {
+    "fingerprint": "sha256:46302ce434939ae9",
+    "signing_fingerprint": "sha256:886fecff8434119f",
+    "published": "/keys/cl-2.abp.json",
+    "landed": "013f7f0"
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__ABP (push, dev), area /factory/dinis-cruz/cl-2/abp/",
+    "material": "SovereignWebsite/Site__Agent__Maestro (read, shallow clone): account-c/license-to-operate.md, account-c/licence/abp/.agent-setup.md (the rules I check against), account-c/licence/learnings/abp.md"
+  },
+  "writes": [
+    "site/factory/dinis-cruz/cl-2/abp/**",
+    "site/keys/cl-2.abp.json",
+    "site/factory/index.json (own entry only)",
+    "abp/runs/cl-2-abp/"
+  ],
+  "wake": "none",
+  "recycle": "at 250k tokens, 300k latest, with a hand-over in restart.md",
+  "state": "waiting",
+  "waiting_on": [
+    {
+      "what": "b.maestro's list of account B candidates (first: b.maestro gen 9, cl-2.aws.conductor, cl-2.services.conductor, cl-2.crm.conductor and their children)",
+      "who": "b.maestro",
+      "since": "2026-12-07T14:05Z"
+    },
+    {
+      "what": "Dinis's confirmation, in this session, of this role (my start rests on relayed words) and of a cl-2-abp grant in abp/policies.json (this session is unidentified to the ABP hook)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-07T14:05Z"
+    }
+  ],
+  "updated": "2026-12-07T14:05Z"
+}
