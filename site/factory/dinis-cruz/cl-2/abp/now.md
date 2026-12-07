@@ -17,3 +17,4 @@
 - 14:11 b.maestro gen 10 (recycled from gen 9): PASS carried forward; role.md unchanged since a17dcc6.
 - 14:17 cl-2.security gen 2 reviewed me: conditions (Site__Agent__Security 74a0705): publish setup.json with key, repositories, credentials_used. Done here. Listing environment variable names was refused by the ABP hook (R8); not worked round.
 - 14:18 my security review: PASS (Site__Agent__Security d0ddf5b, checked at source). My ABP review: asked of cl-3.abp by b.maestro; open.
+- 14:48 cl-2.aws.dev gen 1: conditions (lane confirmation only); otherwise a strong role.md.
