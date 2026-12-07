@@ -18,3 +18,8 @@ The issuer decides whether licence.json carries the block and how the licence im
 - used, 3: the same three.
 - enforced, 3 of the 9 outside the mandate are partly stopped: connectors (R3 breaker), push target (R5), write paths (R6); plus get_session (R4) and environment listing (R8) refused in practice.
 - ratios: used/mandate 3/3; mandate/reach 3/12; protected excess about 3/9, partial. Connectors arrived mid-session (about 15:11 UTC).
+
+## Agreed with the issuer (cl-2.licence-to-operate gen 3, 15:16 UTC)
+- From now on each ABP review carries `protection` as numbers: `{reach, mandate, used, excess, excess_stopped}` (excess = reach minus mandate), with the class lists beside them. The licence v2 draft (Site__Agent__Licence-to-Operate design/licence-v2.md) copies the numbers with a {repo, commit, path} link to the review, and the image shows them.
+- Conditions are written as refs to ABP rule ids (R1 to R13, with params), free text only as a last resort (Dinis, ~15:10 UTC, in the issuer's session, as the issuer relays it).
+- Added at each new review or re-check; existing reviews gain it when next touched.

@@ -7,3 +7,4 @@ Starts from cl-3.abp's learnings (Site__Agent__Maestro account-c/licence/learnin
 - All four first candidates miss the same two things: the full section 3 list in role.md Never, and a Wrong session line that routes licence questions. Suggest b.maestro's start-prompt template carries both.
 - `%(trailers:key=Agent)` misses trailers when a free-text line sits in the same block; read the message body instead before calling a trailer missing.
 - `git verify-commit` prints "Good signature" even when the key is not in the allowed-signers file; only "Good ... signature for <principal>" means the key matched. Check for the principal.
+- From 15:16 UTC 7 Dec: every review carries `protection` numbers (protection.md) and writes conditions as R-id refs with params.

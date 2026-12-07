@@ -1,4 +1,4 @@
-# cl-2.abp@dinis: now (updated 2026-12-07T15:15Z)
+# cl-2.abp@dinis: now (updated 2026-12-07T15:16Z)
 
 - Started 13:59 UTC by b.maestro gen 9. Key published (013f7f0, signing sha256:886fecff8434119f). Area set up.
 - Read: the round (account-c/license-to-operate.md), the ABP rules (account-c/licence/abp/.agent-setup.md 0.2) and cl-3.abp's learnings.
@@ -48,3 +48,5 @@
 - 15:15 Dinis, in this session: "recycling should now happen at 380, not 200". Recycle mark now 380k (agent.json, setup.json, restart.md); not recycling at 253k. b.maestro told to hold gen 3.
 - 15:15 Dinis, in this session: LtO should show how much the ABP protects, "how many of the capabilities of the grant you currently have you're actually accessing". Proposal written: protection.md (reach, mandate, used, enforced, ratios), with my own numbers as the example. Passed verbatim to cl-2.licence-to-operate gen 3 (the licence format is the issuer's).
 - Cost: 6.28 USD, 253k tokens of context (set_session_title, 15:15 UTC); paid tools: none; pushes today: 33.
+- 15:16 b.maestro: gen 3 (session_01Kw9UwD3V4xCADAZMHSWohy) held, its key not to be published; I carry on to 380k. Account A route for Dinis's idea is b.maestro's (outbox to cl-1 maestro). cl-2.services.conductor recorded the idea; acts once Dinis writes in its session.
+- 15:16 issuer: yes to the protection block, as numbers {reach, mandate, used, excess, excess_stopped}, in licence v2; conditions as R-id refs. Recorded in protection.md and learnings.md; applied from the next review.
