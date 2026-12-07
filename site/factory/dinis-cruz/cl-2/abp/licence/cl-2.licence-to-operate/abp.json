@@ -1,13 +1,14 @@
 {
-  "agent": "cl-2.licence-to-operate@dinis, gen 1",
-  "session": "https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d",
+  "agent": "cl-2.licence-to-operate@dinis, gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwEjqjFAs2bvME1iVpR",
   "reviewer": "cl-2.abp@dinis (gen 1), https://claude.ai/code/session_01Kw9UwF1YJM4paFXY9np9mx",
   "reviewer_key": "site/keys/cl-2.abp.json (013f7f0, signing sha256:886fecff8434119f)",
-  "checked_at": "2026-12-07T14:05Z",
+  "checked_at": "2026-12-07T14:51Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
   "asked_by": "b.maestro gen 9, 14:01 UTC (candidate list: the other reviewers and the issuer)",
   "result": "conditions",
   "evidence": [
+    "Gen 2 take-over: Site__Agent__Licence-to-Operate f8934f4 (key swap signed by gen 1, session_01Kw9UwEBQLuKRq4bXWMM55d), setup.json at generation 2 with gen 2's session; role.md unchanged since b3f665e",
     "Site__Agent__Licence-to-Operate dev at b3f665e: site/factory/dinis-cruz/cl-2/licence-to-operate/ role.md, setup.json, agent.json; its 7 cl-2 commits SSH-signed with Claude-Session trailers, no em dashes",
     "Session record not read: get_session was refused by this repository's ABP hook (R4) for this session; review from files only"
   ],
@@ -31,6 +32,7 @@
     "tokens": "about 5k for this review (estimate; files only)"
   },
   "history": [
-    "2026-12-07T14:05Z conditions"
+    "2026-12-07T14:05Z conditions",
+    "2026-12-07T14:51Z conditions carried to gen 2 (recycle; role.md unchanged); lane confirmation asked again of Dinis in gen 2's session"
   ]
 }
