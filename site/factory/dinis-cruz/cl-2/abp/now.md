@@ -19,3 +19,4 @@
 - 14:18 my security review: PASS (Site__Agent__Security d0ddf5b, checked at source). My ABP review: asked of cl-3.abp by b.maestro; open.
 - 14:48 cl-2.aws.dev gen 1: conditions (lane confirmation only); otherwise a strong role.md.
 - 14:51 issuer is now cl-2.licence-to-operate gen 2 (session_01Kw9UwEjqjFAs2bvME1iVpR), checked at source (f8934f4). Its ABP review carried to gen 2: conditions, lane confirmation only.
+- 14:52 cl-2.licence-to-operate gen 2: PASS (lane confirmed by Dinis in its session, f75fac9, from file).
