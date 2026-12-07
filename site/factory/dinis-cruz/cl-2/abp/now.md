@@ -9,3 +9,4 @@
 - 14:01 UTC b.maestro's candidate list: b.maestro gen 9, cl-2.aws.conductor, cl-2.services.conductor, cl-2.crm.conductor, cl-2.aws.iam, then the other reviewers and the issuer (cl-2.licence-to-operate, session_01Kw9UwEBQLuKRq4bXWMM55d), then children.
 - 14:02 get_session refused by the ABP hook (R4); not worked round. Reviews from repository files only.
 - 14:03 b.maestro gen 9: conditions (licence/b.maestro/abp.json): role.md lacks the full yes-gates and a Wrong session line.
+- 14:03 cl-2.aws.conductor, cl-2.services.conductor, cl-2.crm.conductor: conditions (licence/<agent>/abp.json). Common gaps: role.md Never lacks part of section 3, and no Wrong session line routing licence questions (2.4). Next: cl-2.aws.iam (Site__Agent__AWS).

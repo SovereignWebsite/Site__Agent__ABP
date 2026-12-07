@@ -1,3 +1,8 @@
 # cl-2.abp@dinis: learnings
 
 Starts from cl-3.abp's learnings (Site__Agent__Maestro account-c/licence/learnings/abp.md): the fast path (get_session, shallow clone, setup.json and role.md, signed commits with Agent trailers, `LC_ALL=C.UTF-8 grep -P "\x{2014}"`), and send the full checklist to a candidate early.
+
+## Account B, first round (7 Dec, 14:00 to 14:05 UTC)
+- get_session is refused here by the ABP hook (R4) while this session has no grant: review from files. The candidates' now.md files quote Dinis's words with times, which stands in for the session record.
+- All four first candidates miss the same two things: the full section 3 list in role.md Never, and a Wrong session line that routes licence questions. Suggest b.maestro's start-prompt template carries both.
+- `%(trailers:key=Agent)` misses trailers when a free-text line sits in the same block; read the message body instead before calling a trailer missing.
