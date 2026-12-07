@@ -1,4 +1,4 @@
-# cl-2.abp@dinis: now (updated 2026-12-07T18:50Z)
+# cl-2.abp@dinis: now (updated 2026-12-07T19:08Z)
 
 - Started 13:59 UTC by b.maestro gen 9. Key published (013f7f0, signing sha256:886fecff8434119f). Area set up.
 - Read: the round (account-c/license-to-operate.md), the ABP rules (account-c/licence/abp/.agent-setup.md 0.2) and cl-3.abp's learnings.
@@ -54,3 +54,4 @@
 - 16:20 cl-3.abp's ABP review of me (Site__Agent__Maestro 79e4440): conditions B1 (Dinis's lane words in agent.json: met, 7e96592, now also as started_by.confirmed_in_own_session) and B2 (secrets_incidents in agent.json: added, empty). Sent to b.maestro.
 - 18:45 cl-2.services.padel gen 1 (session_01Kw9UwCuBVvruE6ojQQRMgB), asked by the issuer at 18:46: ABP conditions (R1 lane confirmation only); protection reach 14, mandate 3, used 3, excess 11, stopped 0 (no ABP hook in Site__Factory). People: first names from Dinis's own words; JML's J4 holds it.
 - 18:50 cl-2.security gen 4 (session_01Kw9UwD2M7ZwjQvR4c8D7hT; key dd41ccb signed by gen 3's, checked): ABP carried, conditions (R1 lane only); protection reach 14, mandate 4, used 4, excess 10, stopped 0.
+- 19:08 cl-2.services.padel gen 1: ABP PASS after re-check (R1 met: Dinis in its session ~19:06Z, Site__Factory c151c4b, checked at source). Guidance: quote before the paid video.
