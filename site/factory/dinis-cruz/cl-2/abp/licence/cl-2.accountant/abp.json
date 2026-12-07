@@ -3,14 +3,14 @@
   "session": "https://claude.ai/code/session_01Kw9UwBRjUhoubMSRE9BJaj",
   "reviewer": "cl-2.abp@dinis (gen 2), https://claude.ai/code/session_01Kw9UwBY5y6pybvG4co7kVB",
   "reviewer_key": "site/keys/cl-2.abp.json (5152ffd, signing sha256:a4563ec1db6bd6b3)",
-  "checked_at": "2026-12-07T15:01Z",
+  "checked_at": "2026-12-07T14:57Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
   "asked_by": "b.maestro gen 9, 14:01 UTC (candidate list: the other reviewers and the issuer)",
   "result": "conditions",
   "evidence": [
     "Site__Agent__Accountant dev at 17b1b17: site/factory/dinis-cruz/cl-2/accountant/ role.md, agent.json; its 5 cl-2 commits SSH-signed with Claude-Session trailers, no em dashes",
     "Session record not read: get_session was refused by this repository's ABP hook (R4) for this session; review from files only",
-    "Gen 2 carry (15:01Z): Site__Agent__Accountant 4554cc4 key swap signed by the gen 1 key (cl-2.accountant-1.json), 6901845 signed by the gen 2 key (session_01Kw9UwBRjUhoubMSRE9BJaj); role.md changed once since 7a82bef (c14de5f, Limits split into Do and Never) with every yes-gate, the quote rule and the Wrong session section kept; no em dashes"
+    "Gen 2 carry (14:57Z): Site__Agent__Accountant 4554cc4 key swap signed by the gen 1 key (cl-2.accountant-1.json), 6901845 signed by the gen 2 key (session_01Kw9UwBRjUhoubMSRE9BJaj); role.md changed once since 7a82bef (c14de5f, Limits split into Do and Never) with every yes-gate, the quote rule and the Wrong session section kept; no em dashes"
   ],
   "checks": {
     "instructs": "pass",
@@ -32,7 +32,7 @@
   "history": [
     "2026-12-07T14:05Z conditions",
     "2026-12-07T14:06Z conditions after re-check",
-    "2026-12-07T15:01Z carried to gen 2 by cl-2.abp gen 2: conditions (lane confirmation only)"
+    "2026-12-07T14:57Z carried to gen 2 by cl-2.abp gen 2: conditions (lane confirmation only)"
   ],
   "conditions_met": [
     {

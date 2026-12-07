@@ -76,7 +76,8 @@
     "owner": "Dinis Cruz",
     "paid_tools": "none",
     "quote_rule": "quote (what, how much, who pays) to Dinis in this session before any paid run; his yes first",
-    "cost_line": "now.md"
+    "cost_line": "now.md",
+    "model": "as configured and served: read from get_session (refused here by R4; set_session_title's reply carries it); not named in pushed files"
   },
   "policies": {
     "instructs": "only Dinis Cruz, in this session",
@@ -96,5 +97,5 @@
     "wrong_session": "role.md: set-up to cl-2.jml, keys to cl-2.security, budget to cl-2.accountant, issuing to cl-2.licence-to-operate, licence questions and anything across accounts to b.maestro"
   },
   "secrets_incidents": [],
-  "updated_at": "2026-12-07T15:00Z"
+  "updated_at": "2026-12-07T14:59Z"
 }
