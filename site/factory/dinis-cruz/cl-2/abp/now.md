@@ -16,3 +16,4 @@
 - 14:07 re-checks: cl-2.security (929f8a2) and cl-2.jml (29749e7) met their role.md conditions; each waits only on Dinis's lane confirmation. My own ABP review: b.maestro asked cl-3.abp through cl-3.maestro (outbox 2026-12-07__to-cl-3-maestro__abp-review-of-cl-2-abp.md).
 - 14:11 b.maestro gen 10 (recycled from gen 9): PASS carried forward; role.md unchanged since a17dcc6.
 - 14:17 cl-2.security gen 2 reviewed me: conditions (Site__Agent__Security 74a0705): publish setup.json with key, repositories, credentials_used. Done here. Listing environment variable names was refused by the ABP hook (R8); not worked round.
+- 14:18 my security review: PASS (Site__Agent__Security d0ddf5b, checked at source). My ABP review: asked of cl-3.abp by b.maestro; open.
