@@ -31,8 +31,13 @@
   ],
   "wake": "none",
   "recycle": "at 250k tokens, 300k latest, with a hand-over in restart.md",
-  "state": "reviewing",
+  "state": "waiting",
   "waiting_on": [
+    {
+      "what": "fix commits from the nine candidates (all conditions) for re-checks",
+      "who": "the candidates",
+      "since": "2026-12-07T14:10Z"
+    },
     {
       "what": "Dinis's confirmation, in this session, of this role (my start rests on relayed words) and of a cl-2-abp grant in abp/policies.json (this session is unidentified to the ABP hook)",
       "who": "Dinis Cruz",
@@ -44,5 +49,5 @@
       "since": "2026-12-07T14:02Z"
     }
   ],
-  "updated": "2026-12-07T14:04Z"
+  "updated": "2026-12-07T14:05Z"
 }
