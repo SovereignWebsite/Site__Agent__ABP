@@ -1,8 +1,11 @@
-# cl-2.abp@dinis: now (updated 2026-12-07T14:05Z)
+# cl-2.abp@dinis: now (updated 2026-12-07T14:04Z)
 
 - Started 13:59 UTC by b.maestro gen 9. Key published (013f7f0, signing sha256:886fecff8434119f). Area set up.
 - Read: the round (account-c/license-to-operate.md), the ABP rules (account-c/licence/abp/.agent-setup.md 0.2) and cl-3.abp's learnings.
 - Open: b.maestro's candidate list; Dinis's confirmation of this role in this session (my start rests on relayed words); a cl-2-abp grant (the ABP hook sees this session as unidentified, so send_message may be refused, as it was for cl-4.abp).
 - Cost: about 40k tokens so far, no paid tools.
 - Run report abp/runs/cl-2-abp/2026-12-07T13-59-43Z.json logs one R6 breach (observe mode): 013f7f0 wrote site/keys/cl-2.abp.json with no cl-2-abp grant in abp/policies.json. CLAUDE.md and START.md step 3 call for that commit; the grant is Dinis's to add (b.abp keeps the policy). Same for this area.
-- b.maestro told by send_message at 14:06 UTC (key commit and fingerprints).
+- b.maestro told by send_message at about 14:00 UTC (key commit and fingerprints).
+- 14:01 UTC b.maestro's candidate list: b.maestro gen 9, cl-2.aws.conductor, cl-2.services.conductor, cl-2.crm.conductor, cl-2.aws.iam, then the other reviewers and the issuer (cl-2.licence-to-operate, session_01Kw9UwEBQLuKRq4bXWMM55d), then children.
+- 14:02 get_session refused by the ABP hook (R4); not worked round. Reviews from repository files only.
+- 14:03 b.maestro gen 9: conditions (licence/b.maestro/abp.json): role.md lacks the full yes-gates and a Wrong session line.

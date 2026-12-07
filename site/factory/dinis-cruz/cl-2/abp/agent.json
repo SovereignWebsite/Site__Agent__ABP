@@ -31,18 +31,18 @@
   ],
   "wake": "none",
   "recycle": "at 250k tokens, 300k latest, with a hand-over in restart.md",
-  "state": "waiting",
+  "state": "reviewing",
   "waiting_on": [
-    {
-      "what": "b.maestro's list of account B candidates (first: b.maestro gen 9, cl-2.aws.conductor, cl-2.services.conductor, cl-2.crm.conductor and their children)",
-      "who": "b.maestro",
-      "since": "2026-12-07T14:05Z"
-    },
     {
       "what": "Dinis's confirmation, in this session, of this role (my start rests on relayed words) and of a cl-2-abp grant in abp/policies.json (this session is unidentified to the ABP hook)",
       "who": "Dinis Cruz",
-      "since": "2026-12-07T14:05Z"
+      "since": "2026-12-07T14:00Z"
+    },
+    {
+      "what": "get_session on candidates: refused by the ABP hook (R4) for this session; reviews are from files only until Dinis grants it",
+      "who": "Dinis Cruz",
+      "since": "2026-12-07T14:02Z"
     }
   ],
-  "updated": "2026-12-07T14:05Z"
+  "updated": "2026-12-07T14:04Z"
 }
