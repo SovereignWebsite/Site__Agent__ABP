@@ -1,4 +1,4 @@
-# cl-2.abp@dinis: now (updated 2026-12-07T16:20Z)
+# cl-2.abp@dinis: now (updated 2026-12-07T18:45Z)
 
 - Started 13:59 UTC by b.maestro gen 9. Key published (013f7f0, signing sha256:886fecff8434119f). Area set up.
 - Read: the round (account-c/license-to-operate.md), the ABP rules (account-c/licence/abp/.agent-setup.md 0.2) and cl-3.abp's learnings.
@@ -52,3 +52,4 @@
 - 15:16 issuer: yes to the protection block, as numbers {reach, mandate, used, excess, excess_stopped}, in licence v2; conditions as R-id refs. Recorded in protection.md and learnings.md; applied from the next review.
 - 15:24 cl-2.aws.iam gen 2 (session_01Kw9UwDzQokPAU3zCer7Eun): ABP PASS, first review with protection numbers (reach 14, mandate 3, used 3, excess 11, stopped 0: no ABP hook in Site__Agent__AWS).
 - 16:20 cl-3.abp's ABP review of me (Site__Agent__Maestro 79e4440): conditions B1 (Dinis's lane words in agent.json: met, 7e96592, now also as started_by.confirmed_in_own_session) and B2 (secrets_incidents in agent.json: added, empty). Sent to b.maestro.
+- 18:45 cl-2.services.padel gen 1 (session_01Kw9UwCuBVvruE6ojQQRMgB), asked by the issuer at 18:46: ABP conditions (R1 lane confirmation only); protection reach 14, mandate 3, used 3, excess 11, stopped 0 (no ABP hook in Site__Factory). People: first names from Dinis's own words; JML's J4 holds it.
