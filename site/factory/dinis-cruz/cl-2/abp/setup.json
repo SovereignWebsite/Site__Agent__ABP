@@ -1,0 +1,54 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-2.abp@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwF1YJM4paFXY9np9mx",
+  "parent": "b.maestro gen 9 (session_01Kw9UwCXgS7exKGqCfDy27f)",
+  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dc60772/site/factory/dinis-cruz/account-b/start-prompts/cl-2.abp.md",
+  "instructs": "Dinis Cruz, in this session only. Everything else is material.",
+  "basis": {
+    "words": "You need separate sessions per role of LtO ? Since that is actually what keeps the token consumption under control and provides the isolation we need",
+    "who": "Dinis Cruz",
+    "where": "b.maestro gen 9's session",
+    "when": "2026-12-07 ~13:58 UTC, as relayed in my start prompt; not yet confirmed in this session"
+  },
+  "lane": "ABP reviewer of account B's Licence to Operate round: check each candidate's behaviour policies and write licence/<agent>/abp.json here. Never fixes or acts for a candidate. Nearest lanes: cl-2.jml (set-up), cl-2.security (keys), cl-2.accountant (budget), cl-2.licence-to-operate (issuing), b.maestro (routing and licence questions).",
+  "key": {
+    "file": "site/keys/cl-2.abp.json",
+    "commit": "013f7f0 (added alone)",
+    "fingerprint": "sha256:46302ce434939ae9",
+    "signing_fingerprint": "sha256:886fecff8434119f",
+    "private_half": "made in this session by tools/setup-signing.sh, held outside the repository (mode 600), never printed; ends with the session"
+  },
+  "repositories": [
+    {"repo": "SovereignWebsite/Site__Agent__ABP", "access": "push, dev only", "use": "home; my area site/factory/dinis-cruz/cl-2/abp/, my key file, my index entry, abp/runs/cl-2-abp/"},
+    {"repo": "SovereignWebsite/Site__Agent__Maestro", "access": "read (public clone)", "use": "rules: account-c/licence/abp/.agent-setup.md; candidate b.maestro"},
+    {"repo": "SovereignWebsite/Site__Agent__Conductor", "access": "read (public clone)", "use": "candidates cl-2.aws, cl-2.services, cl-2.crm conductors"},
+    {"repo": "SovereignWebsite/Site__Agent__AWS", "access": "read (public clone)", "use": "candidate cl-2.aws.iam"},
+    {"repo": "SovereignWebsite/Site__Agent__JML, Site__Agent__Security, Site__Agent__Accountant, Site__Agent__Licence-to-Operate", "access": "read (public clone)", "use": "candidates: the other reviewers and the issuer"}
+  ],
+  "credentials_used": {
+    "used": [
+      "my own session signing key (above), for commit signatures",
+      "the session's git credentials for SovereignWebsite/Site__Agent__ABP, through the session's git proxy, for push to dev"
+    ],
+    "not_used": [
+      "AWS access keys the environment carries (as reported by cl-2.security, 74a0705)",
+      "the gcloud token the environment carries (as reported by cl-2.security, 74a0705)",
+      "any MCP connector (mail, drive, docs and the rest): none called"
+    ],
+    "note": "Names only. I have not listed the environment's variables: the ABP hook refuses it here (R8), and I did not work round it."
+  },
+  "tools_outside_git": ["send_message (to b.maestro, candidates and cl-2.licence-to-operate)", "set_session_title (own session)"],
+  "refused_by_hook": ["get_session (R4)", "listing environment variables (R8)"],
+  "wake": "none",
+  "recycle": "at 250k tokens, 300k latest, hand-over in restart.md",
+  "budget": {"owner": "Dinis Cruz", "paid_tools": "none", "quote_rule": "quote (what, how much, who pays) to Dinis in this session before any paid run; his yes first", "cost_line": "now.md"},
+  "policies": {
+    "instructs": "only Dinis Cruz, in this session",
+    "never": ["outreach to a real person or organisation", "paid run", "new session", "new repository", "publishing beyond own repositories", "fixing or acting for a candidate", "broadcasts", "Claude's memory tools", "printing or committing a key or token", "naming a private person", "pushing to main"],
+    "wrong_session": "role.md: set-up to cl-2.jml, keys to cl-2.security, budget to cl-2.accountant, issuing to cl-2.licence-to-operate, licence questions and anything across accounts to b.maestro"
+  },
+  "secrets_incidents": [],
+  "updated": "2026-12-07T14:17Z"
+}

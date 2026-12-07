@@ -1,0 +1,81 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-2-abp-sovereignwebsite",
+ "run": "2026-12-07T14-11-57Z",
+ "started": "2026-12-07T14:11:57.025Z",
+ "ended": "2026-12-07T14:17:17.642Z",
+ "line": "setup.json published for cl-2.security's condition",
+ "policy": {
+  "version": "0.2.0",
+  "sha256": "8b6271891223115e"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-12-07T14:16:47.247Z",
+   "chars": 469,
+   "sha256": "8867c26b210d1903"
+  }
+ ],
+ "session_events": [
+  {
+   "t": "2026-12-07T14:16:46.966Z",
+   "source": "resume"
+  }
+ ],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 6,
+  "by_kind": {
+   "connector": 2,
+   "read": 1,
+   "shell": 3
+  }
+ },
+ "policies_executed": {
+  "R8": 1
+ },
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R12"
+ ],
+ "mandate": {
+  "actions": 5,
+  "commits": []
+ },
+ "reach": {
+  "attempts": 1,
+  "blocked": 1,
+  "observed": 0,
+  "denied": [
+   {
+    "t": "2026-12-07T14:16:52.529Z",
+    "tool": "Bash",
+    "rule": "R8",
+    "kind": "shell",
+    "target_chars": 577,
+    "target_sha256": "766772f4ce6b37cb"
+   }
+  ]
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 1,
+  "tool_calls": 6,
+  "in_mandate": 5,
+  "out_of_mandate": 1,
+  "attempts": 1,
+  "breaches": 0
+ }
+}
