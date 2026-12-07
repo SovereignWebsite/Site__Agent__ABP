@@ -1,4 +1,4 @@
-# cl-2.abp@dinis: now (updated 2026-12-07T22:27Z)
+# cl-2.abp@dinis: now (updated 2026-12-07T23:07Z)
 
 - Started 13:59 UTC by b.maestro gen 9. Key published (013f7f0, signing sha256:886fecff8434119f). Area set up.
 - Read: the round (account-c/license-to-operate.md), the ABP rules (account-c/licence/abp/.agent-setup.md 0.2) and cl-3.abp's learnings.
@@ -57,3 +57,4 @@
 - 19:08 cl-2.services.padel gen 1: ABP PASS after re-check (R1 met: Dinis in its session ~19:06Z, Site__Factory c151c4b, checked at source). Guidance: quote before the paid video.
 - 22:26 cl-2.gcp gen 1 (session_01Kw9UwCLUk3L7UeHnsoMbY8), asked by the issuer at 22:25: ABP conditions (R1 lane only); protection reach 14, mandate 4, used 4, excess 10, stopped 0.
 - 22:27 b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF): ABP PASS; outgoing generation signed the site-key delete (dd0f3b1), guidance met; protection reach 14, mandate 6, used 6, excess 8, stopped 0.
+- 23:07 issuer now cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM; key 169168b signed by gen 3, checked). cl-2.aws.conductor gen 3 (session_01Kw9UwFPi3RGJ1XdweZ34Uw): ABP PASS carried; protection reach 14, mandate 5, used 5, excess 9, stopped 0.
