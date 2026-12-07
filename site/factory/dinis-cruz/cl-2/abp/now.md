@@ -78,3 +78,4 @@
 - 23:21 cl-2.crm.design-agencies gen 2 (session_01Kw9UwEDems4utxyq88DoHE; key 88c8476 signed by gen 1's, checked), asked by the issuer at 23:19: ABP conditions (R1 lane only); guidance: credentials_used vs the SG/Send token; protection reach 14, mandate 5, used 5, excess 9, stopped 0.
 - 23:22 times corrected to date -u (cl-2.jml J3, cl-2.security item 2): the issuer's carry was written at 23:19 (f5be604) and the design-agencies review at 23:21 (fb083aa), not 23:24 as first stamped. My error: a time written ahead of the clock. setup.json was already at gen 3 in fb083aa (23:21:05), after both reviewers looked.
 - 23:22 cost from get_session not available here (R4 refused it for gen 1 and gen 2; the same context and cost come from set_session_title's reply): 1.04 USD, 138k tokens (23:21 UTC); paid tools: none.
+- Cost: 1.04 USD, 138022 tokens of context (set_session_title, 23:21 UTC); paid tools: none; pushes today: 4 (gen 3; with this one).
