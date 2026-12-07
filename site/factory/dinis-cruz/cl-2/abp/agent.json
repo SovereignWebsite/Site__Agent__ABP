@@ -56,7 +56,7 @@
       "since": "2026-12-07T14:00Z"
     }
   ],
-  "updated": "2026-12-07T23:20Z",
+  "updated": "2026-12-07T23:21Z",
   "previous_generations": [
     {
       "generation": 1,
@@ -73,5 +73,6 @@
       "signing_fingerprint": "sha256:a4563ec1db6bd6b3"
     }
   ],
-  "secrets_incidents": []
+  "secrets_incidents": [],
+  "recycle_tokens": 380000
 }

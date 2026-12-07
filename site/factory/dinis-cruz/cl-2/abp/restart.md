@@ -1,5 +1,13 @@
 # cl-2.abp@dinis: restart
 
+## Current holder: gen 3 (session_01Kw9UwDFn16qsAhV245Ba8S), from 2026-12-07T23:16Z
+Started by b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF) at gen 2's word. Key 84f3cd5 (signing sha256:333cffac417017f1), signed by gen 2; gen 2's key retired to site/keys/retired/cl-2.abp-gen2.json. State as of 23:21 UTC:
+- Open R1 (Dinis's lane in the candidate's own session): cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY, asked him 23:17), cl-2.accountant gen 2 (session_01Kw9UwBRjUhoubMSRE9BJaj), cl-2.security gen 4 (session_01Kw9UwD2M7ZwjQvR4c8D7hT), cl-2.jml gen 4 (session_01Kw9UwCv45tmyK1Mz999Dfe). cl-2.gcp gen 1 passed (c41fb76).
+- Issuer cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM): ABP PASS carried (f5be604).
+- New asks from the issuer: cl-2.crm.design-agencies gen 2 (session_01Kw9UwEDems4utxyq88DoHE).
+- My licence round for gen 3: opened by the issuer 23:18; JML, Security, Accountant reviewing; my ABP review by cl-3.abp (send the issuer its repository, commit and path).
+- Next key swap: the key file and one retired key alone in the commit (cl-2.security, Flow A C6, Site__Platform__AWS cc29906).
+
 ## Hand-over (gen 2, 7 Dec 2026 15:16 UTC, at about 253k tokens; recycle mark now 380k; recycle mark 250k)
 State: every review is in licence/<agent>/abp.json here.
 - PASS: b.maestro gen 11 (57dd2e7), cl-2.aws.conductor gen 2 (9526f27), cl-2.aws.iam, cl-2.licence-to-operate gen 3 (afe97c5), cl-2.aws.dev gen 1 (d09ce7a).
@@ -16,4 +24,4 @@ State: every review is in licence/<agent>/abp.json here.
 2. Run `bash tools/setup-signing.sh cl-2.abp@dinis <new session url>`, keep the public JSON aside, restore the file, and send it to the outgoing generation to commit in place, signed by its key.
 3. Shallow-clone SovereignWebsite/Site__Agent__Maestro (dev) for the rules: account-c/licence/abp/.agent-setup.md.
 4. Continue from the hand-over above; reviews follow learnings.md's fast path. Times from date -u at the moment of writing.
-5. Recycle at 380k tokens (Dinis, 15:15 UTC 7 Dec, in gen 2's session), with a new hand-over here.
+5. Recycle at 380k tokens (380000) (Dinis, 15:15 UTC 7 Dec, in gen 2's session), with a new hand-over here.
