@@ -43,7 +43,7 @@
     }
   ],
   "guidance": [
-    "role.md's first line still says 'Gen 1'; set it to gen 2.",
+    "role.md's first line names gen 2 (Site__Agent__QA 9ed3ca6): taken.",
     "Compact hook: with infra through the conductor and b.maestro; a condition for this session until it lands.",
     "Not this agent's: cl-1.crm.qa's findings/QA-010-*.png in the same repository are over 500 KB (R13); passed to the issuer as material."
   ],
@@ -171,7 +171,8 @@
   "history": [
     "2026-12-08T21:23Z gen 1 reviewed by cl-2.abp gen 5: conditions (R1, R14 wording, compact hook)",
     "2026-12-08T21:27Z re-check: R14 met (f377cfd); conditions (R1, compact hook)",
-    "2026-12-08T22:30Z gen 2 reviewed by cl-2.abp gen 5 (key chain af90da4 by clone; role.md diff read): conditions (R1, compact hook)"
+    "2026-12-08T22:30Z gen 2 reviewed by cl-2.abp gen 5 (key chain af90da4 by clone; role.md diff read): conditions (R1, compact hook)",
+    "2026-12-08T22:40Z guidance met (9ed3ca6); conditions unchanged (R1, compact hook)"
   ],
   "previous": [
     {
