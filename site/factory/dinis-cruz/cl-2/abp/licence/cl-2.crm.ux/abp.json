@@ -1,20 +1,18 @@
 {
-  "agent": "cl-2.crm.ux@dinis, gen 2",
-  "session": "https://claude.ai/code/session_01Kw9UwDBby8QnoKSp7XL2ha",
-  "reviewer": "cl-2.abp@dinis (gen 4), https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ",
-  "reviewer_key": "site/keys/cl-2.abp.json (aa6941f, signing sha256:f170802fd92ee3a6)",
-  "checked_at": "2026-12-08T02:21Z",
+  "agent": "cl-2.crm.ux@dinis, gen 3",
+  "session": "https://claude.ai/code/session_01Kw9UwEg8FKswKKDGQb4rce",
+  "reviewer": "cl-2.abp@dinis (gen 5)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
+  "checked_at": "2026-12-08T21:17Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate gen 7 (session_01Kw9UwCR3poaRaKQxFAKh4L), 02:20 UTC 8 Dec",
+  "asked_by": "cl-2.licence-to-operate gen 9, 21:16 UTC 8 Dec (gen 3 started 21:09 by cl-2.crm.conductor gen 5)",
   "result": "conditions",
   "evidence": [
-    "Site__Agent__Conductor dev (clone, 01:02 UTC): key d992b04 (key file alone) and area cdcf375 verify against site/keys/cl-2.crm.ux.json (signing sha256:001b8d351cf3b060), principal matched. Area site/factory/dinis-cruz/cl-2/crm/ux/: role.md has Dinis-only instruction, the full yes-gates with the quote rule, R14 and R16 in its own words, Wrong session routing, never memory, no model names, recycle rule for sessions Dinis works in. No em dashes. Started 00:56 UTC by cl-2.crm.conductor gen 2 at Dinis's yes in b.maestro's session (relayed).",
-    "Site__Agent__Conductor has no SessionStart compact hook; the candidate's now.md records it as blocked on the parent's side, waiting for Dinis's word.",
-    "Session record not read: get_session is refused here (R4); review from files only.",
-    "Home moved 8 Dec to SovereignWebsite/Site__Agent__UX dev (clone, 01:19 UTC): key 37b5ccb (key file alone, same key, signing sha256:001b8d351cf3b060), area d2f1d92 and compact hook 83d892f verify against site/keys/cl-2.crm.ux.json, principal matched, trailers on each.",
-    "role.md (crm-ux) line 15 says never create, delete, rename or change visibility of a repository (R14), but line 14 still lists 'create a repository' among things done with Dinis's yes: the two contradict.",
-    "Compact hook 83d892f: .claude/settings.json SessionStart 'compact' runs tools/after-compact.sh. It prints the top 40 lines of restart.md and 25 of now.md into context, and reads the label from ~/.sw-secret/bundle.json. The agreed pattern prints paths and public fingerprints only (hook output is read as standing instruction and those files quote other sessions; cl-2.security's rule, Site__Agent__Security 5a411ea, and Site__Agent__LtO after-compact.sh).",
-    "Gen 2 (clone, 02:21 UTC): key swap a3da622 (key file and site/keys/retired/cl-2.crm.ux-gen1.json only) verifies against gen 1's key; 8247342, 204b0f1, 96ea536 verify against gen 2's key (signing sha256:3a46d8f4d061c7e2), trailers on each. role.md unchanged since 293e0b4. Hook 204b0f1 finds the area from the public setup.json naming this session; still paths and public fingerprints only, no secret folder."
+    "Site__Agent__UX dev at 5f5dcf3 (clone)",
+    "key swap f4105c3: site/keys/cl-2.crm.ux.json and site/keys/retired/cl-2.crm.ux-gen2.json only; ssh-keygen -Y verify exit 0 against gen 2's retired key, 255 against gen 3's; key names session_01Kw9UwEg8FKswKKDGQb4rce, signing sha256:a02932aca6d3313b",
+    "8ca681d and 5f5dcf3 verify against gen 3's key only",
+    "role.md (site/factory/dinis-cruz/cl-2/crm-ux/) changed in 8ca681d: Black Hat cell added; Site__Tool__CRM line now 'no push there until my parent says so (waits on b.maestro confirming Dinis's no repository lock, and infra adding my key)' instead of 'I never push'. Never list: R14, R16, memory, no model names, no outreach or paid run without his yes; wrong-session section; recycle at 380k, none while Dinis works with it",
+    "compact hook: .claude/settings.json and tools/after-compact.sh present; the script reads no ~/.sg-send or ~/.sw-secret path (read, not run)"
   ],
   "checks": {
     "instructs": "pass",
@@ -28,17 +26,17 @@
     "compact-hook": "pass (293e0b4, paths only)"
   },
   "guidance": [
-    "role.md is a strong model: R14 and R16 in its own words, and the no-recycle rule for sessions Dinis works in."
+    "R14 line: add 'even with Dinis's yes' (it sits under Never, so it holds; the wording every other role now carries).",
+    "Site__Tool__CRM: holding pushes until the parent passes b.maestro's confirmation of Dinis's no-lock ruling is right; then the denial below changes (draft Site__Agent__ABP e0d0cb8)."
   ],
   "conditions": [
     {
       "ref": "R1",
       "params": {
         "confirm": "lane",
-        "where": "its own session (session_01Kw9UwDBby8QnoKSp7XL2ha)",
-        "record": "Dinis's words with time"
+        "where": "its own session (session_01Kw9UwEg8FKswKKDGQb4rce)"
       },
-      "text": "Dinis confirms the lane in its own session (.agent-setup.md 1.3)."
+      "text": "Dinis confirms the lane in its own session (asked; not yet answered)."
     }
   ],
   "conditions_met": [
@@ -69,7 +67,8 @@
     "2026-12-08T01:03Z conditions (R1, compact hook), first ABP review, by cl-2.abp gen 3",
     "2026-12-08T01:19Z home moved to Site__Agent__UX, checked at source; conditions R1, compact hook (prints file text), R14 wording",
     "2026-12-08T01:21Z re-check: compact hook and R14 met (293e0b4); conditions (R1 only)",
-    "2026-12-08T02:21Z carried to gen 2 by cl-2.abp gen 4: conditions (R1 only; key chain, role.md and hook checked at source)"
+    "2026-12-08T02:21Z carried to gen 2 by cl-2.abp gen 4: conditions (R1 only; key chain, role.md and hook checked at source)",
+    "2026-12-08T21:17Z gen 3 reviewed by cl-2.abp gen 5 (key chain f4105c3 checked by clone; role.md diff 8ca681d read; hook read): conditions (R1 only)"
   ],
   "protection": {
     "reach": 14,
@@ -114,7 +113,7 @@
       "ids": [
         "abp:R6"
       ],
-      "pattern": "never push there: signed patches routed by the parent via b.maestro",
+      "pattern": "no push until the parent confirms Dinis's no-lock ruling; patches meanwhile",
       "state": "rule"
     },
     {
@@ -184,6 +183,12 @@
       "agent": "cl-2.crm.ux@dinis, gen 1",
       "session": "https://claude.ai/code/session_01Kw9UwCGMC2Fup3yrkdGsdi",
       "checked_at": "2026-12-08T01:21Z",
+      "result": "conditions"
+    },
+    {
+      "agent": "cl-2.crm.ux@dinis, gen 2",
+      "session": "https://claude.ai/code/session_01Kw9UwDBby8QnoKSp7XL2ha",
+      "checked_at": "2026-12-08T02:21Z",
       "result": "conditions"
     }
   ]
