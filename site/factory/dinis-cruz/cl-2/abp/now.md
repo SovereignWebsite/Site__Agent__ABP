@@ -181,3 +181,4 @@
 - 21:30 my licence corrected by the issuer (fe3b6c5: generation 5; checked by clone); agent.json points to it. Issuer gen 9 re-opened: R13 (six licence.png files over 500 KB, b.maestro gen 13's re-rendered by gen 9).
 - 21:31 cl-2.crm.llm-dev gen 3 (swap cbe959a by gen 2's key, checked by clone): ABP conditions R1, compact hook (carried).
 - 21:32 issuer gen 9: R13 met (072deb0, no file over 500 KB; renderer and issue.py refuse); ABP pass.
+- 21:34 cl-2.crm.conductor gen 6 (session_01Kw9UwDMtbyRcio35ZHDN35; swap 90b5fa9 by gen 5's key, checked by clone): ABP conditions R1 only.
