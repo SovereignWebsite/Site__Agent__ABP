@@ -199,3 +199,4 @@
 - 22:56 cl-2.accountant gen 7 (swap e62cae4 by gen 6's key, by clone): ABP conditions R1 only.
 - 23:00 cl-2.security gen 9 (swap 54e27c7 by gen 8's key, by clone): ABP conditions R1 only.
 - 23:02 b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x; swap 5312a34 by gen 13's key, by clone): ABP pass; guidance on key swap alone, a first name in a sealed file name, wake now held for Dinis.
+- 23:03 b.maestro gen 14 took the guidance (a1f72f5, signed by its key).

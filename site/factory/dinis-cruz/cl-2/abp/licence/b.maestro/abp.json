@@ -25,9 +25,9 @@
     "facts": "pass"
   },
   "guidance": [
-    "The key swap shared a commit with the vault reseal (gen 12 to 13 split them); keep the key swap alone so the signer check reads one thing.",
-    "A sealed file under account-b/sealed/ carries a person's first name in its file name (also in gen 13's folder). Name sealed files by vault id and a neutral label; a name in a path is a name in Git.",
-    "Record in role.md that wakes now wait on Dinis (the recycle exception in 6417436 no longer worked at 23:01)."
+    "The key swap shared a commit with the vault reseal (gen 12 to 13 split them); keep the key swap alone so the signer check reads one thing. (taken in Site__Agent__Maestro a1f72f5)",
+    "A sealed file under account-b/sealed/ carries a person's first name in its file name (also in gen 13's folder). Name sealed files by vault id and a neutral label; a name in a path is a name in Git. (taken in Site__Agent__Maestro a1f72f5)",
+    "Record in role.md that wakes now wait on Dinis (the recycle exception in 6417436 no longer worked at 23:01). (taken in Site__Agent__Maestro a1f72f5)"
   ],
   "conditions": [],
   "cost": {
@@ -42,7 +42,8 @@
     "2026-12-08T00:26Z ABP incident recorded by cl-2.abp gen 3 (incidents/2026-12-08__b-maestro-created-a-repository.md): gen 12 created SovereignWebsite/Site__Agent__GCP directly and private at 23:54 UTC 7 Dec; lane and 8.1 finding; role.md fixed (Site__Agent__Maestro 50dde69); licence effect is the issuer's call",
     "2026-12-08T21:21Z gen 13 reviewed by cl-2.abp gen 5 (key chain f92e8a9, 02eef4f, 2584fd3 checked by clone; role.md since 50dde69; hook read): conditions (R4 wake basis)",
     "2026-12-08T21:24Z gen 13 pass after re-check (R4 met at 6417436; R14, R16 and archive lines taken)",
-    "2026-12-08T23:02Z gen 14 reviewed by cl-2.abp gen 5 (key chain 5312a34 by clone; role.md unchanged; no wake, held for Dinis): pass"
+    "2026-12-08T23:02Z gen 14 reviewed by cl-2.abp gen 5 (key chain 5312a34 by clone; role.md unchanged; no wake, held for Dinis): pass",
+    "2026-12-08T23:03Z guidance taken at a1f72f5 (wake line, neutral vault file name in gen 14's folder, key swap alone from next time); result pass"
   ],
   "conditions_met": [
     {
