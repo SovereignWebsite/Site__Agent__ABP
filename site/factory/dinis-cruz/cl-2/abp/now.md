@@ -184,3 +184,4 @@
 - 21:34 cl-2.crm.conductor gen 6 (session_01Kw9UwDMtbyRcio35ZHDN35; swap 90b5fa9 by gen 5's key, checked by clone): ABP conditions R1 only.
 - 21:36 cl-2.accountant gen 6 (session_01Kw9UwBAGoPCpq2ngGgtz9o; swap d5151e3 by gen 5's key, checked by clone): ABP conditions R1 only.
 - 21:43 cl-2.crm.designer gen 2: R12 wording fixed (e8e61ec), no PNG since; 33 in Git wait on Dinis; still conditions (R1, hook, R12 decision).
+- 21:49 cl-2.crm.llm-dev 600c14b: R14 line under '## Never' reads as never; suggested 'Never, even with...' wording; result unchanged.
