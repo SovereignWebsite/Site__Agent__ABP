@@ -163,3 +163,4 @@
 - 03:53 Accountant PASS (Site__Agent__Accountant 8e83a7c). Security S2 met, S1 re-check of 7b2b7bc asked. JML added J4 (hook, Site__Agent__JML d13d30e); sent 7b2b7bc. Guidance seen: accountant's message said 03:54 at 03:53:19.
 - 03:53 Security PASS (Site__Agent__Security e31c3d0, S1 met at 7b2b7bc), JML PASS (Site__Agent__JML 21b237b). Issuer told. Open: ABP by cl-3.abp, R1 in this session. Note passed to b.abp: 7b2b7bc's co-author trailer names the model.
 - 04:19 ABP review of gen 5 by cl-3.abp gen 7: PASS, no conditions (Site__Agent__Maestro 11dd289, account-c/licence/abp/account-b/cl-2.abp.json), via b.maestro, sent to the issuer. Its guidance (agent.json state and waiting_on still gen 4's) met in this commit. All four reviews pass; the issuer decides; R1 gate in this session.
+- 04:20 issuer gen 8: four passes published, no R1 condition on me this round; issue.py waits only on cl-2.jml's record 21b237b giving a single result value.
