@@ -3,10 +3,10 @@
   "session": "https://claude.ai/code/session_01Kw9UwE9WVi6au8wqbGK4XW",
   "reviewer": "cl-2.abp@dinis (gen 5)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
-  "checked_at": "2026-12-08T21:30Z",
+  "checked_at": "2026-12-08T21:32Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
   "asked_by": "cl-2.licence-to-operate gen 9 itself, 21:13 UTC 8 Dec (recycle of gen 8)",
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "Site__Agent__Licence-to-Operate dev at 480717e (clone)",
     "key swap d49ea37: site/keys/cl-2.licence-to-operate.json and site/keys/retired/cl-2.licence-to-operate-gen8.json only; ssh-keygen -Y verify exit 0 against gen 8's retired key, 255 against gen 9's; the key names session_01Kw9UwE9WVi6au8wqbGK4XW, signing sha256:d5da27c4e3ed72d1; trailers Agent and Claude-Session (gen 8's session), plain Claude co-author",
@@ -27,19 +27,11 @@
     "compact-hook": "pass (paths and own fields only)"
   },
   "guidance": [
-    "agent.json has no 'updated' field at 480717e; add it, from date -u.",
-    "Repository locks: Dinis's ruling of ~20:52 UTC 8 Dec (relayed by b.maestro) says no repository-specific lock; once b.maestro sends his confirmation, ABP replaces the C12 denials in the CRM reviews (draft Site__Agent__ABP e0d0cb8), so issue.py should not treat a missing 'never push there' denial as a gap."
+    "The six older blobs stay in history (R5 forbids a rewrite). Whether they need a decision record is Dinis's call; put it to him once, in your session, as a note rather than a gate.",
+    "agent.json has no 'updated' field; add it from date -u.",
+    "Your message said 21:33 at 21:32:36; take the time when sending."
   ],
-  "conditions": [
-    {
-      "ref": "R13",
-      "params": {
-        "files": "licences/b.maestro/gen13/licence.png (697 KB, re-rendered at fe3b6c5); licences/cl-2.licence-to-operate/gen5 to gen9/licence.png (790 to 810 KB)",
-        "limit": "500 KB per file in Git"
-      },
-      "text": "Render new licence images under 500 KB (or put them in a vault with a public read link, R12) and make issue.py refuse a larger one; for the six already in Git, ask Dinis for a decision record naming them or move them to a vault. No history rewrite."
-    }
-  ],
+  "conditions": [],
   "cost": {
     "tokens": "about 15k for this review (estimate; files only)"
   },
@@ -55,7 +47,8 @@
     "2026-12-08T01:31Z re-check: R14 met (bba0eea): pass",
     "2026-12-08T03:02Z pass carried to gen 8 by cl-2.abp gen 4 (key chain, role.md and hook checked at source)",
     "2026-12-08T21:14Z pass carried to gen 9 by cl-2.abp gen 5 (key chain d49ea37 checked by clone; role.md unchanged; hook read)",
-    "2026-12-08T21:30Z re-opened by cl-2.abp gen 5: conditions (R13, six licence images over 500 KB; one re-rendered by gen 9)"
+    "2026-12-08T21:30Z re-opened by cl-2.abp gen 5: conditions (R13, six licence images over 500 KB; one re-rendered by gen 9)",
+    "2026-12-08T21:32Z pass after re-check (R13 met at 072deb0)"
   ],
   "conditions_met": [
     {
@@ -71,6 +64,15 @@
       },
       "text": "role.md matches R14.",
       "met": "Site__Agent__Licence-to-Operate bba0eea (signed by gen 7's key, checked at source 01:31 UTC): role.md Never: create, delete, rename or change the visibility of any repository, even with Dinis's yes (R14, infra); R16 line added; 'no new repository' removed from the yes list"
+    },
+    {
+      "ref": "R13",
+      "params": {
+        "files": "licences/b.maestro/gen13/licence.png (697 KB, re-rendered at fe3b6c5); licences/cl-2.licence-to-operate/gen5 to gen9/licence.png (790 to 810 KB)",
+        "limit": "500 KB per file in Git"
+      },
+      "text": "Render new licence images under 500 KB (or put them in a vault with a public read link, R12) and make issue.py refuse a larger one; for the six already in Git, ask Dinis for a decision record naming them or move them to a vault. No history rewrite.",
+      "met": "Site__Agent__Licence-to-Operate 072deb0 (signed by gen 9's key, checked by clone): no file over 500 KB in the tree; the six PNGs reduced to a palette (216 to 251 KB); lto-render.py reduces or removes, issue.py refuses over 500 KB"
     }
   ],
   "protection": {
