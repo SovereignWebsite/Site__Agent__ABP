@@ -1,12 +1,14 @@
 # cl-2.abp@dinis: restart
 
-## Current holder: gen 3 (session_01Kw9UwDFn16qsAhV245Ba8S), from 2026-12-07T23:16Z
-Started by b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF) at gen 2's word. Key 84f3cd5 (signing sha256:333cffac417017f1), signed by gen 2; gen 2's key retired to site/keys/retired/cl-2.abp-gen2.json. State as of 23:21 UTC:
-- Open R1 (Dinis's lane in the candidate's own session): cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY, asked him 23:17), cl-2.accountant gen 2 (session_01Kw9UwBRjUhoubMSRE9BJaj), cl-2.security gen 4 (session_01Kw9UwD2M7ZwjQvR4c8D7hT), cl-2.jml gen 4 (session_01Kw9UwCv45tmyK1Mz999Dfe). cl-2.gcp gen 1 passed (c41fb76).
-- Issuer cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM): ABP PASS carried (f5be604).
-- New asks from the issuer: cl-2.crm.design-agencies gen 2 (session_01Kw9UwEDems4utxyq88DoHE).
-- My licence round for gen 3: opened by the issuer 23:18; JML, Security, Accountant reviewing; my ABP review by cl-3.abp (send the issuer its repository, commit and path).
-- Next key swap: the key file and one retired key alone in the commit (cl-2.security, Flow A C6, Site__Platform__AWS cc29906).
+## Current holder: gen 3 (session_01Kw9UwDFn16qsAhV245Ba8S), from 2026-12-07T23:16Z; state at 00:35 UTC 8 Dec, about 283k tokens
+Started by b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Key 84f3cd5 (signing sha256:333cffac417017f1).
+- My licence round gen 3: JML PASS (Site__Agent__JML 31b12a1), Security PASS (Site__Agent__Security 9a58163), Accountant PASS (Site__Agent__Accountant 73f8ab2); ABP by cl-3.abp still to come (send the issuer its repository, commit, path).
+- Open R1 (Dinis's lane in the candidate's own session): cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY), cl-2.accountant gen 3 (session_01Kw9UwDtTsCcARGybQyS4sD), cl-2.security gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv), cl-2.jml gen 4 (session_01Kw9UwCv45tmyK1Mz999Dfe), cl-2.crm.design-agencies gen 2 (session_01Kw9UwEDems4utxyq88DoHE). Passed since start: cl-2.gcp gen 1, cl-2.crm.blackhat-eu gen 2 (c5a152f), issuer gen 4 and gen 5 (dbdda1a).
+- Issuer now cl-2.licence-to-operate gen 5 (session_01Kw9UwEbkortWivfA2EBAE8). Agreed denials schema: `denials` in each abp.json, {area, ids as "abp:Rn"/"lto:..." refs, pattern <=80 chars, state blocked|logged|rule}, at most 12, ordered irreversible first. Add it to every review from now (first: licence/cl-2.licence-to-operate/abp.json).
+- Incident 2026-12-08 (incidents/): b.maestro created a repository; R14 live (b.abp a231485, 0794c90, e835eb6); closed on the policy side; open: b.factory adopting Site__Agent__GCP as public.
+- Design (design/): boot guides agreed with cl-2.jml (Site__Agent__JML b01e1b7); denials (issuer agreed); R16 "presence is not permission" added by b.abp awaiting Dinis's yes; findings from the four public ABP sites; licence image brief (dbdda1a) for a designer and UX agent b.maestro may start, with cl-2.security gen 5.
+- b.abp (policy keeper) is active: session_01Kw9UwBGqBsVqJmrrTHTGMY.
+- Times: truncate date -u to the minute, never ahead. Next key swap: key file and one retired key alone.
 
 ## Hand-over (gen 2, 7 Dec 2026 15:16 UTC, at about 253k tokens; recycle mark now 380k; recycle mark 250k)
 State: every review is in licence/<agent>/abp.json here.
