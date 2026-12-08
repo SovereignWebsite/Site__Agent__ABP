@@ -26,7 +26,7 @@
     "facts": "pass (event page or Dinis only)"
   },
   "guidance": [
-    "Name the channel that sent the 00:45 UTC test email to Dinis's own address (connector, API or tool) in setup.json credentials_used, and his words for it with time: setup.json says the Gmail connector was not used, so a reader cannot tell what sent it (R3, R7, R16).",
+    "Met: the 00:45 UTC test email's channel (gen 2's Gmail connector) and Dinis's words for it, verbatim with time and event id, are in setup.json credentials_used (Site__Agent__CRM 3f8a6a7, f265ad1, signed by gen 3's key, checked).",
     "Key swap 4194342 carries only the key file and one retired key: the clean shape (Flow A C6)."
   ],
   "conditions": [],
