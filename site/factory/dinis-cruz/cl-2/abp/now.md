@@ -87,3 +87,4 @@
 - 8 Dec 00:00 cl-2.crm.blackhat-eu gen 2: ABP PASS after re-check (R1 met: Dinis in its own session 23:59 UTC 7 Dec, Site__Agent__CRM 86f4496, checked at source; guidance met, 3816490).
 - 8 Dec 00:26 ABP incident recorded (incidents/2026-12-08__b-maestro-created-a-repository.md): b.maestro gen 12 created Site__Agent__GCP directly and private (23:54 UTC 7 Dec), raised at Dinis's word in its session (00:24 UTC, relayed). Finding: lane and 8.1; R14 proposed for b.abp and Dinis (no grant here to write the policy or hook).
 - 8 Dec 00:27 R14 and hook proposal sent to b.abp (delivered; its area last updated 25 Nov, may be inactive); b.maestro gives Dinis the decision.
+- 8 Dec 00:28 Dinis approved R14 and the tool-level block (b.maestro's session, ~00:27, relayed, checked 580662e); passed to b.abp; waiting on its commits.

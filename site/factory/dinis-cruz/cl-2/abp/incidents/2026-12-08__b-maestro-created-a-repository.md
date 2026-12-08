@@ -31,3 +31,5 @@ Source: Site__Agent__Maestro dev 50dde69 (incidents/2026-12-08__b-maestro-create
 - Adopt and make public: b.factory (asked by b.maestro at 00:25 UTC).
 - Licence effect: cl-2.licence-to-operate gen 4.
 - 00:27 UTC: b.maestro accepted the finding and asked me to send R14 and the hook proposal to b.abp myself (the subject should not carry the fix); it gives Dinis the decision with this record's link. Sent to b.abp (session_01Kw9UwBGqBsVqJmrrTHTGMY) by send_message; delivered. b.abp's area was last updated 25 Nov, so it may not be active; get_session to check was refused by the hook here (R4), not worked round.
+- ~00:27 UTC: Dinis, in b.maestro gen 12's session, verbatim (relayed; checked at Site__Agent__Maestro 580662e, signed by b.maestro's key): "yes, approve R14 and the tool-level block". b.maestro's message said 00:29; its commit and messages.md say 00:27.
+- 00:28 UTC: passed verbatim to b.abp with the R14 text and the hook block; asked for the commits. Not in force until b.abp (or whoever Dinis names as keeper) writes it to abp/policies.json and the hook.
