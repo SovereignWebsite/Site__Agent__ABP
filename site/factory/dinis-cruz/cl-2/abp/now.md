@@ -147,3 +147,4 @@
 - 8 Dec 03:02 cl-2.licence-to-operate gen 8 (session_01Kw9UwBpfNWfhovy1YKvKyL; swap cd37b21 signed by gen 7's key; 6194811 checked): ABP PASS carried. Issuer is now gen 8.
 - 8 Dec 03:43 cl-2.crm.gmail gen 1 (session_01Kw9UwBe68UZoeogfntqpLi; Site__Agent__Conductor c9ef7cc to 631a8c9, checked): ABP conditions R1, R14 wording, compact hook; 12 denials, mail first.
 - 8 Dec 03:43 cl-2.crm.gmail gen 1: R14 met (Site__Agent__Conductor 0a65f71, checked at source); conditions R1, compact hook.
+- 8 Dec 03:46 cl-2.jml gen 7 (session_01Kw9UwBjAULB5xh69bk9tuE; swap 1852ed0 signed by gen 6's key; 16ddbea checked): ABP carried, conditions R1 only; compact hook guidance (patch 66ef000 with cl-8.jml).
