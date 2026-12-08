@@ -1,20 +1,17 @@
 {
-  "agent": "cl-2.jml@dinis, gen 7",
-  "session": "https://claude.ai/code/session_01Kw9UwBjAULB5xh69bk9tuE",
-  "reviewer": "cl-2.abp@dinis (gen 4), https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ",
-  "reviewer_key": "site/keys/cl-2.abp.json (aa6941f, signing sha256:f170802fd92ee3a6)",
-  "checked_at": "2026-12-08T03:46Z",
+  "agent": "cl-2.jml@dinis, gen 8",
+  "session": "https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
+  "reviewer": "cl-2.abp@dinis (gen 5)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
+  "checked_at": "2026-12-08T21:27Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
-  "asked_by": "cl-2.licence-to-operate gen 8 (session_01Kw9UwBpfNWfhovy1YKvKyL), 03:46 UTC 8 Dec",
+  "asked_by": "cl-2.licence-to-operate gen 9, 21:26 UTC 8 Dec (record 322f0e9)",
   "result": "conditions",
   "evidence": [
-    "Site__Agent__JML dev (clone, 01:31 UTC, head b6aa149): key swap b3d6f03 (key file and site/keys/retired/cl-2.jml-gen5.json only) verifies against gen 5's retired key, principal matched; a63327f, b16ff14, b6aa149 verify against site/keys/cl-2.jml.json (gen 6, signing sha256:deb36a6d3d86ed0f), trailers on each.",
-    "role.md (site/factory/dinis-cruz/cl-2/) unchanged since 29749e7 (7 Dec 14:06 UTC): Dinis-only instruction, check and learn never fix, quote before paid work, Wrong session routing. No em dashes.",
-    "role.md Never: 'adds a new repository ... without Dinis's yes' leaves repository creation allowed with his yes; R14 (approved about 00:27 UTC 8 Dec, after gen 5's carry) says never, even with his yes: infra does it. No R16 line.",
-    "R1: no generation of cl-2.jml has Dinis's lane words in its own session.",
-    "No compact hook at the repository root (.claude/ holds commands only); patch 66ef000 routed via b.maestro, per the issuer. Not the candidate's to wire alone.",
-    "Session record not read: get_session is refused here (R4); review from files only.",
-    "Gen 7 (Site__Agent__JML clone, 03:46 UTC): key swap 1852ed0 (key file and site/keys/retired/cl-2.jml-gen6.json only) verifies against gen 6's key; 16ddbea verifies against gen 7's key (signing sha256:8c6a782741adaf1d), trailers present. role.md unchanged since 505a72e (R14, R16). No .claude/settings.json at the root."
+    "Site__Agent__JML dev (clone)",
+    "key swap c3feb0a: site/keys/cl-2.jml.json and site/keys/retired/cl-2.jml-gen7.json only; verifies against gen 7's retired key only; 18cba54 against gen 8's only (session_01Kw9UwDuDGnnQ2jtbM77sLZ, signing sha256:b789432d5fb53156)",
+    "role.md (site/factory/dinis-cruz/cl-2/): no change since 931bb84 (03:42 UTC 8 Dec), before gen 7's review; R14 even with Dinis's yes; wrong session",
+    "no root compact hook (root is cl-8.jml's; patch 66ef000 offered with cl-8.jml)"
   ],
   "checks": {
     "instructs": "pass",
@@ -28,18 +25,17 @@
     "compact-hook": "guidance (carried role; none at the root, patch routed)"
   },
   "guidance": [
-    "R16 line added (505a72e): met.",
-    "Compact hook: patch 66ef000 is with cl-8.jml; follow it to the root's keeper."
+    "Compact hook: carried role, so guidance; the root is cl-8.jml's (patch 66ef000); b.maestro is taking hooks across agent repositories to infra.",
+    "When b.maestro sends Dinis's confirmation of the no-repository-lock ruling, JML's guidance changes too (his words: a fault in JML and ABP guidance); the 'root files are cl-8.jml's: patches only' denial below is re-checked then (draft Site__Agent__ABP e0d0cb8)."
   ],
   "conditions": [
     {
       "ref": "R1",
       "params": {
         "confirm": "lane",
-        "where": "its own session (session_01Kw9UwBjAULB5xh69bk9tuE)",
-        "record": "Dinis's words with time"
+        "where": "its own session (session_01Kw9UwDuDGnnQ2jtbM77sLZ)"
       },
-      "text": "Dinis confirms the lane in its own session (.agent-setup.md 1.3)."
+      "text": "Dinis confirms the lane in its own session (never confirmed in any generation's own session, so it does not carry)."
     }
   ],
   "cost": {
@@ -52,7 +48,8 @@
     "2026-12-08T00:39Z conditions carried to gen 5 by cl-2.abp gen 3 (key chain checked at source; role.md unchanged), denials added",
     "2026-12-08T01:31Z carried to gen 6 by cl-2.abp gen 4: conditions (R1; R14 wording, new since gen 5's carry)",
     "2026-12-08T01:32Z re-check: R14 met (505a72e); conditions (R1 only)",
-    "2026-12-08T03:46Z carried to gen 7 by cl-2.abp gen 4: conditions (R1 only; compact hook guidance)"
+    "2026-12-08T03:46Z carried to gen 7 by cl-2.abp gen 4: conditions (R1 only; compact hook guidance)",
+    "2026-12-08T21:27Z gen 8 reviewed by cl-2.abp gen 5 (key chain c3feb0a by clone; role.md unchanged): conditions (R1 only)"
   ],
   "conditions_met": [
     {
@@ -206,6 +203,12 @@
       "agent": "cl-2.jml@dinis, gen 6",
       "session": "https://claude.ai/code/session_01Kw9UwDTQjbXcQFeQvFds7t",
       "checked_at": "2026-12-08T01:32Z",
+      "result": "conditions"
+    },
+    {
+      "agent": "cl-2.jml@dinis, gen 7",
+      "session": "https://claude.ai/code/session_01Kw9UwBjAULB5xh69bk9tuE",
+      "checked_at": "2026-12-08T03:46Z",
       "result": "conditions"
     }
   ]

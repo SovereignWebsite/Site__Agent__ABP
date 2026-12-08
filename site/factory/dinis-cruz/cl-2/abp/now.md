@@ -176,3 +176,4 @@
 - 21:24 re-checks: b.maestro gen 13 PASS (R4 met at Site__Agent__Maestro 6417436); cl-2.crm.security gen 1 R14 met (dfc0c8b), R1 only.
 - 21:25 cl-2.crm.sherpa R14 met (6e4aeef); R1 and compact hook open (hook asked of infra via b.maestro by the conductor). Conductor's start prompts fixed (Site__Agent__Conductor 296033c).
 - 21:26 cl-2.crm.designer gen 2 (swap a31b6bb by gen 1's key, checked by clone): ABP conditions R1, compact hook, R12 (28 PNG screenshots in Git; gen 4's review missed gen 1's: my fault).
+- 21:27 cl-2.jml gen 8 (swap c3feb0a by gen 7's key, checked by clone): ABP conditions R1 only. cl-2.crm.qa R14 met (f377cfd); R1 and hook open.
