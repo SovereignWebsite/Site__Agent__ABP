@@ -140,3 +140,4 @@
 - 8 Dec 02:07 cl-2.services.conductor gen 3 (session_01Kw9UwCSsxvwz3Ufcq9SQ9a; swap ecd34fb signed by gen 2's key, carries now.md too; gen 3 commits checked): ABP carried, conditions R14 (Never line contradicts the new delivery-repositories line); lane carries.
 - 8 Dec 02:08 cl-2.services.conductor gen 3: R14 met (Site__Agent__Conductor 09a13a5, 5ade085, checked at source): ABP PASS.
 - 8 Dec 02:21 cl-2.crm.ux gen 2 (session_01Kw9UwDBby8QnoKSp7XL2ha; swap a3da622 signed by gen 1's key; gen 2 commits and hook 204b0f1 checked): ABP carried, conditions R1 only.
+- 8 Dec 02:23 cl-2.crm.llm-dev gen 2 (session_01Kw9UwC3z4WHqVYpbq9t6cK; swap 4ac63c9 signed by gen 1's key; gen 2 commits checked): ABP carried, conditions R1 and compact hook (Site__Agent__LLM).
