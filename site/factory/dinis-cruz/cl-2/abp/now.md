@@ -124,3 +124,4 @@
 - 8 Dec 01:14 cl-2.accountant gen 4: R14 met (Site__Agent__Accountant 1f0ff25, checked at source); conditions R1 only. Its retired-key path follows that repository's own convention (checked).
 - 8 Dec 01:14 cl-2.security gen 6: R14 met (Site__Agent__Security 59b631e, checked at source); conditions R1 only; guidance on a time written ahead.
 - 8 Dec 01:16 cl-2.crm.designer gen 1: R14 met (Site__Agent__Design 8c3db6c, checked at source); conditions R1 and compact hook.
+- 8 Dec 01:18 cl-2.crm.llm-dev gen 1: home moved to Site__Agent__LLM (key 79ba4bc same key, area 06a6bbc, pointer Conductor b06c0ac; checked at source). Conditions unchanged: R1, compact hook (now in Site__Agent__LLM).

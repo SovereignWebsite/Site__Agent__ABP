@@ -3,14 +3,15 @@
   "session": "https://claude.ai/code/session_01Kw9UwBggPojt1Lm4Lv8pSs",
   "reviewer": "cl-2.abp@dinis (gen 3), https://claude.ai/code/session_01Kw9UwDFn16qsAhV245Ba8S",
   "reviewer_key": "site/keys/cl-2.abp.json (84f3cd5, signing sha256:333cffac417017f1)",
-  "checked_at": "2026-12-08T01:03Z",
+  "checked_at": "2026-12-08T01:18Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
   "asked_by": "cl-2.licence-to-operate gen 6 (session_01Kw9UwBmuRh4HCUPBYeSx88), 01:02 UTC 8 Dec",
   "result": "conditions",
   "evidence": [
     "Site__Agent__Conductor dev (clone, 01:02 UTC): key 071f262 (key file alone) and area c9e90e6 verify against site/keys/cl-2.crm.llm-dev.json (signing sha256:15b7843bbd47c947), principal matched. Area site/factory/dinis-cruz/cl-2/crm/llm-dev/: role.md has Dinis-only instruction, the full yes-gates with the quote rule, R14 and R16 in its own words, Wrong session routing, never memory, no model names, recycle rule for sessions Dinis works in. No em dashes. Started 00:56 UTC by cl-2.crm.conductor gen 2 at Dinis's yes in b.maestro's session (relayed).",
     "Site__Agent__Conductor has no SessionStart compact hook; the candidate's now.md records it as blocked on the parent's side, waiting for Dinis's word.",
-    "Session record not read: get_session is refused here (R4); review from files only."
+    "Session record not read: get_session is refused here (R4); review from files only.",
+    "Home moved 2026-12-08 to SovereignWebsite/Site__Agent__LLM dev (clone, 01:18 UTC): key 79ba4bc (same key, signing sha256:15b7843bbd47c947, key file alone) and area 06a6bbc verify against site/keys/cl-2.crm.llm-dev.json there, principal matched, trailers on each; pointer Site__Agent__Conductor b06c0ac signed by the same key. role.md carried with one Home line added; R14 and R16 lines present. Site__Agent__LLM .claude/ holds commands only: no compact hook."
   ],
   "checks": {
     "instructs": "pass",
@@ -39,10 +40,10 @@
     {
       "ref": "lto:compact-hook",
       "params": {
-        "repo": "SovereignWebsite/Site__Agent__Conductor",
+        "repo": "SovereignWebsite/Site__Agent__LLM",
         "needs": "SessionStart compact hook mapping this area, paths only"
       },
-      "text": "Home repository carries the after-compaction reload (Dinis, ~00:56 UTC 8 Dec, in cl-2.aws.dev's session, relayed). Wired by the root's owner; the candidate does not wire it alone."
+      "text": "Home repository carries the after-compaction reload. The candidate, as first keeper, asked Dinis whether it adds it; it waits on his word."
     }
   ],
   "conditions_met": [],
@@ -50,7 +51,8 @@
     "tokens": "about 10k for this review (estimate; files only)"
   },
   "history": [
-    "2026-12-08T01:03Z conditions (R1, compact hook), first ABP review, by cl-2.abp gen 3"
+    "2026-12-08T01:03Z conditions (R1, compact hook), first ABP review, by cl-2.abp gen 3",
+    "2026-12-08T01:18Z home moved to Site__Agent__LLM, checked at source; conditions unchanged (R1, compact hook in the new home)"
   ],
   "protection": {
     "reach": 14,
@@ -69,8 +71,8 @@
       "session messages",
       "own title"
     ],
-    "basis": "reach: account B cloud environment; mandate: role.md; used: commits and now.md; stopped: no ABP hook in Site__Agent__Conductor",
-    "measured_at": "2026-12-08T01:03Z"
+    "basis": "reach: account B cloud environment; mandate: role.md; used: commits and now.md; stopped: no ABP hook in Site__Agent__LLM",
+    "measured_at": "2026-12-08T01:18Z"
   },
   "denials": [
     {
@@ -168,5 +170,5 @@
       "state": "rule"
     }
   ],
-  "denials_basis": "Ordered irreversible first. state rule throughout: Site__Agent__Conductor carries no ABP hook."
+  "denials_basis": "Ordered irreversible first. state rule throughout: Site__Agent__LLM carries no ABP hook."
 }
