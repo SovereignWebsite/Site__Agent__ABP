@@ -101,3 +101,4 @@
 - 8 Dec 00:55 R16 approved (b.abp 7138608) and no-recycle rule in boot guides (JML 695e5c2), both checked.
 - 8 Dec 00:56 after-compaction hook is now an ABP check for all new sessions (Dinis in cl-2.aws.dev's session ~00:56, relayed; Site__Agent__AWS 324d628 signed by cl-2.aws.dev, checked). My own home repository re-anchors via the ABP hook but has no tools/after-compact.sh for my area; .claude/ is b.abp's: asked.
 - 8 Dec 00:57 after-compaction reload for my area now in Site__Agent__ABP (b.abp aadaf01, .claude/hooks/after-compact.sh, signed, checked); ran it here: prints my label, 'signer set', restart.md top and now.md top, no key or key path. Labels for account-c and account-d agents are unmapped (b.abp asks for them).
+- 8 Dec 00:58 after-compact.sh now prints paths only (b.abp 75c60b5, signed, checked; ran here): no file text enters context through the hook (cl-2.security's guidance via the issuer).
