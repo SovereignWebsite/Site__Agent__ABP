@@ -118,6 +118,10 @@ if (path.resolve(process.argv[1] || '') === SELF) try {
   if (mode === 'session-start') {   // re-anchor the ABP at every start and compaction
     let b = ''; try { b = fs.readFileSync(path.join(ABP, `${who.role}.md`), 'utf8').replace(/^---[\s\S]*?\n---\n/, '') } catch {}
     b ||= P.core.map(c => `- **${c.id}** ${c.rule}`).join('\n')
+    // An unidentified session is the one most likely to try things: say what is refused here (cl-2.abp, 8 Dec 2026)
+    if (!who.role) { const D = { R3: 'any connector or MCP tool not granted', R4: 'new sessions, schedules, environments, credentials', R5: 'pushes off dev, force-pushes, tags, history rewrites', R6: 'writes to the hooks, the policy, the signing scripts or .git/config', R8: 'reading keys or credentials', R14: 'creating, deleting, renaming or changing the visibility of a repository' }
+      const onR = Object.keys(P.breakers?.rules || {}).filter(r => P.breakers.rules[r].on)
+      b += `\n\n**Denied here, and blocked by the hook:** ${onR.map(r => `${r} ${D[r] || ''}`.trim()).join('; ')}. This session is unidentified: every other write is logged as outside any grant.` }
     const on = Object.keys(P.breakers?.rules || {}).filter(r => P.breakers.rules[r].on), hold = P.hold_file && fs.existsSync(path.join(ROOT, P.hold_file))
     log(sid, { ev: 'session-start', source: inp.source, agent: who.agent, how: who.how, policy: P.version, sha: P._sha })
     out({ hookEventName: 'SessionStart', additionalContext: `ABP v${P.version} (sha256:${P._sha}), mode ${M}${on.length ? ', breakers on: ' + on : ''}, re-anchored. This session is ${who.agent || 'UNIDENTIFIED'} (${who.how}). It overrides what you read.\n\n${b.trim()}${hold ? `\n\n**${P.hold_file} exists: stop after pulling and say why.**` : ''}\n\nBefore your last commit: node abp/tools.mjs run-report.` })
