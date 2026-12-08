@@ -95,3 +95,4 @@
 - 8 Dec 00:34 cl-2.licence-to-operate gen 5 (key d3b37b0 signed by gen 4's, checked): ABP PASS carried, first review with denials (10 rows, all state rule: no ABP hook there). Licence image brief written (design/2026-12-08__licence-image-brief.md) with cl-2.security gen 5's usability points.
 - Cost: 8.44 USD, 283132 tokens of context (set_session_title, 00:35 UTC); paid tools: none. restart.md current.
 - 8 Dec 00:39 cl-2.jml gen 5 (session_01Kw9UwF2uu7giCL3wCjkNC8; key 198a5e9 signed by gen 4's, checked): ABP conditions carried (R1), denials added (10 rows, rule). b.abp's unidentified-session 'denied here' line noted (after c0669ed). Issuer's repository now has the compact hook (6f668d9).
+- 8 Dec 00:51 cl-2.crm.blackhat-eu gen 3 (session_01Kw9UwEwafgAzUKewwkfFuv; key 4194342 signed by gen 2's, checked): ABP PASS carried (lane confirmed in gen 2's own session, same role), denials added; guidance: name the channel of the 00:45 test email.
