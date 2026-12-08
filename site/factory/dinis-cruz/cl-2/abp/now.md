@@ -170,3 +170,4 @@
 - 21:14 cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW; swap d49ea37 signed by gen 8's key, checked by clone): ABP pass carried. Running its hook script was refused by the auto-mode classifier; read instead.
 - 21:17 cl-2.crm.ux gen 3 (session_01Kw9UwEg8FKswKKDGQb4rce; swap f4105c3 signed by gen 2's key, checked by clone): ABP conditions R1 only; Site__Tool__CRM denial now a hold pending Dinis's no-lock confirmation, not a lock.
 - 21:19 cl-2.crm.sherpa gen 1 (session_01Kw9UwDyG6gV854eeFQXjtS; key 1f44caf): ABP conditions: R1, R14 inside a yes-gate in role.md, compact hook (new session).
+- 21:21 b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W; key chain f92e8a9/02eef4f by gen 12, 2584fd3 self, checked by clone): ABP conditions R4 (basis for the wake gen 12 created for it vs role.md line 33); 9 denials added. Found and fixed a faulty verify helper in my shell; re-checked every swap reviewed today: results stand.
