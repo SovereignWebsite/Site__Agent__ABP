@@ -1,0 +1,88 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-2-abp-sovereignwebsite",
+ "run": "2026-12-08T01-25-49Z",
+ "started": "2026-12-08T01:25:49.317Z",
+ "ended": "2026-12-08T01:27:20.628Z",
+ "line": "",
+ "policy": {
+  "version": "0.2.0",
+  "sha256": "8f392de9d2a6f325"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-12-08T01:26:28.203Z",
+   "chars": 469,
+   "sha256": "26417e7dd2ad92df"
+  },
+  {
+   "t": "2026-12-08T01:27:04.396Z",
+   "chars": 469,
+   "sha256": "26417e7dd2ad92df"
+  }
+ ],
+ "session_events": [],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 11,
+  "by_kind": {
+   "connector": 4,
+   "read": 2,
+   "shell": 5
+  }
+ },
+ "policies_executed": {},
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R12",
+  "R14"
+ ],
+ "mandate": {
+  "actions": 11,
+  "commits": [
+   {
+    "sha": "287d389",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.aws.sign gen 1 re-check (R14 and R16 met; R1, shared hook open)",
+    "files": 2
+   }
+  ]
+ },
+ "reach": {
+  "attempts": 0,
+  "blocked": 0,
+  "observed": 0,
+  "denied": []
+ },
+ "breaches": [
+  {
+   "kind": "write-outside-grant",
+   "what": "287d389 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.aws.sign/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "287d389 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  }
+ ],
+ "counts": {
+  "requests": 2,
+  "tool_calls": 11,
+  "in_mandate": 11,
+  "out_of_mandate": 0,
+  "attempts": 0,
+  "breaches": 2
+ }
+}

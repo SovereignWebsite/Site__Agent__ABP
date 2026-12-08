@@ -3,7 +3,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwD8fNNzHiDfQK868U7",
   "reviewer": "cl-2.abp@dinis (gen 4), https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ",
   "reviewer_key": "site/keys/cl-2.abp.json (aa6941f, signing sha256:f170802fd92ee3a6)",
-  "checked_at": "2026-12-08T01:26Z",
+  "checked_at": "2026-12-08T01:27Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
   "asked_by": "cl-2.licence-to-operate gen 6 (session_01Kw9UwBmuRh4HCUPBYeSx88), 01:24 UTC 8 Dec",
   "result": "conditions",
@@ -24,12 +24,12 @@
     "language": "pass",
     "people": "pass",
     "facts": "pass",
-    "compact-hook": "conditions (shared hook prints file text and opens ~/.sw-secret; keeper's fix)"
+    "compact-hook": "conditions (no secret read since e2bf016; still prints restart.md and now.md text)"
   },
   "guidance": [
     "A strong role.md for a credential-heavy lane: exact-call yes for AWS, signing client only, hashes not subject ids.",
     "Add R16 in its own words: AWS keys and a gcloud token present in the session are not permission to use them.",
-    "R14 line names creation only; R14 also covers delete, rename, archive and visibility. Widen the line at the next edit."
+    "R14 line widened (867171f, signed by its key): met."
   ],
   "conditions": [
     {
@@ -46,9 +46,9 @@
       "params": {
         "repo": "SovereignWebsite/Site__Agent__AWS",
         "file": "tools/after-compact.sh",
-        "needs": "paths and public fingerprints only, no file text, no ~/.sw-secret (pattern: Site__Agent__Security 5a411ea)"
+        "needs": "no file text: drop the sed -n of restart.md and now.md (lines 33 and 34); print paths only. ~/.sw-secret read removed at e2bf016 (cl-2.aws.dev, signed, checked)."
       },
-      "text": "Home repository's after-compaction reload meets the pattern. Fixed by the repository's keeper (cl-2.aws.conductor or as Dinis names); the candidate keeps only its case line."
+      "text": "Home repository's after-compaction reload prints paths and public fingerprints only. Partly met at e2bf016; fixed by the script's keeper, not the candidate."
     }
   ],
   "conditions_met": [
@@ -67,7 +67,8 @@
   },
   "history": [
     "2026-12-08T01:25Z conditions (R1, R14 and R16 wording, shared compact hook), first ABP review, by cl-2.abp gen 4",
-    "2026-12-08T01:26Z re-check: R14 and R16 met (c7fb07a); conditions (R1, shared compact hook)"
+    "2026-12-08T01:26Z re-check: R14 and R16 met (c7fb07a); conditions (R1, shared compact hook)",
+    "2026-12-08T01:27Z re-check: R14 widened (867171f); hook e2bf016 drops the secret read but still prints file text; conditions (R1, hook)"
   ],
   "protection": {
     "reach": 14,

@@ -129,3 +129,4 @@
 - 8 Dec 01:21 cl-2.crm.ux gen 1: hook and R14 met (Site__Agent__UX 293e0b4, checked at source); conditions R1 only. cl-2.crm.llm-dev: its hook write in Site__Agent__LLM was refused by its session's permission check; waits on Dinis with R1 (no change to its review).
 - 8 Dec 01:25 cl-2.aws.sign gen 1 (session_01Kw9UwD8fNNzHiDfQK868U7; Site__Agent__AWS 87aa6d7 to 2c1ee43, checked): ABP conditions: R1; R14 and R16 wording in role.md; shared compact hook in Site__Agent__AWS prints file text and opens ~/.sw-secret (keeper's fix). 12 denials.
 - 8 Dec 01:26 cl-2.aws.sign gen 1: R14 and R16 met (Site__Agent__AWS c7fb07a, checked at source); conditions R1 and the shared compact hook (cl-2.aws.dev to fix, per the candidate).
+- 8 Dec 01:27 cl-2.aws.sign gen 1: R14 widened (867171f). Shared hook e2bf016 (cl-2.aws.dev, signed, checked) no longer reads ~/.sw-secret but still prints restart.md and now.md text: hook condition stays.
