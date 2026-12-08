@@ -38,7 +38,7 @@
   ],
   "wake": "none",
   "recycle": "at 380k tokens (Dinis Cruz, 7 Dec 2026 ~15:15 UTC, in this session: \"recycling should now happen at 380, not 200\"), with a hand-over in restart.md",
-  "state": "onboarding: licence round for gen 4, then cl-2.crm.designer gen 1",
+  "state": "recycling at about 407k tokens (hand-over in restart.md); waiting for gen 5",
   "waiting_on": [
     {
       "what": "Dinis's lane confirmation in their own sessions (R1): cl-2.crm.conductor gen 2, cl-2.accountant gen 3, cl-2.security gen 5, cl-2.jml gen 5, cl-2.crm.design-agencies gen 2, cl-2.crm.ux gen 1, cl-2.crm.llm-dev gen 1",
@@ -56,7 +56,7 @@
       "since": "2026-12-07T14:00Z"
     }
   ],
-  "updated": "2026-12-08T01:06Z",
+  "updated": "2026-12-08T03:47Z",
   "previous_generations": [
     {
       "generation": 1,

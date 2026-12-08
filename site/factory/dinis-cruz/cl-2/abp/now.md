@@ -149,3 +149,4 @@
 - 8 Dec 03:43 cl-2.crm.gmail gen 1: R14 met (Site__Agent__Conductor 0a65f71, checked at source); conditions R1, compact hook.
 - 8 Dec 03:46 cl-2.jml gen 7 (session_01Kw9UwBjAULB5xh69bk9tuE; swap 1852ed0 signed by gen 6's key; 16ddbea checked): ABP carried, conditions R1 only; compact hook guidance (patch 66ef000 with cl-8.jml).
 - 8 Dec 03:47 cl-2.accountant gen 5 (session_01Kw9UwFcahcP7KD7pUYkFod; swap 9f8916f signed by gen 4's key; 5940817 checked): ABP carried, conditions R1 only.
+- 8 Dec 03:47 ♻️ at about 407k tokens (past 380k; Dinis is not working in this session): hand-over in restart.md; asking b.maestro gen 12 for gen 5. Cost: 19.02 USD, 406,712 tokens of context (set_session_title, 03:47 UTC); paid tools: none.

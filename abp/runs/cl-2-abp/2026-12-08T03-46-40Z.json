@@ -1,0 +1,89 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-2-abp-sovereignwebsite",
+ "run": "2026-12-08T03-46-40Z",
+ "started": "2026-12-08T03:46:40.837Z",
+ "ended": "2026-12-08T03:47:54.709Z",
+ "line": "",
+ "policy": {
+  "version": "0.2.0",
+  "sha256": "8f392de9d2a6f325"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-12-08T03:47:00.752Z",
+   "chars": 469,
+   "sha256": "26417e7dd2ad92df"
+  }
+ ],
+ "session_events": [],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 10,
+  "by_kind": {
+   "connector": 4,
+   "read": 1,
+   "shell": 4,
+   "own-title": 1
+  }
+ },
+ "policies_executed": {},
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R12",
+  "R14"
+ ],
+ "mandate": {
+  "actions": 10,
+  "commits": [
+   {
+    "sha": "64dec7b",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.accountant gen 5 review carried (conditions R1 only)",
+    "files": 3
+   }
+  ]
+ },
+ "reach": {
+  "attempts": 0,
+  "blocked": 0,
+  "observed": 0,
+  "denied": []
+ },
+ "breaches": [
+  {
+   "kind": "write-outside-grant",
+   "what": "64dec7b wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.accountant/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "64dec7b wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "64dec7b wrote site/factory/dinis-cruz/cl-2/abp/restart.md",
+   "rule": "R6"
+  }
+ ],
+ "counts": {
+  "requests": 1,
+  "tool_calls": 10,
+  "in_mandate": 10,
+  "out_of_mandate": 0,
+  "attempts": 0,
+  "breaches": 3
+ }
+}

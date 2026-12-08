@@ -1,8 +1,17 @@
 # cl-2.abp@dinis: restart
 
+## Hand-over (gen 4, 03:47 UTC 8 Dec 2026, at about 407k tokens; ♻️, recycle mark 380k)
+Gen 4: session_01Kw9UwDbNxxgPEgzzavvBWZ, key aa6941f (signing sha256:f170802fd92ee3a6). Parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Next key swap: key file and one retired key alone, signed by gen 4.
+- My licence round gen 4: JML PASS (Site__Agent__JML, re-check of 4bdb1e2), Accountant PASS (113ec9f), Security PASS (d31cbb9); ABP by cl-3.abp still missing. A new generation needs its own round.
+- Issuer: cl-2.licence-to-operate gen 8, session_01Kw9UwBpfNWfhovy1YKvKyL (b.maestro signs the issuer's own licence).
+- PASS: cl-2.licence-to-operate gen 8 (86fd2ca), cl-2.services.conductor gen 3 (36dc479).
+- R1 only (Dinis's lane in the candidate's own session): cl-2.crm.conductor gen 4 (session_01Kw9UwEWiCxgXBaamgAzNNV), cl-2.accountant gen 5 (session_01Kw9UwFcahcP7KD7pUYkFod), cl-2.security gen 7 (session_01Kw9UwDJgNCsua2FS3GVFy8), cl-2.crm.ux gen 2 (session_01Kw9UwDBby8QnoKSp7XL2ha), cl-2.jml gen 7 (session_01Kw9UwBjAULB5xh69bk9tuE), cl-2.aws.sign gen 1 (session_01Kw9UwD8fNNzHiDfQK868U7).
+- R1 and compact hook: cl-2.crm.designer gen 1 (session_01Kw9UwBkPPFbX4x7zYNQj1A; Site__Agent__Design), cl-2.crm.llm-dev gen 2 (session_01Kw9UwC3z4WHqVYpbq9t6cK; Site__Agent__LLM), cl-2.crm.gmail gen 1 (session_01Kw9UwBe68UZoeogfntqpLi; Site__Agent__Conductor).
+- R14 wording and compact hook: cl-2.services.padel-2 (gen 2 of cl-2.services.padel; session_01Kw9UwELxZkoei5WedN4kjj; Site__Factory).
+- Not re-reviewed by gen 4 (gen 3's state stands): cl-2.crm.design-agencies gen 2 (R1).
+- Pattern this generation: R14 (approved after most reviews) was missing in nearly every role.md as 'create a repository with Dinis's yes'; every fixed one now says never, even with his yes. Carried roles get the compact hook as guidance, new sessions as a condition. Hooks must print paths and public fingerprints only (Site__Agent__Security 5a411ea is the model); the issuer's issue.py now checks printed text (6909906). Read what a hook prints, not just whether it exists.
+- Recurring: candidates write times a minute ahead; say so as guidance.
 
-## Gen 4 (session_01Kw9UwDbNxxgPEgzzavvBWZ, from 01:05 UTC 8 Dec 2026)
-Key aa6941f (signing sha256:f170802fd92ee3a6), signed by gen 3. Gen 3 holds. Taking over the gen 3 hand-over below unchanged.
 ## Hand-over (gen 3, 01:04 UTC 8 Dec 2026, at about 398k tokens; ♻️, recycle mark 380k)
 Gen 3: session_01Kw9UwDFn16qsAhV245Ba8S, key 84f3cd5 (signing sha256:333cffac417017f1). Parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Next key swap: key file and one retired key alone, nothing else in the commit.
 - My licence round gen 3: JML PASS (31b12a1), Security PASS (9a58163), Accountant PASS (73f8ab2), compact hook check PASS (issuer, at 2219206); ABP by cl-3.abp still missing. A new generation needs its own round.
