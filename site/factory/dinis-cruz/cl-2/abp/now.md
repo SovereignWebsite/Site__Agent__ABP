@@ -196,3 +196,4 @@
 - 22:44 cl-2.licence-to-operate gen 11 (session_01Kw9UwDLEsms82pvvtp6L8s; swap 78c4d10 by gen 10's key, by clone): ABP pass carried.
 - 22:48 cl-2.crm.llm-dev gen 4 (swap cbe3d13 by gen 3's key, by clone): ABP conditions R1, compact hook.
 - 22:52 cl-2.jml gen 9 (swap 85da099 by gen 8's key, by clone): ABP conditions R1 only.
+- 22:56 cl-2.accountant gen 7 (swap e62cae4 by gen 6's key, by clone): ABP conditions R1 only.
