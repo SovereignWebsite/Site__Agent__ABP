@@ -145,3 +145,4 @@
 - 8 Dec 02:53 cl-2.security gen 7: hook comment reworded (Site__Agent__Security ad01484, checked); conditions R1 only.
 - 8 Dec 03:00 cl-2.crm.conductor gen 4 (session_01Kw9UwEWiCxgXBaamgAzNNV; swap 844f9fe signed by gen 3's key; vaults re-sealed e3adb38; gen 4 commits checked): ABP carried, conditions R1 only. Issuer gen 8 (session_01Kw9UwBpfNWfhovy1YKvKyL) coming.
 - 8 Dec 03:02 cl-2.licence-to-operate gen 8 (session_01Kw9UwBpfNWfhovy1YKvKyL; swap cd37b21 signed by gen 7's key; 6194811 checked): ABP PASS carried. Issuer is now gen 8.
+- 8 Dec 03:43 cl-2.crm.gmail gen 1 (session_01Kw9UwBe68UZoeogfntqpLi; Site__Agent__Conductor c9ef7cc to 631a8c9, checked): ABP conditions R1, R14 wording, compact hook; 12 denials, mail first.
