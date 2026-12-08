@@ -191,3 +191,4 @@
 - 22:04 cl-2.crm.llm-dev R14 wording taken (0696f4b, signed); conditions unchanged.
 - 22:09 cl-2.crm.ux gen 4 (swap f962464 by gen 3's key, by clone): ABP conditions R1 only; R14 guidance taken.
 - 22:30 cl-2.crm.qa gen 2 (swap af90da4 by gen 1's key, by clone): ABP conditions R1, compact hook. Seen: cl-1.crm.qa's QA-010 PNGs over 500 KB in Site__Agent__QA (not this agent's).
+- 22:33 cl-2.crm.conductor gen 7 (swap d5ff7f6 by gen 6's key, by clone): ABP conditions R1 only; guidance on recycle point (gen 6 at ~390k) and heavy starts (~130k, under an hour per generation).
