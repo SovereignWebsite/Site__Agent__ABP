@@ -1,6 +1,6 @@
 ---
 title: "ABP: b-abp-sovereignwebsite"
-policy: abp/policies.json v0.2.0 (sha256:71a3dbaf507f7a15)
+policy: abp/policies.json v0.2.0 (sha256:9a7c496e81a3155a)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: b-abp-sovereignwebsite
@@ -39,7 +39,7 @@ generated: by node abp/tools.mjs build; never edited by hand
 - **R11** If HOLD.md exists, stop after pulling and say why. Only Dinis Cruz lifts a hold. *(a rule, re-anchored at every compaction)*
 - **R12** Images, video and audio go to a vault, never to Git, shared by a public read link listed on the vault keeper's site. Small pictures (link-preview images, icons, logos) stay in Git only as listed exceptions within their size limit. (Dinis Cruz, record 2026-11-28__media-in-vault.) *(held by a hook)*
 - **R13** At most 500 KB per file in Git, of any kind, so that images and videos stay out of the repository and go to vaults; above that only with a decision record with Dinis's sign-off naming the file. (Dinis Cruz, 30 Nov 2026, in decisions.b's session.) abp/media-check.mjs refuses; abp/pre-push.sh runs it before every push; it counts as a control only in CI. *(a rule, re-anchored at every compaction)*
-- **R14** No session creates, deletes, renames, archives or changes the visibility of a repository itself, even with Dinis's yes. Repository creation goes through infra (b.factory on account B; each account's infra agent elsewhere): the asking agent passes Dinis's words verbatim to infra, which creates it public and records it. Infra's grant is the only exception. (Proposed by cl-2.abp after the incident of 8 Dec 2026; approved by Dinis Cruz, 8 Dec, relayed: "yes, approve R14 and the tool-level block". Held by the hook in repositories that carry it; MCP create_repository tools are blocked by R3.) *(held by a hook)*
+- **R14** No session creates, deletes, renames, archives or changes the visibility of a repository itself, even with Dinis's yes. Repository creation goes through infra (b.factory on account B; each account's infra agent elsewhere): the asking agent passes Dinis's words verbatim to infra, which creates it public and records it. Infra's grant is the only exception. (Proposed by cl-2.abp after the incident of 8 Dec 2026; approved by Dinis Cruz, 8 Dec, relayed: "yes, approve R14 and the tool-level block". Held by the hook in repositories that carry it; MCP repository tools (create, fork, delete, transfer, update) are blocked and logged as R14.) *(held by a hook)*
 - **R15** Keep your session title current, title first: "<health> <activity> <icon> <agent name>: <what you do or wait on>" (health: green healthy, purple onboarding, yellow needs Dinis, red stuck, black archiving; activity: working, Dinis must act here, waiting on an agent, idle, paused). When Dinis writes, update the title first; change it the moment your state changes; say the same in now.md. Only your own session's title. (Dinis Cruz, 4 Dec 2026, in b.maestro's session, relayed; the model: https://maestro.agents.sovereignweb.site/factory/dinis-cruz/cl-8/status/) *(a rule, re-anchored at every compaction)*
 
 ## Licence to operate

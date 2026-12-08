@@ -98,6 +98,7 @@ export function decide(inp, who, P) {
     // Own session title only (Dinis Cruz, 3 Dec 2026, in cl-8.maestro's session: "yes, fix the ABP hook to allow own title and send_message")
     const own = String(process.env.CLAUDE_CODE_REMOTE_SESSION_ID || '').replace(/^[a-z]+_/, ''), target = String(ti.session_id || '').replace(/^[a-z]+_/, '')
     if (name === 'set_session_title' && (T.own_title_servers || []).includes(srv)) return own && target === own ? allow('own-title') : deny('R4', `${name}: only your own session's title (${target || 'no session_id'} is not this session)`, 'session')
+    if (/(^|_)(create|fork|delete|transfer)_repositor(y|ies)$|(^|_)update_repository$/.test(name)) return { ...deny('R14', `${name}: no session creates or changes a repository itself; that is infra's (R3: not granted either)`, 'repo-admin'), mcp: true }
     return { ...(T.session_servers || []).includes(srv) ? deny('R4', `${name}: no session or schedule without the owner`, 'session') : deny('R3', `${tool} is a connector (${srv}) not granted`, 'connector'), mcp: true }
   }
   const flag = T.builtin_by_grant?.[tool]
