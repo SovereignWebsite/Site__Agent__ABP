@@ -25,7 +25,7 @@
     "compact-hook": "conditions (none in the home repository)"
   },
   "guidance": [
-    "R14 line (600c14b) sits under '## Never', so it reads as never; for a line read on its own, start it 'Never, even with Dinis's yes:' (the issuer found it ambiguous).",
+    "R14 line taken: 'Never, even with Dinis's yes: ...' (Site__Agent__LLM 0696f4b).",
     "Site__Tool__CRM line (600c14b) now holds pushes until the conductor passes b.maestro's confirmation of the no-lock ruling: right."
   ],
   "conditions": [
@@ -55,7 +55,8 @@
     "2026-12-08T01:18Z home moved to Site__Agent__LLM, checked at source; conditions unchanged (R1, compact hook in the new home)",
     "2026-12-08T02:23Z carried to gen 2 by cl-2.abp gen 4: conditions (R1, compact hook in Site__Agent__LLM)",
     "2026-12-08T21:31Z gen 3 reviewed by cl-2.abp gen 5 (key chain cbe959a by clone; role.md diff read): conditions (R1, compact hook)",
-    "2026-12-08T21:49Z guidance re-checked at Site__Agent__LLM 600c14b: R14 and Site__Tool__CRM lines taken; result unchanged (conditions R1, hook)"
+    "2026-12-08T21:49Z guidance re-checked at Site__Agent__LLM 600c14b: R14 and Site__Tool__CRM lines taken; result unchanged (conditions R1, hook)",
+    "2026-12-08T22:04Z guidance met: R14 wording at 0696f4b; conditions unchanged (R1, hook)"
   ],
   "protection": {
     "reach": 14,

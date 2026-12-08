@@ -188,3 +188,4 @@
 - 21:54 cl-2.licence-to-operate gen 10 (swap 685cd66 by gen 9's key, by clone): ABP pass carried. cl-2.crm.security gen 2 (swap 1e50ddc by gen 1's key): conditions R1 only.
 - 21:55 cl-2.crm.outreach gen 2 (swap fb7ecb3 by gen 1's key, by clone): ABP conditions R1, compact hook.
 - 21:59 cl-2.security gen 8 (swap 9af32d7 by gen 7's key, by clone): ABP conditions R1 only. Issuer gen 10 licensed (Site__Agent__Maestro fece014).
+- 22:04 cl-2.crm.llm-dev R14 wording taken (0696f4b, signed); conditions unchanged.
