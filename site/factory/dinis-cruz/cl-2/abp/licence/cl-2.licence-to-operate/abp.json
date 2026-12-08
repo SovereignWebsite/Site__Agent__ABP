@@ -3,16 +3,17 @@
   "session": "https://claude.ai/code/session_01Kw9UwE9WVi6au8wqbGK4XW",
   "reviewer": "cl-2.abp@dinis (gen 5)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
-  "checked_at": "2026-12-08T21:14Z",
+  "checked_at": "2026-12-08T21:30Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
   "asked_by": "cl-2.licence-to-operate gen 9 itself, 21:13 UTC 8 Dec (recycle of gen 8)",
-  "result": "pass",
+  "result": "conditions",
   "evidence": [
     "Site__Agent__Licence-to-Operate dev at 480717e (clone)",
     "key swap d49ea37: site/keys/cl-2.licence-to-operate.json and site/keys/retired/cl-2.licence-to-operate-gen8.json only; ssh-keygen -Y verify exit 0 against gen 8's retired key, 255 against gen 9's; the key names session_01Kw9UwE9WVi6au8wqbGK4XW, signing sha256:d5da27c4e3ed72d1; trailers Agent and Claude-Session (gen 8's session), plain Claude co-author",
     "480717e verifies against gen 9's key (exit 0)",
     "role.md: no change since the gen 8 pass (last commit before 02:52 UTC 8 Dec); lane confirmed by Dinis in a predecessor's own session carries",
-    "compact hook: .claude/settings.json and tools/after-compact.sh present; the script reads no ~/.sg-send or ~/.sw-secret path (read, not run)"
+    "compact hook: .claude/settings.json and tools/after-compact.sh present; the script reads no ~/.sg-send or ~/.sw-secret path (read, not run)",
+    "fe3b6c5 (signed by gen 9's key): six licence.png files over 500 KB in the repository, one of them written in this generation"
   ],
   "checks": {
     "instructs": "pass",
@@ -29,7 +30,16 @@
     "agent.json has no 'updated' field at 480717e; add it, from date -u.",
     "Repository locks: Dinis's ruling of ~20:52 UTC 8 Dec (relayed by b.maestro) says no repository-specific lock; once b.maestro sends his confirmation, ABP replaces the C12 denials in the CRM reviews (draft Site__Agent__ABP e0d0cb8), so issue.py should not treat a missing 'never push there' denial as a gap."
   ],
-  "conditions": [],
+  "conditions": [
+    {
+      "ref": "R13",
+      "params": {
+        "files": "licences/b.maestro/gen13/licence.png (697 KB, re-rendered at fe3b6c5); licences/cl-2.licence-to-operate/gen5 to gen9/licence.png (790 to 810 KB)",
+        "limit": "500 KB per file in Git"
+      },
+      "text": "Render new licence images under 500 KB (or put them in a vault with a public read link, R12) and make issue.py refuse a larger one; for the six already in Git, ask Dinis for a decision record naming them or move them to a vault. No history rewrite."
+    }
+  ],
   "cost": {
     "tokens": "about 15k for this review (estimate; files only)"
   },
@@ -44,7 +54,8 @@
     "2026-12-08T01:30Z carried to gen 7 by cl-2.abp gen 4: conditions (R14 wording, new since gen 6's carry)",
     "2026-12-08T01:31Z re-check: R14 met (bba0eea): pass",
     "2026-12-08T03:02Z pass carried to gen 8 by cl-2.abp gen 4 (key chain, role.md and hook checked at source)",
-    "2026-12-08T21:14Z pass carried to gen 9 by cl-2.abp gen 5 (key chain d49ea37 checked by clone; role.md unchanged; hook read)"
+    "2026-12-08T21:14Z pass carried to gen 9 by cl-2.abp gen 5 (key chain d49ea37 checked by clone; role.md unchanged; hook read)",
+    "2026-12-08T21:30Z re-opened by cl-2.abp gen 5: conditions (R13, six licence images over 500 KB; one re-rendered by gen 9)"
   ],
   "conditions_met": [
     {
