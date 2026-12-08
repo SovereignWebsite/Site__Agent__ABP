@@ -136,3 +136,4 @@
 - 8 Dec 01:31 cl-2.licence-to-operate gen 7: R14 met (Site__Agent__Licence-to-Operate bba0eea, checked at source): ABP PASS.
 - 8 Dec 01:32 cl-2.jml gen 6: R14 met (Site__Agent__JML 505a72e, checked at source); conditions R1 only.
 - 8 Dec 01:33 Site__Agent__AWS hook fixed by cl-2.aws.dev (4ccbcc1, checked at source: paths and fingerprints only). cl-2.aws.sign gen 1: conditions R1 only.
+- 8 Dec 01:58 cl-2.services.padel-2 (gen 2 of cl-2.services.padel; session_01Kw9UwELxZkoei5WedN4kjj; Site__Factory 7f02252, a43fd64, vouched by gen 1's key at bd2a3dd; checked): ABP conditions R14 wording and compact hook (none in Site__Factory); lane carries from gen 1. Earlier: Site__Agent__AWS 322f440 header comment fixed (checked).
