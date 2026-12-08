@@ -99,3 +99,4 @@
 - 8 Dec 00:54 cl-2.crm.blackhat-eu gen 3: guidance met (3f8a6a7, f265ad1: Gmail channel and Dinis's words with time for the test email).
 - 8 Dec 00:55 Dinis (relayed, cd28b00): R16 approved (passed to b.abp); R14 stays on the ABP hook for now; sessions he works in do not recycle (passed to cl-2.jml gen 5 for the boot guides); designer and UX agent to start under cl-2.crm.conductor with the image brief.
 - 8 Dec 00:55 R16 approved (b.abp 7138608) and no-recycle rule in boot guides (JML 695e5c2), both checked.
+- 8 Dec 00:56 after-compaction hook is now an ABP check for all new sessions (Dinis in cl-2.aws.dev's session ~00:56, relayed; Site__Agent__AWS 324d628 signed by cl-2.aws.dev, checked). My own home repository re-anchors via the ABP hook but has no tools/after-compact.sh for my area; .claude/ is b.abp's: asked.
