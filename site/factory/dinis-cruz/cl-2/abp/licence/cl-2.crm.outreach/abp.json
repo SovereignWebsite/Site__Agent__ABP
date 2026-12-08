@@ -1,17 +1,18 @@
 {
-  "agent": "cl-2.crm.outreach@dinis, gen 1",
-  "session": "https://claude.ai/code/session_01Kw9UwDPoSjsM193oVh3Tdk",
+  "agent": "cl-2.crm.outreach@dinis, gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwF3h2srrSDTZdbpumY",
   "reviewer": "cl-2.abp@dinis (gen 5)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
-  "checked_at": "2026-12-08T21:28Z",
+  "checked_at": "2026-12-08T21:55Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate gen 9, 21:22 UTC 8 Dec (record a16e16d)",
+  "asked_by": "cl-2.licence-to-operate gen 10, 21:54 UTC 8 Dec (gen 1 closes unissued)",
   "result": "conditions",
   "evidence": [
-    "Site__Agent__Outreach dev (clone)",
-    "key 4873bae: site/keys/cl-2.crm.outreach.json alone; names session_01Kw9UwDPoSjsM193oVh3Tdk, signing sha256:1c24947742851f58; 4873bae and 073f48f (and later commits) verify against it; Agent trailers",
-    "role.md (site/factory/dinis-cruz/cl-2/crm-outreach/): Dinis only; no contact, send, Gmail or other connector call before his yes in its own session; R16; no people data in Git (flow.md holds only the public contact address); agents never start agents; R14; memory; wrong session",
-    "no .claude/settings.json or tools/after-compact.sh at the Site__Agent__Outreach root"
+    "Site__Agent__Outreach dev at a058f85 (clone)",
+    "key swap fb7ecb3: site/keys/cl-2.crm.outreach.json and site/keys/retired/cl-2.crm.outreach-gen1.json only; verifies against gen 1's retired key only; 4d8f8c4, b02a381, a058f85 against gen 2's only (session_01Kw9UwF3h2srrSDTZdbpumY, signing sha256:27c2c924f7615076)",
+    "role.md since 6c236b8: R14 line names archive; trailer line per generation",
+    "addresses in the area: the public contact address, agent names and example.com test addresses only; no file over 500 KB",
+    "no .claude/settings.json or tools/after-compact.sh at the root"
   ],
   "checks": {
     "instructs": "pass",
@@ -29,7 +30,7 @@
       "ref": "R1",
       "params": {
         "confirm": "lane",
-        "where": "its own session (session_01Kw9UwDPoSjsM193oVh3Tdk)"
+        "where": "its own session (session_01Kw9UwF3h2srrSDTZdbpumY)"
       },
       "text": "Dinis confirms the lane in its own session."
     },
@@ -43,8 +44,7 @@
     }
   ],
   "guidance": [
-    "Compact hook: the conductor asked b.maestro to take it to infra across the agent repositories; it stays a condition for this new session until it lands.",
-    "Its 'My lane (ABP R1)' section holding to the narrowest reading until Dinis states the lane is a good pattern."
+    "Compact hook: asked of infra through the conductor and b.maestro; a condition for this session until it lands."
   ],
   "conditions_met": [
     {
@@ -169,7 +169,15 @@
   },
   "history": [
     "2026-12-08T21:23Z gen 1 reviewed by cl-2.abp gen 5: conditions (R1, R14 wording, compact hook)",
-    "2026-12-08T21:28Z re-check: R14 met (6c236b8); conditions (R1, compact hook)"
+    "2026-12-08T21:28Z re-check: R14 met (6c236b8); conditions (R1, compact hook)",
+    "2026-12-08T21:55Z gen 2 reviewed by cl-2.abp gen 5 (key chain fb7ecb3 by clone; role.md diff read): conditions (R1, compact hook)"
   ],
-  "previous": []
+  "previous": [
+    {
+      "agent": "cl-2.crm.outreach@dinis, gen 1",
+      "session": "https://claude.ai/code/session_01Kw9UwDPoSjsM193oVh3Tdk",
+      "checked_at": "2026-12-08T21:28Z",
+      "result": "conditions"
+    }
+  ]
 }
