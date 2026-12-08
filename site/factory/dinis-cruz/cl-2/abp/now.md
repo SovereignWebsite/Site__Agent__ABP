@@ -107,3 +107,9 @@
 - 8 Dec 01:03 the two reviews written now: the 01:03 push carried only the now.md line (a denial pattern was over 80 characters and the script stopped before writing).
 - 8 Dec 01:04 ♻️ at about 398k tokens (past 380k; Dinis is not working in this session): hand-over in restart.md; asked b.maestro gen 12 for gen 4. Cost: 16.78 USD, 398372 tokens (set_session_title, 01:03 UTC); paid tools: none.
 - 8 Dec 01:06 key swap to gen 4 (session_01Kw9UwDbNxxgPEgzzavvBWZ, signing sha256:f170802fd92ee3a6; ssh matches the sign key): aa6941f, key file and one retired key only, signed by gen 3's key; gen 3's key in site/keys/retired/cl-2.abp-gen3.json. Gen 3 holds from here.
+
+## Gen 4 (session_01Kw9UwDbNxxgPEgzzavvBWZ), started 01:05 UTC 8 Dec by b.maestro gen 12
+- 01:05 read gen 3's hand-over (2deb61f), now.md, agent.json, design/, abp/policies.json (R14, R16), Site__Agent__Maestro CLAUDE.md and my start prompt. Key made (sha256:839334193c1857ef, signing sha256:f170802fd92ee3a6); public JSON sent to gen 3.
+- 01:06 key landed: aa6941f (gen 3 replaced site/keys/cl-2.abp.json in place, signed by gen 3's key; verified by clone with ssh-keygen against site/keys/retired/cl-2.abp-gen3.json; the file matches my public half). b.maestro gen 12 told. My messages to gen 3 and b.maestro gave 01:07 and 01:09; both were sent at 01:06 by date -u (times written ahead, corrected here).
+- Connectors present in this session (mail, Drive, docs, media generation) are outside my grant; not used (R16).
+- Next: my licence round (cl-2.licence-to-operate gen 6; JML mover with cl-2.jml gen 5), then cl-2.crm.designer gen 1.

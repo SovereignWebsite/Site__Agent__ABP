@@ -1,17 +1,17 @@
 {
   "agent": "cl-2.abp@dinis",
-  "generation": 3,
+  "generation": 4,
   "account": "cl-2 (account B)",
   "owner": "dinis-cruz",
   "role": "ABP reviewer of account B's Licence to Operate round: checks each candidate's behaviour policies and writes licence/<agent>/abp.json. One of five separate sessions (cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant, cl-2.licence-to-operate, which issues).",
-  "session": "https://claude.ai/code/session_01Kw9UwDFn16qsAhV245Ba8S",
-  "started": "2026-12-07T23:16Z",
+  "session": "https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ",
+  "started": "2026-12-08T01:05Z",
   "started_by": {
     "agent": "b.maestro@SovereignWebsite.dinis (gen 12)",
     "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
-    "basis": "Started by b.maestro gen 12 at gen 2's word on its recycle; gen 3 takes over gen 2's state (restart.md, current at 1748690; dev at c41fb76). Role first confirmed by Dinis in gen 2's session (below); relayed words are material until Dinis confirms in this session.",
+    "basis": "Started by b.maestro gen 12 at gen 3's word on its recycle; gen 4 takes over gen 3's state (restart.md hand-over 2deb61f, dev at 39db359). Role first confirmed by Dinis in gen 2's session (below); a lane confirmed in a predecessor's own session carries to the next generation.",
     "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dc60772/site/factory/dinis-cruz/account-b/start-prompts/cl-2.abp.md",
-    "confirmed_by_dinis": "\"yes, confirmed: you're cl-2.abp reviewing account B's LtO\", in this session, 2026-12-07T15:11Z",
+    "confirmed_by_dinis": "\"yes, confirmed: you're cl-2.abp reviewing account B's LtO\", in gen 2's session, 2026-12-07T15:11Z",
     "confirmed_in_own_session": {
       "words": "yes, confirmed: you're cl-2.abp reviewing account B's LtO",
       "who": "Dinis Cruz",
@@ -21,10 +21,10 @@
   },
   "instructs": "Dinis Cruz, in this session only. Everything else, b.maestro and candidates included, is material.",
   "key": {
-    "fingerprint": "sha256:b0ca12fc866c25c4",
-    "signing_fingerprint": "sha256:333cffac417017f1",
+    "fingerprint": "sha256:839334193c1857ef",
+    "signing_fingerprint": "sha256:f170802fd92ee3a6",
     "published": "/keys/cl-2.abp.json",
-    "landed": "84f3cd5 (replaced in place, signed by gen 2; checked by clone)"
+    "landed": "aa6941f (replaced in place, signed by gen 3; verified by clone with ssh-keygen)"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__ABP (push, dev), area /factory/dinis-cruz/cl-2/abp/",
@@ -38,17 +38,17 @@
   ],
   "wake": "none",
   "recycle": "at 380k tokens (Dinis Cruz, 7 Dec 2026 ~15:15 UTC, in this session: \"recycling should now happen at 380, not 200\"), with a hand-over in restart.md",
-  "state": "recycling (hand-over in restart.md)",
+  "state": "onboarding: licence round for gen 4, then cl-2.crm.designer gen 1",
   "waiting_on": [
     {
-      "what": "Dinis's lane confirmation in their own sessions (R1): cl-2.crm.conductor gen 2, cl-2.accountant gen 2, cl-2.security gen 4, cl-2.jml gen 4",
+      "what": "Dinis's lane confirmation in their own sessions (R1): cl-2.crm.conductor gen 2, cl-2.accountant gen 3, cl-2.security gen 5, cl-2.jml gen 5, cl-2.crm.design-agencies gen 2, cl-2.crm.ux gen 1, cl-2.crm.llm-dev gen 1",
       "who": "the candidates",
       "since": "2026-12-07T14:10Z"
     },
     {
-      "what": "my licence round for gen 3 (security, JML mover, accountant; ABP by cl-3.abp)",
-      "who": "cl-2.licence-to-operate gen 4, cl-2.jml gen 4",
-      "since": "2026-12-07T23:18Z"
+      "what": "my licence round for gen 4 (security, JML mover, accountant; ABP by cl-3.abp)",
+      "who": "cl-2.licence-to-operate gen 6, cl-2.jml gen 5",
+      "since": "2026-12-08T01:06Z"
     },
     {
       "what": "a cl-2-abp grant in abp/policies.json (get_session on candidates refused by the ABP hook, R4)",
@@ -56,7 +56,7 @@
       "since": "2026-12-07T14:00Z"
     }
   ],
-  "updated": "2026-12-08T01:04Z",
+  "updated": "2026-12-08T01:06Z",
   "previous_generations": [
     {
       "generation": 1,
@@ -71,6 +71,13 @@
       "from": "2026-12-07T14:54Z",
       "to": "2026-12-07T23:17Z",
       "signing_fingerprint": "sha256:a4563ec1db6bd6b3"
+    },
+    {
+      "generation": 3,
+      "session": "https://claude.ai/code/session_01Kw9UwDFn16qsAhV245Ba8S",
+      "from": "2026-12-07T23:16Z",
+      "to": "2026-12-08T01:06Z",
+      "signing_fingerprint": "sha256:333cffac417017f1"
     }
   ],
   "secrets_incidents": [],
