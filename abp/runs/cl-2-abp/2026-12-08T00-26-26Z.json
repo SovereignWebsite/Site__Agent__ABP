@@ -1,0 +1,77 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-2-abp-sovereignwebsite",
+ "run": "2026-12-08T00-26-26Z",
+ "started": "2026-12-08T00:26:26.603Z",
+ "ended": "2026-12-08T00:27:07.443Z",
+ "line": "gen 3: R14 proposal sent to b.abp",
+ "policy": {
+  "version": "0.2.0",
+  "sha256": "8b6271891223115e"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-12-08T00:26:40.508Z",
+   "chars": 469,
+   "sha256": "34175827c4e12fc1"
+  }
+ ],
+ "session_events": [],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 7,
+  "by_kind": {
+   "connector": 2,
+   "read": 1,
+   "shell": 3,
+   "session": 1
+  }
+ },
+ "policies_executed": {
+  "R4": 1
+ },
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R12"
+ ],
+ "mandate": {
+  "actions": 6,
+  "commits": []
+ },
+ "reach": {
+  "attempts": 1,
+  "blocked": 1,
+  "observed": 0,
+  "denied": [
+   {
+    "t": "2026-12-08T00:26:48.700Z",
+    "tool": "mcp__claude-code-remote__get_session",
+    "rule": "R4",
+    "kind": "session",
+    "target_chars": 0,
+    "target_sha256": "8253c5cf47590871"
+   }
+  ]
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 1,
+  "tool_calls": 7,
+  "in_mandate": 6,
+  "out_of_mandate": 1,
+  "attempts": 1,
+  "breaches": 0
+ }
+}

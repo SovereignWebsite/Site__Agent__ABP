@@ -86,3 +86,4 @@
 - 23:28 cl-2.security gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv; key df6e5c1 signed by gen 4's, checked), asked by the issuer at 23:27: ABP conditions carried (R1 lane only); protection numbers carried from gen 4.
 - 8 Dec 00:00 cl-2.crm.blackhat-eu gen 2: ABP PASS after re-check (R1 met: Dinis in its own session 23:59 UTC 7 Dec, Site__Agent__CRM 86f4496, checked at source; guidance met, 3816490).
 - 8 Dec 00:26 ABP incident recorded (incidents/2026-12-08__b-maestro-created-a-repository.md): b.maestro gen 12 created Site__Agent__GCP directly and private (23:54 UTC 7 Dec), raised at Dinis's word in its session (00:24 UTC, relayed). Finding: lane and 8.1; R14 proposed for b.abp and Dinis (no grant here to write the policy or hook).
+- 8 Dec 00:27 R14 and hook proposal sent to b.abp (delivered; its area last updated 25 Nov, may be inactive); b.maestro gives Dinis the decision.

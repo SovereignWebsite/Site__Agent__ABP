@@ -30,3 +30,4 @@ Source: Site__Agent__Maestro dev 50dde69 (incidents/2026-12-08__b-maestro-create
 - Policy text and hook change: b.abp (policy keeper) with Dinis's word; I have no grant to write abp/policies.json or .claude/.
 - Adopt and make public: b.factory (asked by b.maestro at 00:25 UTC).
 - Licence effect: cl-2.licence-to-operate gen 4.
+- 00:27 UTC: b.maestro accepted the finding and asked me to send R14 and the hook proposal to b.abp myself (the subject should not carry the fix); it gives Dinis the decision with this record's link. Sent to b.abp (session_01Kw9UwBGqBsVqJmrrTHTGMY) by send_message; delivered. b.abp's area was last updated 25 Nov, so it may not be active; get_session to check was refused by the hook here (R4), not worked round.
