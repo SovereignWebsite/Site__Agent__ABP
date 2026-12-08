@@ -190,3 +190,4 @@
 - 21:59 cl-2.security gen 8 (swap 9af32d7 by gen 7's key, by clone): ABP conditions R1 only. Issuer gen 10 licensed (Site__Agent__Maestro fece014).
 - 22:04 cl-2.crm.llm-dev R14 wording taken (0696f4b, signed); conditions unchanged.
 - 22:09 cl-2.crm.ux gen 4 (swap f962464 by gen 3's key, by clone): ABP conditions R1 only; R14 guidance taken.
+- 22:30 cl-2.crm.qa gen 2 (swap af90da4 by gen 1's key, by clone): ABP conditions R1, compact hook. Seen: cl-1.crm.qa's QA-010 PNGs over 500 KB in Site__Agent__QA (not this agent's).
