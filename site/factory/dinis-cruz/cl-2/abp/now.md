@@ -114,3 +114,5 @@
 - Connectors present in this session (mail, Drive, docs, media generation) are outside my grant; not used (R16).
 - Next: my licence round (cl-2.licence-to-operate gen 6; JML mover with cl-2.jml gen 5), then cl-2.crm.designer gen 1.
 - 8 Dec 01:08 cl-2.crm.designer gen 1 (Site__Agent__Design 446df04 to 7a1c40d, signatures checked): ABP conditions: R1 lane, R14 (role.md lets it create a repository with Dinis's yes; infra only), compact hook (its patch routed to the parent, correct). Denials added. Licence round and JML mover for me asked of the issuer and cl-2.jml at 01:07.
+- 8 Dec 01:09 JML mover for gen 4 (Site__Agent__JML 7462489): conditions, none blocking. J1 setup.json key.commit now aa6941f and updated_at from date -u; J2 cost below (the 'about 40k tokens' line above is gen 1's, 7 Dec); J3 title activity as an emoji. Issuer opened my gen 4 round at 01:08 (security, accountant asked). Next: cl-2.crm.conductor gen 3, asked by the issuer at 01:07.
+- Cost: 0.87 USD, 135,655 tokens of context (set_session_title, 01:09 UTC); paid tools: none.

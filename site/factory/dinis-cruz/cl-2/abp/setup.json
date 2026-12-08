@@ -3,7 +3,7 @@
   "agent": "cl-2.abp@dinis",
   "account": "cl-2 (account B)",
   "generation": 4,
-  "title": "🟣 working 🛡️ cl-2.abp@dinis (gen 4): ...",
+  "title": "🟢 ⏳ 🛡️ cl-2.abp@dinis (gen 4): ...",
   "session": "https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ",
   "started_at": "2026-12-08T01:05Z",
   "home_repository": {
@@ -51,7 +51,7 @@
   "lane": "ABP reviewer of account B's Licence to Operate round: check each candidate's behaviour policies and write licence/<agent>/abp.json here. Never fixes or acts for a candidate. Nearest lanes: cl-2.jml (set-up), cl-2.security (keys), cl-2.accountant (budget), cl-2.licence-to-operate (issuing), b.maestro (routing and licence questions).",
   "key": {
     "file": "site/keys/cl-2.abp.json",
-    "commit": "84f3cd5 (replaced in place, signed by gen 2, gen 2 key retired to site/keys/retired/cl-2.abp-gen2.json)",
+    "commit": "aa6941f (replaced in place, signed by gen 3, gen 3 key retired to site/keys/retired/cl-2.abp-gen3.json)",
     "fingerprint": "sha256:839334193c1857ef",
     "signing_fingerprint": "sha256:f170802fd92ee3a6",
     "private_half": "made in this session by tools/setup-signing.sh, held outside the repository (mode 600), never printed; ends with the session"
@@ -103,6 +103,6 @@
     "wrong_session": "role.md: set-up to cl-2.jml, keys to cl-2.security, budget to cl-2.accountant, issuing to cl-2.licence-to-operate, licence questions and anything across accounts to b.maestro"
   },
   "secrets_incidents": [],
-  "updated_at": "2026-12-07T23:21Z",
+  "updated_at": "2026-12-08T01:09Z",
   "recycle_tokens": 380000
 }
