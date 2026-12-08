@@ -169,3 +169,4 @@
 - 21:11 cl-2.crm.conductor gen 5 (session_01Kw9UwEKr6iCbSeUVJB2ouN; swap d1053ed signed by gen 4's key, checked by clone): ABP conditions R1 only; guidance compact hook, agent.json time, C12 denial pending Dinis's confirmation via b.maestro.
 - 21:14 cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW; swap d49ea37 signed by gen 8's key, checked by clone): ABP pass carried. Running its hook script was refused by the auto-mode classifier; read instead.
 - 21:17 cl-2.crm.ux gen 3 (session_01Kw9UwEg8FKswKKDGQb4rce; swap f4105c3 signed by gen 2's key, checked by clone): ABP conditions R1 only; Site__Tool__CRM denial now a hold pending Dinis's no-lock confirmation, not a lock.
+- 21:19 cl-2.crm.sherpa gen 1 (session_01Kw9UwDyG6gV854eeFQXjtS; key 1f44caf): ABP conditions: R1, R14 inside a yes-gate in role.md, compact hook (new session).
