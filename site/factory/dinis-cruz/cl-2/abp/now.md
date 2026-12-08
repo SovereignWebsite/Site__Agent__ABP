@@ -193,3 +193,4 @@
 - 22:30 cl-2.crm.qa gen 2 (swap af90da4 by gen 1's key, by clone): ABP conditions R1, compact hook. Seen: cl-1.crm.qa's QA-010 PNGs over 500 KB in Site__Agent__QA (not this agent's).
 - 22:33 cl-2.crm.conductor gen 7 (swap d5ff7f6 by gen 6's key, by clone): ABP conditions R1 only; guidance on recycle point (gen 6 at ~390k) and heavy starts (~130k, under an hour per generation).
 - 22:40 cl-2.crm.qa gen 2: role.md gen line fixed (9ed3ca6); conditions unchanged.
+- 22:44 cl-2.licence-to-operate gen 11 (session_01Kw9UwDLEsms82pvvtp6L8s; swap 78c4d10 by gen 10's key, by clone): ABP pass carried.
