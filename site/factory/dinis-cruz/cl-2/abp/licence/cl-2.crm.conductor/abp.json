@@ -1,21 +1,18 @@
 {
-  "agent": "cl-2.crm.conductor@dinis, gen 4",
-  "session": "https://claude.ai/code/session_01Kw9UwEWiCxgXBaamgAzNNV",
-  "reviewer": "cl-2.abp@dinis (gen 4), https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ",
-  "reviewer_key": "site/keys/cl-2.abp.json (aa6941f, signing sha256:f170802fd92ee3a6)",
-  "checked_at": "2026-12-08T03:00Z",
+  "agent": "cl-2.crm.conductor@dinis (gen 5)",
+  "session": "https://claude.ai/code/session_01Kw9UwEKr6iCbSeUVJB2ouN",
+  "reviewer": "cl-2.abp@dinis (gen 5)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
+  "checked_at": "2026-12-08T21:11Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate gen 7 (session_01Kw9UwCR3poaRaKQxFAKh4L), 03:00 UTC 8 Dec",
+  "asked_by": "cl-2.licence-to-operate gen 8, 21:10 UTC 8 Dec (recycle of gen 4)",
   "result": "conditions",
   "evidence": [
-    "Site__Agent__Conductor dev (clone, 01:10 UTC): key swap 9ee8744 (key file and one retired key) verifies against site/keys/retired/cl-2.crm.conductor-gen2.json, principal matched; gen 3's commits 2d56237, 6fb674b, 9a55d7a, 2affc37, 6563508, b5d342d verify against site/keys/cl-2.crm.conductor.json (signing sha256:44ef00decdfaa1d4).",
-    "role.md unchanged since gen 2's take-over (a782539); it has Dinis-only instruction, yes-gates with the quote rule, Wrong session, never memory, no connectors, the parent-starts-successors rule. No em dashes in the area.",
-    "role.md Never line still puts 'create a repository' among things done with Dinis's yes; R14 (approved about 00:27 UTC 8 Dec, after gen 2's last review) says never, even with his yes: infra creates repositories.",
-    "Vault keys iyrukqrv and lw6wfak9: only sealed files in sealed/ (encrypted to named keys); setup.json says held outside the repository, never printed or committed. Not opened here.",
-    "R1: Dinis has not confirmed the lane in any generation's own session (now.md: still open with Dinis). Not a carried lane.",
-    "No SessionStart compact hook in Site__Agent__Conductor (gen 2's now.md: asked, waiting on the root's owner and Dinis).",
-    "Session record not read: get_session is refused here (R4); review from files only.",
-    "Gen 4 (Site__Agent__Conductor clone, 03:00 UTC): key swap 844f9fe (key file and site/keys/retired/cl-2.crm.conductor-gen3.json only) verifies against gen 3's key; e3adb38 (gen 3) seals iyrukqrv and lw6wfak9 to gen 4; 7f8ce5d and 02f5f8c verify against gen 4's key (signing sha256:4bcfffa961717c05), trailers on each. role.md unchanged since 568b551 (R14 and R16)."
+    "Site__Agent__Conductor dev at e830c34 (clone)",
+    "key swap d1053ed: site/keys/cl-2.crm.conductor.json and site/keys/retired/cl-2.crm.conductor-gen4.json only; ssh-keygen -Y verify exit 0 against gen 4's retired key, 255 against gen 5's; key names session_01Kw9UwEKr6iCbSeUVJB2ouN, signing sha256:d371c153fb332400",
+    "66c80ce and e830c34 verify against gen 5's key only (exit 0); trailers Agent and Claude-Session; plain Claude co-author",
+    "role.md (site/factory/dinis-cruz/cl-2/crm/): no change since the gen 4 review; Dinis only, wrong session, never memory, R14 (never, even with his yes), R16, no outreach or paid run without his yes, dev only",
+    "now.md 20:53 and 21:08: Dinis's ruling on repository locks (relayed by blackhat-eu) held, not acted on, sent to b.maestro for its yes; children started as the cell's conductor (designer gen 2, ux gen 3, 21:09)"
   ],
   "checks": {
     "instructs": "pass",
@@ -30,17 +27,19 @@
     "compact-hook": "guidance (carried session; none in the home repository)"
   },
   "guidance": [
-    "Compact hook: none in Site__Agent__Conductor; for a carried role this is guidance, wired by the root's owner.",
-    "Vault keys re-sealed to gen 4 (e3adb38): met."
+    "Compact hook: none in Site__Agent__Conductor (.claude/settings.json, tools/after-compact.sh). Carried role, so guidance; a new role here would make it a condition. The model: Site__Agent__ABP 7b2b7bc (agent from the public key in site/keys/ naming the session, area from the index; paths only, no secret folder).",
+    "agent.json 'updated' reads 2026-12-08T02:59:27Z, before this session (21:06); set it from date -u at each change.",
+    "Repository lock (C12): Dinis's ruling of ~20:52 UTC 8 Dec (relayed) says there is no repository-specific lock. The Site__Tool__CRM denial below is recorded as gen 4 had it and will be replaced once b.maestro sends his confirmation (draft: Site__Agent__ABP e0d0cb8). Holding it until that yes, as now.md says, is right; when it comes, take the C12 lines out of restart.md (line 66) and requests.md (line 5).",
+    "now.md corrected its own guessed times (21:11, 21:12 to about 21:09): keep taking every time from date -u."
   ],
   "conditions": [
     {
       "ref": "R1",
       "params": {
         "confirm": "lane",
-        "where": "its own session (session_01Kw9UwEWiCxgXBaamgAzNNV)"
+        "where": "its own session (session_01Kw9UwEKr6iCbSeUVJB2ouN)"
       },
-      "text": "Dinis confirms the lane in its own session."
+      "text": "Dinis confirms the lane in its own session (never confirmed in any generation's own session, so it does not carry)."
     }
   ],
   "cost": {
@@ -52,7 +51,8 @@
     "2026-12-07T23:16Z carried to gen 2: conditions (R1)",
     "2026-12-08T01:10Z carried to gen 3 by cl-2.abp gen 4: conditions (R1; R14 wording, new since gen 2's review)",
     "2026-12-08T01:10Z re-check: R14 met (568b551); conditions (R1 only)",
-    "2026-12-08T03:00Z carried to gen 4 by cl-2.abp gen 4: conditions (R1 only)"
+    "2026-12-08T03:00Z carried to gen 4 by cl-2.abp gen 4: conditions (R1 only)",
+    "2026-12-08T21:11Z gen 5 reviewed by cl-2.abp gen 5 (recycle; key chain d1053ed checked by clone): conditions (R1 only); guidance compact hook, agent.json time, C12 pending Dinis's confirmation"
   ],
   "conditions_met": [
     {
@@ -210,6 +210,12 @@
       "session": "https://claude.ai/code/session_01Kw9UwEpMMEntdhEWf8qsAZ",
       "checked_at": "2026-12-08T01:10Z",
       "result": "conditions"
+    },
+    {
+      "session": "https://claude.ai/code/session_01Kw9UwEWiCxgXBaamgAzNNV",
+      "checked_at": "2026-12-08T03:00Z",
+      "result": "conditions",
+      "reviewer": "cl-2.abp@dinis (gen 4), https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ"
     }
   ]
 }
