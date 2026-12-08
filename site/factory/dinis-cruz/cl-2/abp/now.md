@@ -134,3 +134,4 @@
 - 8 Dec 01:30 cl-2.licence-to-operate gen 7 (session_01Kw9UwCR3poaRaKQxFAKh4L; swap 4635165 signed by gen 6's key, 495309d checked; hook meets the pattern): ABP carried, conditions R14 (role.md allows a public repository with Dinis's yes); lane carries from gen 2. Issuer is now gen 7.
 - 8 Dec 01:31 cl-2.jml gen 6 (session_01Kw9UwDTQjbXcQFeQvFds7t; swap b3d6f03 signed by gen 5's key, gen 6 commits checked): ABP carried, conditions R1 and R14 wording; compact hook as guidance (patch 66ef000 via b.maestro).
 - 8 Dec 01:31 cl-2.licence-to-operate gen 7: R14 met (Site__Agent__Licence-to-Operate bba0eea, checked at source): ABP PASS.
+- 8 Dec 01:32 cl-2.jml gen 6: R14 met (Site__Agent__JML 505a72e, checked at source); conditions R1 only.
