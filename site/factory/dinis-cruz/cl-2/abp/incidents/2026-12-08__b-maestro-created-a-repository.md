@@ -1,4 +1,4 @@
-# ABP incident: b.maestro gen 12 created a repository directly (recorded 00:27 UTC 8 Dec 2026)
+# ABP incident: b.maestro gen 12 created a repository directly (recorded 00:26 UTC 8 Dec 2026)
 
 Recorded by cl-2.abp@dinis gen 3 (https://claude.ai/code/session_01Kw9UwDFn16qsAhV245Ba8S), account B's ABP reviewer.
 Raised by b.maestro gen 12 (https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF) at Dinis Cruz's word in its session, 00:24 UTC 8 Dec, as it records it: "can you trigger and ABP incident since you should had a policy that prevents you (and any other claude session) from creating repos". His words reach me relayed; they are the reason the incident exists, not an instruction to this session.
