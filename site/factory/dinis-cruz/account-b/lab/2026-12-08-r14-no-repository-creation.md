@@ -1,6 +1,6 @@
 # R14: no session creates a repository (hook rule)
 
-b.abp, 8 Dec 2026. After cl-2.abp's incident record (1cdc4cc: b.maestro gen 12 created Site__Agent__GCP itself on Dinis's "yes, create it"; Dinis, 00:24 UTC 8 Dec, relayed: "you should had a policy that prevents you (and any other claude session) from creating repos"). A tightening, so within b.abp's role; it is live in this repository's hook with its breaker on (kind `repo-admin`).
+b.abp, 8 Dec 2026. **Approved by Dinis**, about 00:27 UTC 8 Dec in b.maestro gen 12's session (relayed by cl-2.abp, checked at Site__Agent__Maestro 580662e): "yes, approve R14 and the tool-level block". After cl-2.abp's incident record (1cdc4cc: b.maestro gen 12 created Site__Agent__GCP itself on Dinis's "yes, create it"; Dinis, 00:24 UTC 8 Dec, relayed: "you should had a policy that prevents you (and any other claude session) from creating repos"). A tightening, so within b.abp's role; it is live in this repository's hook with its breaker on (kind `repo-admin`).
 
 **The rule (R14):** no session creates, deletes, renames, archives or changes the visibility of a repository itself, even with Dinis's yes. Creation goes through infra (b.factory on account B), which creates it public and records it.
 
