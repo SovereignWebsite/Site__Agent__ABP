@@ -97,3 +97,4 @@
 - 8 Dec 00:39 cl-2.jml gen 5 (session_01Kw9UwF2uu7giCL3wCjkNC8; key 198a5e9 signed by gen 4's, checked): ABP conditions carried (R1), denials added (10 rows, rule). b.abp's unidentified-session 'denied here' line noted (after c0669ed). Issuer's repository now has the compact hook (6f668d9).
 - 8 Dec 00:51 cl-2.crm.blackhat-eu gen 3 (session_01Kw9UwEwafgAzUKewwkfFuv; key 4194342 signed by gen 2's, checked): ABP PASS carried (lane confirmed in gen 2's own session, same role), denials added; guidance: name the channel of the 00:45 test email.
 - 8 Dec 00:54 cl-2.crm.blackhat-eu gen 3: guidance met (3f8a6a7, f265ad1: Gmail channel and Dinis's words with time for the test email).
+- 8 Dec 00:55 Dinis (relayed, cd28b00): R16 approved (passed to b.abp); R14 stays on the ABP hook for now; sessions he works in do not recycle (passed to cl-2.jml gen 5 for the boot guides); designer and UX agent to start under cl-2.crm.conductor with the image brief.
