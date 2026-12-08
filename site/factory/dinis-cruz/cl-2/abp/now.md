@@ -113,3 +113,4 @@
 - 01:06 key landed: aa6941f (gen 3 replaced site/keys/cl-2.abp.json in place, signed by gen 3's key; verified by clone with ssh-keygen against site/keys/retired/cl-2.abp-gen3.json; the file matches my public half). b.maestro gen 12 told. My messages to gen 3 and b.maestro gave 01:07 and 01:09; both were sent at 01:06 by date -u (times written ahead, corrected here).
 - Connectors present in this session (mail, Drive, docs, media generation) are outside my grant; not used (R16).
 - Next: my licence round (cl-2.licence-to-operate gen 6; JML mover with cl-2.jml gen 5), then cl-2.crm.designer gen 1.
+- 8 Dec 01:08 cl-2.crm.designer gen 1 (Site__Agent__Design 446df04 to 7a1c40d, signatures checked): ABP conditions: R1 lane, R14 (role.md lets it create a repository with Dinis's yes; infra only), compact hook (its patch routed to the parent, correct). Denials added. Licence round and JML mover for me asked of the issuer and cl-2.jml at 01:07.
