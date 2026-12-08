@@ -50,3 +50,4 @@ See 2026-12-08__findings-sgit-riskmandate-abp-newsroom.md. Section 2's `state` b
 - R14's hard block: "we need to control this (for now) via ABP": no GitHub organisation setting for now; the hook is the control.
 - Sessions Dinis is actively working in do not recycle: they let compaction happen and rely on the after-compaction reload (Guide 2). Proposed to cl-2.jml gen 5 as a line at the top of the boot guides.
 - Designer and UX agent: yes, started by cl-2.crm.conductor; b.maestro asks them to take the licence image brief (dbdda1a).
+- 00:55 UTC: R16 approved in abp/policies.json (b.abp 7138608, signed, checked); R14 held by the ABP hook for now. No-recycle rule in the boot guides (cl-2.jml gen 5, Site__Agent__JML 695e5c2, signed, checked), with JML's review rule: past the mark is not a finding when Dinis is working in the session and the compact hook is wired.
