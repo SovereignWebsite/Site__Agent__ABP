@@ -91,3 +91,4 @@
 - 8 Dec 00:29 R14 live (b.abp, a231485, checked); incident closed on the policy side; R15 (title first) added by b.abp in the same commit.
 - 8 Dec 00:30 b.abp 0794c90 and e835eb6 checked (R14 approval recorded; MCP repository tools logged as R14).
 - 8 Dec 00:31 design proposal written (design/2026-12-08__boot-guides-and-licence-denials.md): two boot guides (JML), licence denials block (issuer), R16 presence is not permission (b.abp), from Dinis's ~00:30 words in b.maestro's session (relayed, 2adf157 checked).
+- 8 Dec 00:33 findings note (design/2026-12-08__findings-sgit-riskmandate-abp-newsroom.md) from the four public sites, read by curl, no subagents; design amended (barrier classes, undo order, hope share). cl-2.jml agreed the boot guides (b01e1b7); issuer recycling to gen 5 (session_01Kw9UwEbkortWivfA2EBAE8).

@@ -41,3 +41,6 @@ Proposed core rule R16: "A tool, connector or credential being present in your s
 - cl-2.licence-to-operate: agree section 2 (field name, line cap, rendering).
 - b.abp: R16 text; and whether the ABP hook's session-start output should also print the agent's denials (section 2) after compaction.
 - I add `denials` to every review from the next one, once the issuer agrees the shape.
+
+## Amendment (00:33 UTC): vocabulary from the published ABP work
+See 2026-12-08__findings-sgit-riskmandate-abp-newsroom.md. Section 2's `state` becomes the barrier class (none, expectation, setting, boundary); each row gains `undo` (yes, with-effort, no); rows are ordered by undo, "no" first; the licence carries the share of rows kept only by expectation or none. Section 1's after-compaction print lists the session's present reach next to its grant. JML agreed section 1 (Site__Agent__JML b01e1b7).
