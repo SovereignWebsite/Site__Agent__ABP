@@ -2,7 +2,7 @@
   "about": "Draft Agent Behaviour Policies for account B's agents. Data only: NONE IS ENFORCED until Dinis says so, in b.abp's session. Deny by default: what is not granted here is outside the mandate.",
   "status": "draft",
   "version": "0.1.0",
-  "updated": "2026-11-30T00:45Z",
+  "updated": "2026-12-08T00:29Z",
   "kept_by": "b.abp@SovereignWebsite.dinis",
   "authority": "Dinis Cruz",
   "agents_source": "https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-b/today/ (read 25 Nov 2026)",
@@ -25,7 +25,9 @@
     "R11": "If a HOLD written by security exists, stop and say why. Only Dinis lifts it.",
     "R12": "Plain British English, no em dashes.",
     "R13": "Images, video and audio go to a vault, never to Git, shared by a public read link listed on the vault keeper's site. Small pictures stay in Git only as listed exceptions within their size limit. (Dinis Cruz, record 2026-11-28__media-in-vault: every agent.)",
-    "R14": "At most 500 KB per file in Git, so that images and videos stay out of the repository and go to vaults; above that only with a decision record with Dinis's sign-off naming the file. (Dinis Cruz, 30 Nov 2026, in decisions.b's session, event 01dbc8c4, verified by b.abp; supersedes the 2 MB amendment relayed from account C.) Open: whether files already over 500 KB must move."
+    "R14": "At most 500 KB per file in Git, so that images and videos stay out of the repository and go to vaults; above that only with a decision record with Dinis's sign-off naming the file. (Dinis Cruz, 30 Nov 2026, in decisions.b's session, event 01dbc8c4, verified by b.abp; supersedes the 2 MB amendment relayed from account C.) Open: whether files already over 500 KB must move.",
+    "R15": "No session creates, deletes, renames, archives or changes the visibility of a repository itself, even with Dinis's yes; repository creation goes through infra (b.factory on account B), which creates it public and records it. (After the incident of 8 Dec, raised at Dinis's word; proposed by cl-2.abp.)",
+    "R16": "Keep your own session title current, title first, in the status model; update it first when Dinis writes and whenever your state changes; the same in now.md. (Dinis Cruz, 4 Dec 2026, relayed by b.maestro.)"
   },
   "denied_by_default": [
     "every connector",

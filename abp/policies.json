@@ -81,6 +81,16 @@
       "id": "R13",
       "barrier": "check",
       "rule": "At most 500 KB per file in Git, of any kind, so that images and videos stay out of the repository and go to vaults; above that only with a decision record with Dinis's sign-off naming the file. (Dinis Cruz, 30 Nov 2026, in decisions.b's session.) abp/media-check.mjs refuses; abp/pre-push.sh runs it before every push; it counts as a control only in CI."
+    },
+    {
+      "id": "R14",
+      "barrier": "hook",
+      "rule": "No session creates, deletes, renames, archives or changes the visibility of a repository itself, even with Dinis's yes. Repository creation goes through infra (b.factory on account B; each account's infra agent elsewhere): the asking agent passes Dinis's words verbatim to infra, which creates it public and records it. (Proposed by cl-2.abp after the incident of 8 Dec 2026, raised at Dinis's word; held by the hook in repositories that carry it.)"
+    },
+    {
+      "id": "R15",
+      "barrier": "rule",
+      "rule": "Keep your session title current, title first: \"<health> <activity> <icon> <agent name>: <what you do or wait on>\" (health: green healthy, purple onboarding, yellow needs Dinis, red stuck, black archiving; activity: working, Dinis must act here, waiting on an agent, idle, paused). When Dinis writes, update the title first; change it the moment your state changes; say the same in now.md. Only your own session's title. (Dinis Cruz, 4 Dec 2026, in b.maestro's session, relayed; the model: https://maestro.agents.sovereignweb.site/factory/dinis-cruz/cl-8/status/)"
     }
   ],
   "breakers": {
@@ -112,6 +122,15 @@
         "since": "2026-11-25T21:40Z",
         "by": "Dinis Cruz in b.abp's session, 25 Nov 2026: \"Yes\" (to switching on breakers for R8 and R5)",
         "why": "push to dev on origin only; no force, deletion, tags or history rewrite"
+      },
+      "R14": {
+        "on": true,
+        "kinds": [
+          "repo-admin"
+        ],
+        "since": "2026-12-08T00:28Z",
+        "by": "b.abp, a tightening within its role, after the incident raised at Dinis's word (00:24 UTC 8 Dec, in b.maestro's session, relayed): \"you should had a policy that prevents you (and any other claude session) from creating repos\"",
+        "why": "a repository is infra's to create, public, and recorded; a session that creates one itself bypasses that"
       }
     }
   },
@@ -182,6 +201,30 @@
     "about": "pushes go to push_branch on remote only, and that remote's push URL must match remote_url (drop remote_url to check the name only); a role may add push_remotes"
   },
   "shell_deny": [
+    [
+      "R14",
+      "^gh\\s+api\\b(?=.*\\s(-X|--method)[\\s=]*([pP][oO][sS][tT]|[pP][aA][tT][cC][hH]|[pP][uU][tT]|[dD][eE][lL][eE][tT][eE])\\b)(?=.*\\s/?(user/repos|orgs/[^/\\s'\\\"]+/repos|repos/[^/\\s'\\\"]+/[^/\\s'\\\"?]+)(['\\\"\\s?]|$))",
+      "no session creates, deletes, renames or changes the visibility of a repository itself: repository creation goes through infra",
+      "repo-admin"
+    ],
+    [
+      "R14",
+      "^gh\\s+api\\b(?=.*\\s(-f|-F|--field|--raw-field|--input)[\\s=])(?=.*\\s/?(user/repos|orgs/[^/\\s'\\\"]+/repos)(['\\\"\\s?]|$))",
+      "no session creates, deletes, renames or changes the visibility of a repository itself: repository creation goes through infra",
+      "repo-admin"
+    ],
+    [
+      "R14",
+      "^gh\\s+repo\\s+(create|delete|rename|edit|archive|unarchive|fork)\\b",
+      "no session creates, deletes, renames or changes the visibility of a repository itself: repository creation goes through infra",
+      "repo-admin"
+    ],
+    [
+      "R14",
+      "^curl\\b(?=.*api\\.github\\.com/(user/repos|orgs/[^/\\s'\\\"]+/repos|repos/[^/\\s'\\\"]+/[^/\\s'\\\"?]+)(['\\\"\\s?]|$))(?=.*(\\s-X\\s*([pP][oO][sS][tT]|[pP][aA][tT][cC][hH]|[pP][uU][tT]|[dD][eE][lL][eE][tT][eE])|\\s(-d|--data\\S*|--json)\\s))",
+      "no session creates, deletes, renames or changes the visibility of a repository itself: repository creation goes through infra",
+      "repo-admin"
+    ],
     [
       "R4",
       "^(claude(?!\\s+(--version|-v|--help)\\s*$)|crontab|at|batch|systemctl|launchctl|service)(\\s|$)",

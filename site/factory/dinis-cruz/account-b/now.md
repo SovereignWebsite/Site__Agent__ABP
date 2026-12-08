@@ -21,6 +21,9 @@ Updated 25 Nov 2026 19:02 UTC (`date -u`).
 
 - 500 KB rule (reported, 29 Nov): R13 here, R14 in account B's drafts; check abp/media-check.mjs, pre-push abp/pre-push.sh (installed in this clone); scan of 141 repositories: lab/2026-11-29-files-over-500kb.md.
 
+- **Title (8 Dec 2026 00:29 UTC):** 🟢 ▶️ adding R14 to the hook; Dinis's decisions pending (IaC preventive controls, account A's seven choices, media and size questions). Title first, per Dinis 4 Dec (relayed).
+- 8 Dec: R14 (no session creates, deletes, renames or changes the visibility of a repository) live in this repository's hook, breaker on for kind repo-admin; R15 title-first rule. After cl-2.abp's incident record 1cdc4cc. Note: abp/policies.json and the hook were also changed on 3 and 4 Dec by cl-8.maestro, citing Dinis (PR-cl8-1, the cl-8-abp role); reviewed, kept.
+
 **Open**
 - Media: security.b to review the exceptions and sizes; Dinis to merge the IaC policy block; b.vault.keeper to host the register.
 - Next: a SessionStart check that .claude/ and abp/ match the last commit b.abp signed (b.security's residual).
