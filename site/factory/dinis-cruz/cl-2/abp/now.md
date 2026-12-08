@@ -90,3 +90,4 @@
 - 8 Dec 00:28 Dinis approved R14 and the tool-level block (b.maestro's session, ~00:27, relayed, checked 580662e); passed to b.abp; waiting on its commits.
 - 8 Dec 00:29 R14 live (b.abp, a231485, checked); incident closed on the policy side; R15 (title first) added by b.abp in the same commit.
 - 8 Dec 00:30 b.abp 0794c90 and e835eb6 checked (R14 approval recorded; MCP repository tools logged as R14).
+- 8 Dec 00:31 design proposal written (design/2026-12-08__boot-guides-and-licence-denials.md): two boot guides (JML), licence denials block (issuer), R16 presence is not permission (b.abp), from Dinis's ~00:30 words in b.maestro's session (relayed, 2adf157 checked).
