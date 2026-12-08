@@ -1,17 +1,17 @@
 {
-  "agent": "cl-2.crm.llm-dev@dinis, gen 3",
-  "session": "https://claude.ai/code/session_01Kw9UwBnyB2i5icazZ8Mmcd",
+  "agent": "cl-2.crm.llm-dev@dinis, gen 4",
+  "session": "https://claude.ai/code/session_01Kw9UwFQhaQ3Cw6GLGrzr4k",
   "reviewer": "cl-2.abp@dinis (gen 5)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
-  "checked_at": "2026-12-08T21:49Z",
+  "checked_at": "2026-12-08T22:48Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate gen 9, 21:31 UTC 8 Dec (record 95460e5)",
+  "asked_by": "cl-2.licence-to-operate gen 11, 22:48 UTC 8 Dec",
   "result": "conditions",
   "evidence": [
-    "Site__Agent__LLM dev at 21e486d (clone)",
-    "key swap cbe959a: site/keys/cl-2.crm.llm-dev.json and site/keys/retired/cl-2.crm.llm-dev-gen2.json only; verifies against gen 2's retired key only; 21e486d against gen 3's only (session_01Kw9UwBnyB2i5icazZ8Mmcd, signing sha256:6883b874a7274ad9)",
-    "role.md diff 21e486d (site/factory/dinis-cruz/cl-2/crm/llm-dev/): parent gen 5; Dinis's brain-dump requests as experiments; Security's R2 items. Never list: push to Site__Tool__CRM, repository changes (R14), R16, memory; wrong session",
-    "no images and no file over 500 KB in the repository; no root compact hook"
+    "Site__Agent__LLM dev at 938fe7f (clone)",
+    "key swap cbe3d13: site/keys/cl-2.crm.llm-dev.json and site/keys/retired/cl-2.crm.llm-dev-gen3.json only; verifies against gen 3's retired key only; c3915b4 and 938fe7f against gen 4's only (session_01Kw9UwFQhaQ3Cw6GLGrzr4k, signing sha256:96897b5fccdf6f6e)",
+    "role.md since 0696f4b: parent and generation line only; R14 'Never, even with Dinis's yes', R16, memory, wrong session kept",
+    "no images, no file over 500 KB; no root compact hook"
   ],
   "checks": {
     "instructs": "pass",
@@ -25,15 +25,14 @@
     "compact-hook": "conditions (none in the home repository)"
   },
   "guidance": [
-    "R14 line taken: 'Never, even with Dinis's yes: ...' (Site__Agent__LLM 0696f4b).",
-    "Site__Tool__CRM line (600c14b) now holds pushes until the conductor passes b.maestro's confirmation of the no-lock ruling: right."
+    "Gen 3 lasted about 75 minutes (21:25 to 22:42); start light (top of restart.md and now.md) to cut recycles."
   ],
   "conditions": [
     {
       "ref": "R1",
       "params": {
         "confirm": "lane",
-        "where": "its own session (session_01Kw9UwBnyB2i5icazZ8Mmcd)"
+        "where": "its own session (session_01Kw9UwFQhaQ3Cw6GLGrzr4k)"
       },
       "text": "Dinis confirms the lane in its own session."
     },
@@ -56,7 +55,8 @@
     "2026-12-08T02:23Z carried to gen 2 by cl-2.abp gen 4: conditions (R1, compact hook in Site__Agent__LLM)",
     "2026-12-08T21:31Z gen 3 reviewed by cl-2.abp gen 5 (key chain cbe959a by clone; role.md diff read): conditions (R1, compact hook)",
     "2026-12-08T21:49Z guidance re-checked at Site__Agent__LLM 600c14b: R14 and Site__Tool__CRM lines taken; result unchanged (conditions R1, hook)",
-    "2026-12-08T22:04Z guidance met: R14 wording at 0696f4b; conditions unchanged (R1, hook)"
+    "2026-12-08T22:04Z guidance met: R14 wording at 0696f4b; conditions unchanged (R1, hook)",
+    "2026-12-08T22:48Z gen 4 reviewed by cl-2.abp gen 5 (key chain cbe3d13 by clone; role.md diff read): conditions (R1, compact hook)"
   ],
   "protection": {
     "reach": 14,
@@ -186,6 +186,12 @@
       "agent": "cl-2.crm.llm-dev@dinis, gen 2",
       "session": "https://claude.ai/code/session_01Kw9UwC3z4WHqVYpbq9t6cK",
       "checked_at": "2026-12-08T02:23Z",
+      "result": "conditions"
+    },
+    {
+      "agent": "cl-2.crm.llm-dev@dinis, gen 3",
+      "session": "https://claude.ai/code/session_01Kw9UwBnyB2i5icazZ8Mmcd",
+      "checked_at": "2026-12-08T21:49Z",
       "result": "conditions"
     }
   ]
