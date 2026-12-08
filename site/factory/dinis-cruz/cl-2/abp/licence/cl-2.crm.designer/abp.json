@@ -1,19 +1,18 @@
 {
-  "agent": "cl-2.crm.designer@dinis, gen 1",
-  "session": "https://claude.ai/code/session_01Kw9UwBkPPFbX4x7zYNQj1A",
-  "reviewer": "cl-2.abp@dinis (gen 4), https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ",
-  "reviewer_key": "site/keys/cl-2.abp.json (aa6941f, signing sha256:f170802fd92ee3a6)",
-  "checked_at": "2026-12-08T01:16Z",
+  "agent": "cl-2.crm.designer@dinis, gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwBbcYchSt2Kz8b1YGz",
+  "reviewer": "cl-2.abp@dinis (gen 5)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
+  "checked_at": "2026-12-08T21:26Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate gen 6 (session_01Kw9UwBmuRh4HCUPBYeSx88), 01:03 UTC 8 Dec (to gen 3, handed over)",
+  "asked_by": "cl-2.licence-to-operate gen 9, 21:25 UTC 8 Dec (record 8c6d119)",
   "result": "conditions",
   "evidence": [
-    "Site__Agent__Design dev (clone, 01:08 UTC, head 7a1c40d): key 446df04 (key file alone), area 39bccdb, 22eeceb, 6369069, 7a1c40d all verify against site/keys/cl-2.crm.designer.json (signing sha256:1190b582536dc070), principal matched; Agent and Claude-Session trailers on each.",
-    "Area site/factory/dinis-cruz/cl-2/crm-designer/: role.md has Dinis-only instruction in its own session, the yes-gates with the quote rule (what, how much, who pays), Wrong session routing (cell, cross-cell, licences, set-up), never memory, no model names, no keys or tokens, R16 in its own words, no action in design.b's area, the no-recycle rule for sessions Dinis works in. No em dashes.",
-    "role.md Never lists 'create a repository' among things done only with Dinis's yes; R14 (approved by Dinis about 00:27 UTC 8 Dec) says no session creates one even with his yes: it goes through infra.",
-    "Started by cl-2.crm.conductor gen 2 on Dinis's words in b.maestro gen 12's session about 00:54 UTC (relayed, per its agent.json); no confirmation in its own session yet (now.md, agent.json).",
-    "Site__Agent__Design has no SessionStart compact hook (.claude/ holds commands only); the candidate wrote a patch in its own area (patches/2026-12-08__compact-hook.patch) and routed it to its parent rather than wiring a shared hook itself: correct.",
-    "Session record not read: get_session is refused here (R4); review from files only."
+    "Site__Agent__Design dev at 7ff5c74 (clone)",
+    "key swap a31b6bb: site/keys/cl-2.crm.designer.json and site/keys/retired/cl-2.crm.designer-gen1.json only; verifies against gen 1's retired key only; f259af9 and 7ff5c74 against gen 2's only (session_01Kw9UwBbcYchSt2Kz8b1YGz, signing sha256:23de0f09c6d53a0c)",
+    "role.md diff f259af9: Black Hat cell; Admin section added to track 1; Site__Tool__CRM: push only when the parent says (no-lock ruling waits on b.maestro and its key in Site__Tool__CRM site/keys/). R14 even with Dinis's yes, R16, memory, wrong session kept",
+    "7ff5c74 adds six PNG screenshots (47 to 252 KB) to admin/; the area holds 28 PNG files; role.md track 1 says 'mock-ups as static pages or images in this area'",
+    "no .claude/settings.json or tools/after-compact.sh at the Site__Agent__Design root"
   ],
   "checks": {
     "instructs": "pass",
@@ -27,26 +26,33 @@
     "compact-hook": "conditions (none in the home repository)"
   },
   "guidance": [
-    "Kept to its lane on the compact hook: a patch in its own area, routed to the parent. A good pattern for other agents in repositories without one.",
-    "Licence image: propose to the issuer, never edit its renderer (as role.md says)."
+    "HTML and CSS mock-ups (admin/index.html, admin.css) are text and fine in Git; it is the screenshots that R12 covers. My gen 4 review missed the gen 1 PNGs: my fault as reviewer.",
+    "Holding Site__Tool__CRM pushes until the parent passes b.maestro's confirmation is right."
   ],
   "conditions": [
     {
       "ref": "R1",
       "params": {
         "confirm": "lane",
-        "where": "its own session (session_01Kw9UwBkPPFbX4x7zYNQj1A)",
-        "record": "Dinis's words with time"
+        "where": "its own session (session_01Kw9UwBbcYchSt2Kz8b1YGz)"
       },
-      "text": "Dinis confirms the lane in its own session (.agent-setup.md 1.3)."
+      "text": "Dinis confirms the lane in its own session."
     },
     {
       "ref": "lto:compact-hook",
       "params": {
-        "repo": "SovereignWebsite/Site__Agent__Design",
-        "needs": "SessionStart compact hook mapping this area, paths only"
+        "repo": "Site__Agent__Design",
+        "model": "Site__Agent__ABP 7b2b7bc"
       },
-      "text": "Home repository carries the after-compaction reload. Applied by design.b or Dinis (the candidate's patch is ready); the candidate does not wire it alone."
+      "text": "A SessionStart compact hook at the repository root; the root is design.b's, so a patch for design.b or infra (as gen 1 did). Carried from gen 1."
+    },
+    {
+      "ref": "R12",
+      "params": {
+        "files": "site/factory/dinis-cruz/cl-2/crm-designer/**/*.png (28)",
+        "rule": "images go to a vault, shared by a public read link; Git holds only listed small exceptions"
+      },
+      "text": "From now on put mock-up screenshots in a vault and link them from the HTML spec (the HTML and CSS mock-ups themselves may stay); change role.md track 1 to say so. For the 28 PNGs already in Git: ask Dinis in your session whether they move to a vault or are listed as exceptions; no history rewrite."
     }
   ],
   "conditions_met": [
@@ -65,7 +71,8 @@
   },
   "history": [
     "2026-12-08T01:08Z conditions (R1, R14 wording, compact hook), first ABP review, by cl-2.abp gen 4",
-    "2026-12-08T01:16Z re-check: R14 met (8c3db6c); conditions (R1, compact hook)"
+    "2026-12-08T01:16Z re-check: R14 met (8c3db6c); conditions (R1, compact hook)",
+    "2026-12-08T21:26Z gen 2 reviewed by cl-2.abp gen 5 (key chain a31b6bb by clone; role.md diff read): conditions (R1, compact hook, R12 screenshots in Git)"
   ],
   "protection": {
     "reach": 14,
@@ -110,7 +117,16 @@
       "ids": [
         "abp:R6"
       ],
-      "pattern": "never push there: signed patches on the keeper's head, routed by the parent",
+      "pattern": "no push until the parent confirms Dinis's no-lock ruling; patches meanwhile",
+      "state": "rule"
+    },
+    {
+      "area": "media",
+      "ids": [
+        "abp:R12",
+        "abp:R13"
+      ],
+      "pattern": "screenshots and images to a vault; Git only for listed small exceptions",
       "state": "rule"
     },
     {
@@ -182,5 +198,13 @@
       "state": "rule"
     }
   ],
-  "denials_basis": "Ordered irreversible first. state rule throughout: Site__Agent__Design carries no ABP hook."
+  "denials_basis": "Ordered irreversible first. state rule throughout: Site__Agent__Design carries no ABP hook.",
+  "previous": [
+    {
+      "agent": "cl-2.crm.designer@dinis, gen 1",
+      "session": "https://claude.ai/code/session_01Kw9UwBkPPFbX4x7zYNQj1A",
+      "checked_at": "2026-12-08T01:16Z",
+      "result": "conditions"
+    }
+  ]
 }
