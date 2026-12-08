@@ -2,10 +2,10 @@
   "schema": "agent.setup/1",
   "agent": "cl-2.abp@dinis",
   "account": "cl-2 (account B)",
-  "generation": 4,
-  "title": "🟢 ⏳ 🛡️ cl-2.abp@dinis (gen 4): ...",
-  "session": "https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ",
-  "started_at": "2026-12-08T01:05Z",
+  "generation": 5,
+  "title": "🟢 ⏳ 🛡️ cl-2.abp@dinis (gen 5): ...",
+  "session": "https://claude.ai/code/session_01Kw9UwEKZjXMh4s8QeJpExh",
+  "started_at": "2026-12-08T03:48Z",
   "home_repository": {
     "repo": "SovereignWebsite/Site__Agent__ABP",
     "access": "push, dev only",
@@ -44,16 +44,16 @@
     "confirmed_in_own_session": {
       "words": "yes, confirmed: you're cl-2.abp reviewing account B's LtO",
       "who": "Dinis Cruz",
-      "where": "gen 2's session (session_01Kw9UwBY5y6pybvG4co7kVB), same role; gen 3 and gen 4 have not had Dinis's words in their own sessions; the lane carries (rule practice)",
+      "where": "gen 2's session (session_01Kw9UwBY5y6pybvG4co7kVB), same role; gens 3 to 5 have not had Dinis's words in their own sessions; the lane carries (rule practice)",
       "when": "2026-12-07T15:11Z"
     }
   },
   "lane": "ABP reviewer of account B's Licence to Operate round: check each candidate's behaviour policies and write licence/<agent>/abp.json here. Never fixes or acts for a candidate. Nearest lanes: cl-2.jml (set-up), cl-2.security (keys), cl-2.accountant (budget), cl-2.licence-to-operate (issuing), b.maestro (routing and licence questions).",
   "key": {
     "file": "site/keys/cl-2.abp.json",
-    "commit": "aa6941f (replaced in place, signed by gen 3, gen 3 key retired to site/keys/retired/cl-2.abp-gen3.json)",
-    "fingerprint": "sha256:839334193c1857ef",
-    "signing_fingerprint": "sha256:f170802fd92ee3a6",
+    "commit": "25f0ed7 (replaced in place, signed by gen 4, gen 4 key retired to site/keys/retired/cl-2.abp-gen4.json)",
+    "fingerprint": "sha256:f4393ff5d70dff38",
+    "signing_fingerprint": "sha256:1178186a88750a24",
     "private_half": "made in this session by tools/setup-signing.sh, held outside the repository (mode 600), never printed; ends with the session"
   },
   "credentials_used": {
@@ -73,7 +73,7 @@
     "set_session_title (own session)"
   ],
   "refused_by_hook": [
-    "get_session (R4) for gen 1 and gen 2; gen 3 and gen 4 have not called it; context usage and cost are read from set_session_title's reply",
+    "get_session (R4) for gen 1 and gen 2; gens 3 to 5 have not called it; context usage and cost are read from set_session_title's reply",
     "listing environment variables (R8)"
   ],
   "wake": "none",
@@ -103,6 +103,6 @@
     "wrong_session": "role.md: set-up to cl-2.jml, keys to cl-2.security, budget to cl-2.accountant, issuing to cl-2.licence-to-operate, licence questions and anything across accounts to b.maestro"
   },
   "secrets_incidents": [],
-  "updated_at": "2026-12-08T01:09Z",
+  "updated_at": "2026-12-08T03:52Z",
   "recycle_tokens": 380000
 }
