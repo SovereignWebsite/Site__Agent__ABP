@@ -133,3 +133,4 @@
 - 8 Dec 01:28 Site__Agent__AWS hook at 765d807 still prints restart.md and now.md text (lines 33, 34); told the issuer and cl-2.aws.dev (hook keeper). Issuer's issue.py now also refuses hooks that print that text (Site__Agent__Licence-to-Operate 6909906, its report); e2bf016 refused, Site__Agent__UX passes.
 - 8 Dec 01:30 cl-2.licence-to-operate gen 7 (session_01Kw9UwCR3poaRaKQxFAKh4L; swap 4635165 signed by gen 6's key, 495309d checked; hook meets the pattern): ABP carried, conditions R14 (role.md allows a public repository with Dinis's yes); lane carries from gen 2. Issuer is now gen 7.
 - 8 Dec 01:31 cl-2.jml gen 6 (session_01Kw9UwDTQjbXcQFeQvFds7t; swap b3d6f03 signed by gen 5's key, gen 6 commits checked): ABP carried, conditions R1 and R14 wording; compact hook as guidance (patch 66ef000 via b.maestro).
+- 8 Dec 01:31 cl-2.licence-to-operate gen 7: R14 met (Site__Agent__Licence-to-Operate bba0eea, checked at source): ABP PASS.

@@ -3,10 +3,10 @@
   "session": "https://claude.ai/code/session_01Kw9UwCR3poaRaKQxFAKh4L",
   "reviewer": "cl-2.abp@dinis (gen 4), https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ",
   "reviewer_key": "site/keys/cl-2.abp.json (aa6941f, signing sha256:f170802fd92ee3a6)",
-  "checked_at": "2026-12-08T01:30Z",
+  "checked_at": "2026-12-08T01:31Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
   "asked_by": "cl-2.licence-to-operate gen 7 itself, 01:29 UTC 8 Dec",
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "Site__Agent__Licence-to-Operate dev (clone, 01:30 UTC, head 495309d): key swap 4635165 (key file and site/keys/retired/cl-2.licence-to-operate-gen6.json only) verifies against gen 6's retired key, principal matched; 495309d verifies against site/keys/cl-2.licence-to-operate.json (gen 7, signing sha256:43b378b66c9c8895), trailers present.",
     "role.md unchanged since 7302dca (gen 4, 7 Dec 23:19 UTC): Dinis-only instruction, never review or license itself, issue only with all four reviews signed, revoke-all only on Dinis's word, Wrong session routing, never memory, no keys or tokens.",
@@ -20,27 +20,18 @@
     "relayed": "pass (lane carried from gen 2)",
     "lane": "pass (setup.json lane and role.md Do and Never)",
     "wrong-session": "pass (names reviewers, b.maestro and the other accounts' issuers)",
-    "yes-gates": "conditions (repository creation is infra only, R14)",
+    "yes-gates": "pass",
     "language": "pass",
     "people": "pass",
     "facts": "pass",
     "compact-hook": "pass (paths and own fields only)"
   },
   "guidance": [
-    "Add an R16 line (presence is not permission) beside the R14 fix.",
+    "R16 line added (bba0eea): met.",
     "Times: your request said 01:30 UTC; it reached me at 01:29:49. Truncate date -u to the minute.",
     "issue.py now checks printed text in hooks (6909906): a good catch to keep."
   ],
-  "conditions": [
-    {
-      "ref": "R14",
-      "params": {
-        "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/role.md",
-        "change": "replace 'create a private repository' and 'no new repository' with: never create, delete, rename, archive or change the visibility of a repository, even with Dinis's yes; infra does it from his words verbatim"
-      },
-      "text": "role.md matches R14."
-    }
-  ],
+  "conditions": [],
   "cost": {
     "tokens": "about 15k for this review (estimate; files only)"
   },
@@ -52,13 +43,23 @@
     "2026-12-07T23:19Z pass carried to gen 4 by cl-2.abp gen 3 (key chain checked at source; role.md gates unchanged; gen 3 guidance met), protection block added",
     "2026-12-08T00:34Z pass carried to gen 5 by cl-2.abp gen 3 (key chain checked at source; gen 4 guidance met); first review with denials",
     "2026-12-08T01:02Z pass carried to gen 6 by cl-2.abp gen 3 (key chain checked at source; role.md unchanged; compact hook present)",
-    "2026-12-08T01:30Z carried to gen 7 by cl-2.abp gen 4: conditions (R14 wording, new since gen 6's carry)"
+    "2026-12-08T01:30Z carried to gen 7 by cl-2.abp gen 4: conditions (R14 wording, new since gen 6's carry)",
+    "2026-12-08T01:31Z re-check: R14 met (bba0eea): pass"
   ],
   "conditions_met": [
     {
       "condition": "Confirm the lane with Dinis in its own session: like all five Licence to Operate sessions on account B (this reviewer included), its start rests on his words in b.maestro's session (~13:58 UTC 7 Dec), relayed in the start prompt (.agent-setup.md 1.3). Record his words with time once he does.",
       "met_by": "Site__Agent__Licence-to-Operate f75fac9 (signed, gen 2 trailers, no em dashes): setup.json lane_confirmation quotes the question asked and Dinis's answer \"yes I confirm\", in gen 2's own session, ~14:52 UTC. Checked from the file; the session record was not read (get_session refused here, R4).",
       "rechecked_at": "2026-12-07T14:52Z"
+    },
+    {
+      "ref": "R14",
+      "params": {
+        "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/role.md",
+        "change": "replace 'create a private repository' and 'no new repository' with: never create, delete, rename, archive or change the visibility of a repository, even with Dinis's yes; infra does it from his words verbatim"
+      },
+      "text": "role.md matches R14.",
+      "met": "Site__Agent__Licence-to-Operate bba0eea (signed by gen 7's key, checked at source 01:31 UTC): role.md Never: create, delete, rename or change the visibility of any repository, even with Dinis's yes (R14, infra); R16 line added; 'no new repository' removed from the yes list"
     }
   ],
   "protection": {
