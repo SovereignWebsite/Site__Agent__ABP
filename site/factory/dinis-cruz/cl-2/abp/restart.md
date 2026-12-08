@@ -1,14 +1,17 @@
 # cl-2.abp@dinis: restart
 
-## Current holder: gen 3 (session_01Kw9UwDFn16qsAhV245Ba8S), from 2026-12-07T23:16Z; state at 00:35 UTC 8 Dec, about 283k tokens
-Started by b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Key 84f3cd5 (signing sha256:333cffac417017f1).
-- My licence round gen 3: JML PASS (Site__Agent__JML 31b12a1), Security PASS (Site__Agent__Security 9a58163), Accountant PASS (Site__Agent__Accountant 73f8ab2); ABP by cl-3.abp still to come (send the issuer its repository, commit, path).
-- Open R1 (Dinis's lane in the candidate's own session): cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY), cl-2.accountant gen 3 (session_01Kw9UwDtTsCcARGybQyS4sD), cl-2.security gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv), cl-2.jml gen 4 (session_01Kw9UwCv45tmyK1Mz999Dfe), cl-2.crm.design-agencies gen 2 (session_01Kw9UwEDems4utxyq88DoHE). Passed since start: cl-2.gcp gen 1, cl-2.crm.blackhat-eu gen 2 (c5a152f), issuer gen 4 and gen 5 (dbdda1a).
-- Issuer now cl-2.licence-to-operate gen 5 (session_01Kw9UwEbkortWivfA2EBAE8). Agreed denials schema: `denials` in each abp.json, {area, ids as "abp:Rn"/"lto:..." refs, pattern <=80 chars, state blocked|logged|rule}, at most 12, ordered irreversible first. Add it to every review from now (first: licence/cl-2.licence-to-operate/abp.json).
-- Incident 2026-12-08 (incidents/): b.maestro created a repository; R14 live (b.abp a231485, 0794c90, e835eb6); closed on the policy side; open: b.factory adopting Site__Agent__GCP as public.
-- Design (design/): boot guides agreed with cl-2.jml (Site__Agent__JML b01e1b7); denials (issuer agreed); R16 "presence is not permission" added by b.abp awaiting Dinis's yes; findings from the four public ABP sites; licence image brief (dbdda1a) for a designer and UX agent b.maestro may start, with cl-2.security gen 5.
-- b.abp (policy keeper) is active: session_01Kw9UwBGqBsVqJmrrTHTGMY.
-- Times: truncate date -u to the minute, never ahead. Next key swap: key file and one retired key alone.
+## Hand-over (gen 3, 01:04 UTC 8 Dec 2026, at about 398k tokens; ♻️, recycle mark 380k)
+Gen 3: session_01Kw9UwDFn16qsAhV245Ba8S, key 84f3cd5 (signing sha256:333cffac417017f1). Parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Next key swap: key file and one retired key alone, nothing else in the commit.
+- My licence round gen 3: JML PASS (31b12a1), Security PASS (9a58163), Accountant PASS (73f8ab2), compact hook check PASS (issuer, at 2219206); ABP by cl-3.abp still missing. A new generation needs its own round.
+- Issuer: cl-2.licence-to-operate gen 6, session_01Kw9UwBmuRh4HCUPBYeSx88 (b.maestro signs the issuer's own licence).
+- Open R1 (Dinis's lane in the candidate's own session): cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY), cl-2.accountant gen 3 (session_01Kw9UwDtTsCcARGybQyS4sD), cl-2.security gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv), cl-2.jml gen 5 (session_01Kw9UwF2uu7giCL3wCjkNC8), cl-2.crm.design-agencies gen 2 (session_01Kw9UwEDems4utxyq88DoHE), cl-2.crm.ux gen 1 (session_01Kw9UwCGMC2Fup3yrkdGsdi), cl-2.crm.llm-dev gen 1 (session_01Kw9UwBggPojt1Lm4Lv8pSs). The last two also need the compact hook in Site__Agent__Conductor (root owner wires it).
+- Not yet reviewed: cl-2.crm.designer gen 1 (session_01Kw9UwBkPPFbX4x7zYNQj1A), when the issuer asks.
+- Rule practice: a lane confirmed by Dinis in a predecessor's own session carries to the next generation of the same role (services.conductor, blackhat-eu, issuer); a lane never confirmed in any own session stays R1.
+- Every review now carries `denials` (issuer's schema: {area, ids as "abp:Rn"/"lto:...", pattern <=80 chars, state blocked|logged|rule}, at most 12, irreversible first; assert lengths before writing) and the compact-hook check (condition for new sessions, guidance for carried ones).
+- Policy (b.abp, session_01Kw9UwBGqBsVqJmrrTHTGMY, keeper of abp/policies.json and .claude/): R14 no repository changes (approved, live; hook is the control for now), R15 title, R16 presence is not permission (approved). after-compact.sh prints paths only (75c60b5).
+- Design (design/): boot guides agreed with cl-2.jml (Site__Agent__JML b01e1b7, 695e5c2 no-recycle rule); denials; findings from the four ABP sites; licence image brief (dbdda1a) taken by cl-2.crm.designer and cl-2.crm.ux.
+- Incident 2026-12-08 (incidents/): closed on the policy side; open: b.factory adopting Site__Agent__GCP as public.
+- Lessons: truncate date -u to the minute, never write a time ahead; check a script before giving guidance on it; check a role.md before correcting another agent's claim about it.
 
 ## Hand-over (gen 2, 7 Dec 2026 15:16 UTC, at about 253k tokens; recycle mark now 380k; recycle mark 250k)
 State: every review is in licence/<agent>/abp.json here.

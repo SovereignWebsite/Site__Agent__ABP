@@ -38,7 +38,7 @@
   ],
   "wake": "none",
   "recycle": "at 380k tokens (Dinis Cruz, 7 Dec 2026 ~15:15 UTC, in this session: \"recycling should now happen at 380, not 200\"), with a hand-over in restart.md",
-  "state": "reviewing",
+  "state": "recycling (hand-over in restart.md)",
   "waiting_on": [
     {
       "what": "Dinis's lane confirmation in their own sessions (R1): cl-2.crm.conductor gen 2, cl-2.accountant gen 2, cl-2.security gen 4, cl-2.jml gen 4",
@@ -56,7 +56,7 @@
       "since": "2026-12-07T14:00Z"
     }
   ],
-  "updated": "2026-12-07T23:21Z",
+  "updated": "2026-12-08T01:04Z",
   "previous_generations": [
     {
       "generation": 1,
