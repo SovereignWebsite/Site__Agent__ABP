@@ -1,20 +1,17 @@
 {
-  "agent": "cl-2.accountant@dinis, gen 5",
-  "session": "https://claude.ai/code/session_01Kw9UwFcahcP7KD7pUYkFod",
-  "reviewer": "cl-2.abp@dinis (gen 4), https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ",
-  "reviewer_key": "site/keys/cl-2.abp.json (aa6941f, signing sha256:f170802fd92ee3a6)",
-  "checked_at": "2026-12-08T03:47Z",
+  "agent": "cl-2.accountant@dinis, gen 6",
+  "session": "https://claude.ai/code/session_01Kw9UwBAGoPCpq2ngGgtz9o",
+  "reviewer": "cl-2.abp@dinis (gen 5)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
+  "checked_at": "2026-12-08T21:36Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate gen 8 (session_01Kw9UwBpfNWfhovy1YKvKyL), 03:47 UTC 8 Dec",
+  "asked_by": "cl-2.licence-to-operate gen 9, 21:36 UTC 8 Dec (record 958b250; recycle of gen 5)",
   "result": "conditions",
   "evidence": [
-    "Site__Agent__Accountant dev (clone, 01:12 UTC, head 113ec9f): key swap 000744d (key file and gen 3's key only) verifies against site/keys/cl-2.accountant-3.json (signing sha256:4243daa6941c7a2c, status superseded), principal matched; fdc271b and 113ec9f verify against site/keys/cl-2.accountant.json (gen 4, signing sha256:c737ba0dfd34b444), Agent and Claude-Session trailers on each.",
-    "role.md unchanged since gen 1 (c14de5f): Dinis-only instruction, check and learn never fix, no broadcasts, never memory, no keys or tokens, Wrong session routing, yes-gates for contact, paid runs, sessions and scheduled tasks. No em dashes.",
-    "role.md Never line puts 'create a repository' among things done with Dinis's yes; R14 (approved about 00:27 UTC 8 Dec) says never, even with his yes: infra creates repositories. R16 (presence is not permission) not in role.md.",
-    "R1: no generation has Dinis's lane words in its own session (now.md: relayed only).",
-    "setup.json updated_at 2026-12-07T23:23Z at gen 4 (the issuer told it).",
-    "Session record not read: get_session is refused here (R4); review from files only.",
-    "Gen 5 (Site__Agent__Accountant clone, 03:47 UTC, head 5940817): key swap 9f8916f (key file and site/keys/cl-2.accountant-4.json only, this repository's convention) verifies against gen 4's key; 5940817 verifies against gen 5's key (signing sha256:1818dfd86ce1443f). role.md unchanged since 1f0ff25 (R14, R16). No compact hook matcher in .claude/settings.json (per the issuer; carried role: guidance)."
+    "Site__Agent__Accountant dev at e712784 (clone)",
+    "key swap d5151e3: site/keys/cl-2.accountant.json replaced and gen 5's kept as site/keys/cl-2.accountant-5.json; verifies against gen 5's key only; e712784 against gen 6's only (session_01Kw9UwBAGoPCpq2ngGgtz9o, signing sha256:5f1e435565152b5c)",
+    "role.md (site/factory/dinis-cruz/cl-2/accountant/): no change since before the gen 5 review",
+    "gen 5 handed over at 336k, ahead of 380k; no file over 500 KB; no compact matcher at the root"
   ],
   "checks": {
     "instructs": "pass",
@@ -28,19 +25,17 @@
     "compact-hook": "guidance (carried role; the issuer holds that check)"
   },
   "guidance": [
-    "R16 line added (1f0ff25): met.",
-    "Retired keys: this repository's own convention is site/keys/<name>-N.json (cl-2.accountant-1, -2, -3; cl-8.accountant-1); checked, consistent. The cross-repository standard is JML's to settle.",
-    "setup.json updated_at from date -u (01:13Z): met."
+    "Retired keys elsewhere go to site/keys/retired/<name>-genN.json; this repository keeps them as site/keys/cl-2.accountant-N.json. Either works for the signer check; one convention across repositories makes clone checks simpler.",
+    "Compact hook: none at the root; carried role, so guidance; b.maestro takes hooks to infra."
   ],
   "conditions": [
     {
       "ref": "R1",
       "params": {
         "confirm": "lane",
-        "where": "its own session (session_01Kw9UwFcahcP7KD7pUYkFod)",
-        "record": "Dinis's words with time"
+        "where": "its own session (session_01Kw9UwBAGoPCpq2ngGgtz9o)"
       },
-      "text": "Dinis confirms the lane in its own session (.agent-setup.md 1.3)."
+      "text": "Dinis confirms the lane in its own session (never confirmed in any generation's own session)."
     }
   ],
   "cost": {
@@ -53,7 +48,8 @@
     "2026-12-07T23:23Z conditions carried to gen 3 by cl-2.abp gen 3 (key chain checked at source; role.md unchanged), protection block added",
     "2026-12-08T01:12Z carried to gen 4 by cl-2.abp gen 4: conditions (R1; R14 wording, new since the last review)",
     "2026-12-08T01:14Z re-check: R14 met (1f0ff25); conditions (R1 only)",
-    "2026-12-08T03:47Z carried to gen 5 by cl-2.abp gen 4: conditions (R1 only)"
+    "2026-12-08T03:47Z carried to gen 5 by cl-2.abp gen 4: conditions (R1 only)",
+    "2026-12-08T21:36Z gen 6 reviewed by cl-2.abp gen 5 (key chain d5151e3 by clone; role.md unchanged): conditions (R1 only)"
   ],
   "conditions_met": [
     {
@@ -192,6 +188,12 @@
       "agent": "cl-2.accountant@dinis, gen 4",
       "session": "https://claude.ai/code/session_01Kw9UwFYVPKmnu7tRiGeSMg",
       "checked_at": "2026-12-08T01:14Z",
+      "result": "conditions"
+    },
+    {
+      "agent": "cl-2.accountant@dinis, gen 5",
+      "session": "https://claude.ai/code/session_01Kw9UwFcahcP7KD7pUYkFod",
+      "checked_at": "2026-12-08T03:47Z",
       "result": "conditions"
     }
   ]
