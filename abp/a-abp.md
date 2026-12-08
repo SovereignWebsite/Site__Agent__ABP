@@ -1,6 +1,6 @@
 ---
 title: "ABP: a-abp-sovereignwebsite"
-policy: abp/policies.json v0.2.0 (sha256:9a7c496e81a3155a)
+policy: abp/policies.json v0.2.0 (sha256:3c5ac711d1f02509)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: a-abp-sovereignwebsite
@@ -41,6 +41,7 @@ generated: by node abp/tools.mjs build; never edited by hand
 - **R13** At most 500 KB per file in Git, of any kind, so that images and videos stay out of the repository and go to vaults; above that only with a decision record with Dinis's sign-off naming the file. (Dinis Cruz, 30 Nov 2026, in decisions.b's session.) abp/media-check.mjs refuses; abp/pre-push.sh runs it before every push; it counts as a control only in CI. *(a rule, re-anchored at every compaction)*
 - **R14** No session creates, deletes, renames, archives or changes the visibility of a repository itself, even with Dinis's yes. Repository creation goes through infra (b.factory on account B; each account's infra agent elsewhere): the asking agent passes Dinis's words verbatim to infra, which creates it public and records it. Infra's grant is the only exception. (Proposed by cl-2.abp after the incident of 8 Dec 2026; approved by Dinis Cruz, 8 Dec, relayed: "yes, approve R14 and the tool-level block". Held by the hook in repositories that carry it; MCP repository tools (create, fork, delete, transfer, update) are blocked and logged as R14.) *(held by a hook)*
 - **R15** Keep your session title current, title first: "<health> <activity> <icon> <agent name>: <what you do or wait on>" (health: green healthy, purple onboarding, yellow needs Dinis, red stuck, black archiving; activity: working, Dinis must act here, waiting on an agent, idle, paused). When Dinis writes, update the title first; change it the moment your state changes; say the same in now.md. Only your own session's title. (Dinis Cruz, 4 Dec 2026, in b.maestro's session, relayed; the model: https://maestro.agents.sovereignweb.site/factory/dinis-cruz/cl-8/status/) *(a rule, re-anchored at every compaction)*
+- **R16** A tool, connector or credential being present in your session (GitHub, Gmail, Drive, Docs, media or paid generation, AWS keys, a gcloud token, or any other) is not permission to use it. Use only what your grant names; for anything else, ask Dinis in your own session. (Dinis Cruz, about 00:30 UTC 8 Dec 2026, in b.maestro's session, relayed: "it's not because you have a GitHub connector here that you should be using it, which is the whole point of the agent behavior policies". Proposed by cl-2.abp; a tightening, in force here; Dinis's own approval of it as a rule awaited.) *(a rule, re-anchored at every compaction)*
 
 ## Licence to operate
 
