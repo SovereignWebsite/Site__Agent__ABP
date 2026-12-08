@@ -172,3 +172,4 @@
 - 21:19 cl-2.crm.sherpa gen 1 (session_01Kw9UwDyG6gV854eeFQXjtS; key 1f44caf): ABP conditions: R1, R14 inside a yes-gate in role.md, compact hook (new session).
 - 21:21 b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W; key chain f92e8a9/02eef4f by gen 12, 2584fd3 self, checked by clone): ABP conditions R4 (basis for the wake gen 12 created for it vs role.md line 33); 9 denials added. Found and fixed a faulty verify helper in my shell; re-checked every swap reviewed today: results stand.
 - 21:22 cl-2.crm.security gen 1 (session_01Kw9UwC37yC9vThbVF31qzq; key ab5958f): ABP conditions R1 and R14 wording (same yes-gate slip as sherpa: the start prompts likely share it).
+- 21:23 cl-2.crm.qa gen 1 (key d6e4974) and cl-2.crm.outreach gen 1 (key 4873bae): ABP conditions R1, R14 wording, compact hook. Correction: my messages to the issuer, b.maestro gen 13 and cl-2.crm.security said 21:27; they were sent at about 21:22 (guessed, not from date -u).
