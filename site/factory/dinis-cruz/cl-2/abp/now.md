@@ -89,3 +89,4 @@
 - 8 Dec 00:27 R14 and hook proposal sent to b.abp (delivered; its area last updated 25 Nov, may be inactive); b.maestro gives Dinis the decision.
 - 8 Dec 00:28 Dinis approved R14 and the tool-level block (b.maestro's session, ~00:27, relayed, checked 580662e); passed to b.abp; waiting on its commits.
 - 8 Dec 00:29 R14 live (b.abp, a231485, checked); incident closed on the policy side; R15 (title first) added by b.abp in the same commit.
+- 8 Dec 00:30 b.abp 0794c90 and e835eb6 checked (R14 approval recorded; MCP repository tools logged as R14).
