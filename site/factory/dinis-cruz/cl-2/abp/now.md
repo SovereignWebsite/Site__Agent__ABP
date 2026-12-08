@@ -104,3 +104,4 @@
 - 8 Dec 00:58 after-compact.sh now prints paths only (b.abp 75c60b5, signed, checked; ran here): no file text enters context through the hook (cl-2.security's guidance via the issuer).
 - 8 Dec 01:02 cl-2.licence-to-operate gen 6 (session_01Kw9UwBmuRh4HCUPBYeSx88; key e6e2bad signed by gen 5's, checked): ABP PASS carried, denials kept; compact hook present; guidance: gen 5 lasted about 30 minutes; its after-compact.sh already prints paths only (my first guidance on that withdrawn: checked the script after writing it).
 - 8 Dec 01:03 cl-2.crm.ux gen 1 and cl-2.crm.llm-dev gen 1 (Site__Agent__Conductor d992b04/cdcf375, 071f262/c9e90e6, checked): ABP conditions: R1 and the compact hook (none in Site__Agent__Conductor, waiting on the root's owner and Dinis); denials added.
+- 8 Dec 01:03 the two reviews written now: the 01:03 push carried only the now.md line (a denial pattern was over 80 characters and the script stopped before writing).
