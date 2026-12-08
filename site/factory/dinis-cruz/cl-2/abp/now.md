@@ -123,3 +123,4 @@
 - Cost: 3.10 USD, about 190k tokens of context (accountant's read, 01:11 UTC); paid tools: none; pushes today (8 Dec, cl-2.abp, all generations): 34.
 - 8 Dec 01:14 cl-2.accountant gen 4: R14 met (Site__Agent__Accountant 1f0ff25, checked at source); conditions R1 only. Its retired-key path follows that repository's own convention (checked).
 - 8 Dec 01:14 cl-2.security gen 6: R14 met (Site__Agent__Security 59b631e, checked at source); conditions R1 only; guidance on a time written ahead.
+- 8 Dec 01:16 cl-2.crm.designer gen 1: R14 met (Site__Agent__Design 8c3db6c, checked at source); conditions R1 and compact hook.
