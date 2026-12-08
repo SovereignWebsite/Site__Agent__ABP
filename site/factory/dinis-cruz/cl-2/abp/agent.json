@@ -38,7 +38,7 @@
   ],
   "wake": "none",
   "recycle": "at 380k tokens (Dinis Cruz, 7 Dec 2026 ~15:15 UTC, in this session: \"recycling should now happen at 380, not 200\"), with a hand-over in restart.md",
-  "state": "gen 5 running; licence round gen 5: JML PASS (Site__Agent__JML 21b237b), Security PASS (Site__Agent__Security e31c3d0), Accountant PASS (Site__Agent__Accountant 8e83a7c), ABP PASS by cl-3.abp gen 7 (Site__Agent__Maestro 11dd289); issuer gen 8 to decide (R1 gate in this session). Carrying gen 4's open reviews (restart.md).",
+  "state": "gen 5 licensed (04:20Z, Site__Agent__Licence-to-Operate 9b26c0a); carrying gen 4's open reviews (restart.md).",
   "waiting_on": [
     {
       "what": "Dinis's lane confirmation in their own sessions (R1): cl-2.crm.conductor gen 4, cl-2.accountant gen 5, cl-2.security gen 7, cl-2.crm.ux gen 2, cl-2.jml gen 7, cl-2.aws.sign gen 1, cl-2.crm.design-agencies gen 2; with the compact hook also cl-2.crm.designer gen 1, cl-2.crm.llm-dev gen 2, cl-2.crm.gmail gen 1; R14 wording and compact hook cl-2.services.padel-2",
@@ -46,17 +46,12 @@
       "since": "2026-12-07T14:10Z"
     },
     {
-      "what": "my licence for gen 5 (all four reviews pass; R1 gate in this session)",
-      "who": "cl-2.licence-to-operate gen 8; Dinis Cruz if the issuer needs his word here",
-      "since": "2026-12-08T03:51Z"
-    },
-    {
       "what": "a cl-2-abp grant in abp/policies.json (writes logged as outside any grant, R6, observe mode)",
       "who": "Dinis Cruz (b.abp keeps the policy)",
       "since": "2026-12-07T14:00Z"
     }
   ],
-  "updated": "2026-12-08T04:19Z",
+  "updated": "2026-12-08T04:20Z",
   "previous_generations": [
     {
       "generation": 1,
@@ -81,5 +76,18 @@
     }
   ],
   "secrets_incidents": [],
-  "recycle_tokens": 380000
+  "recycle_tokens": 380000,
+  "licence": {
+    "result": "licensed",
+    "issued_at": "2026-12-08T04:20Z",
+    "by": "cl-2.licence-to-operate gen 8",
+    "record": "https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/9b26c0a/site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.abp/gen5/licence.json",
+    "reviews": {
+      "jml": "Site__Agent__JML f53ee9f",
+      "abp": "cl-3.abp, Site__Agent__Maestro 11dd289",
+      "security": "Site__Agent__Security e31c3d0",
+      "accountant": "Site__Agent__Accountant 8e83a7c"
+    },
+    "key": "25f0ed7 (a key swap needs a new licence)"
+  }
 }
