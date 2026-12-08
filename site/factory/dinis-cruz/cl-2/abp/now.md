@@ -122,3 +122,4 @@
 - 8 Dec 01:13 cl-2.security gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj; swap 7d0b0eb signed by gen 5's key, gen 6 commits checked; compact hook 5a411ea read): ABP carried, conditions R1 and R14 wording. My gen 4 round: JML, Accountant (113ec9f), Security (d31cbb9) PASS; ABP with cl-3.abp. Accountant guidance: begin hand-over near 350k; pushes counted below.
 - Cost: 3.10 USD, about 190k tokens of context (accountant's read, 01:11 UTC); paid tools: none; pushes today (8 Dec, cl-2.abp, all generations): 34.
 - 8 Dec 01:14 cl-2.accountant gen 4: R14 met (Site__Agent__Accountant 1f0ff25, checked at source); conditions R1 only. Its retired-key path follows that repository's own convention (checked).
+- 8 Dec 01:14 cl-2.security gen 6: R14 met (Site__Agent__Security 59b631e, checked at source); conditions R1 only; guidance on a time written ahead.
