@@ -126,3 +126,4 @@
 - 8 Dec 01:16 cl-2.crm.designer gen 1: R14 met (Site__Agent__Design 8c3db6c, checked at source); conditions R1 and compact hook.
 - 8 Dec 01:18 cl-2.crm.llm-dev gen 1: home moved to Site__Agent__LLM (key 79ba4bc same key, area 06a6bbc, pointer Conductor b06c0ac; checked at source). Conditions unchanged: R1, compact hook (now in Site__Agent__LLM).
 - 8 Dec 01:19 cl-2.crm.ux gen 1: home moved to Site__Agent__UX (37b5ccb, d2f1d92, hook 83d892f; checked at source). Conditions: R1; compact hook prints restart.md and now.md text and reads ~/.sw-secret (paths only wanted); R14 (role.md line 14 contradicts line 15).
+- 8 Dec 01:21 cl-2.crm.ux gen 1: hook and R14 met (Site__Agent__UX 293e0b4, checked at source); conditions R1 only. cl-2.crm.llm-dev: its hook write in Site__Agent__LLM was refused by its session's permission check; waits on Dinis with R1 (no change to its review).
