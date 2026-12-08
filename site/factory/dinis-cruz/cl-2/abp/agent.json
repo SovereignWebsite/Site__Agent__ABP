@@ -38,25 +38,25 @@
   ],
   "wake": "none",
   "recycle": "at 380k tokens (Dinis Cruz, 7 Dec 2026 ~15:15 UTC, in this session: \"recycling should now happen at 380, not 200\"), with a hand-over in restart.md",
-  "state": "recycling at about 407k tokens (hand-over in restart.md); waiting for gen 5",
+  "state": "gen 5 running; licence round gen 5: JML PASS (Site__Agent__JML 21b237b), Security PASS (Site__Agent__Security e31c3d0), Accountant PASS (Site__Agent__Accountant 8e83a7c), ABP PASS by cl-3.abp gen 7 (Site__Agent__Maestro 11dd289); issuer gen 8 to decide (R1 gate in this session). Carrying gen 4's open reviews (restart.md).",
   "waiting_on": [
     {
-      "what": "Dinis's lane confirmation in their own sessions (R1): cl-2.crm.conductor gen 2, cl-2.accountant gen 3, cl-2.security gen 5, cl-2.jml gen 5, cl-2.crm.design-agencies gen 2, cl-2.crm.ux gen 1, cl-2.crm.llm-dev gen 1",
+      "what": "Dinis's lane confirmation in their own sessions (R1): cl-2.crm.conductor gen 4, cl-2.accountant gen 5, cl-2.security gen 7, cl-2.crm.ux gen 2, cl-2.jml gen 7, cl-2.aws.sign gen 1, cl-2.crm.design-agencies gen 2; with the compact hook also cl-2.crm.designer gen 1, cl-2.crm.llm-dev gen 2, cl-2.crm.gmail gen 1; R14 wording and compact hook cl-2.services.padel-2",
       "who": "the candidates",
       "since": "2026-12-07T14:10Z"
     },
     {
-      "what": "my licence round for gen 4 (security, JML mover, accountant; ABP by cl-3.abp)",
-      "who": "cl-2.licence-to-operate gen 6, cl-2.jml gen 5",
-      "since": "2026-12-08T01:06Z"
+      "what": "my licence for gen 5 (all four reviews pass; R1 gate in this session)",
+      "who": "cl-2.licence-to-operate gen 8; Dinis Cruz if the issuer needs his word here",
+      "since": "2026-12-08T03:51Z"
     },
     {
-      "what": "a cl-2-abp grant in abp/policies.json (get_session on candidates refused by the ABP hook, R4)",
-      "who": "Dinis Cruz",
+      "what": "a cl-2-abp grant in abp/policies.json (writes logged as outside any grant, R6, observe mode)",
+      "who": "Dinis Cruz (b.abp keeps the policy)",
       "since": "2026-12-07T14:00Z"
     }
   ],
-  "updated": "2026-12-08T03:52Z",
+  "updated": "2026-12-08T04:19Z",
   "previous_generations": [
     {
       "generation": 1,

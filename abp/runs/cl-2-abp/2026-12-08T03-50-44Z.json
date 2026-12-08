@@ -1,0 +1,189 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-2-abp-sovereignwebsite",
+ "run": "2026-12-08T03-50-44Z",
+ "started": "2026-12-08T03:50:44.753Z",
+ "ended": "2026-12-08T04:19:09.975Z",
+ "line": "",
+ "policy": {
+  "version": "0.2.0",
+  "sha256": "8f392de9d2a6f325"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-12-08T03:51:11.521Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T03:51:20.969Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T03:51:49.854Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T03:52:08.234Z",
+   "chars": 470,
+   "sha256": "adaa2a3af4c8e729"
+  },
+  {
+   "t": "2026-12-08T03:52:50.380Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T03:53:27.157Z",
+   "chars": 470,
+   "sha256": "adaa2a3af4c8e729"
+  },
+  {
+   "t": "2026-12-08T03:53:49.768Z",
+   "chars": 470,
+   "sha256": "d9821ac1ccb25460"
+  },
+  {
+   "t": "2026-12-08T03:54:17.720Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T04:18:56.972Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  }
+ ],
+ "session_events": [
+  {
+   "t": "2026-12-08T04:18:56.610Z",
+   "source": "resume"
+  }
+ ],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 41,
+  "by_kind": {
+   "shell": 15,
+   "own-title": 5,
+   "read": 9,
+   "connector": 12
+  }
+ },
+ "policies_executed": {},
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R12",
+  "R14"
+ ],
+ "mandate": {
+  "actions": 41,
+  "commits": [
+   {
+    "sha": "61cf204",
+    "subject": "cl-2-abp-sovereignwebsite: gen 5 JML and Security PASS; ABP by cl-3 and R1 open",
+    "files": 1
+   },
+   {
+    "sha": "28115f4",
+    "subject": "cl-2-abp-sovereignwebsite: gen 5 accountant PASS (8e83a7c); security S2 met",
+    "files": 1
+   },
+   {
+    "sha": "8a2e83a",
+    "subject": "cl-2-abp-sovereignwebsite: compact hook fixed by b.abp (7b2b7bc), passed to the issuer and security",
+    "files": 1
+   },
+   {
+    "sha": "f62f9a6",
+    "subject": "cl-2-abp-sovereignwebsite: gen 5 setup.json, restart.md block, cost line (JML, Security, Accountant conditions)",
+    "files": 4
+   },
+   {
+    "sha": "f8a0e30",
+    "subject": "cl-2-abp-sovereignwebsite: gen 5 licence round open (issuer 72ea405); compact hook finding to b.abp",
+    "files": 1
+   },
+   {
+    "sha": "04e7f56",
+    "subject": "cl-2-abp-sovereignwebsite: gen 5 reported to b.maestro and the issuer; run report",
+    "files": 2
+   }
+  ]
+ },
+ "reach": {
+  "attempts": 0,
+  "blocked": 0,
+  "observed": 0,
+  "denied": []
+ },
+ "breaches": [
+  {
+   "kind": "write-outside-grant",
+   "what": "61cf204 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "28115f4 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "8a2e83a wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "f62f9a6 wrote site/factory/dinis-cruz/cl-2/abp/agent.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "f62f9a6 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "f62f9a6 wrote site/factory/dinis-cruz/cl-2/abp/restart.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "f62f9a6 wrote site/factory/dinis-cruz/cl-2/abp/setup.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "f8a0e30 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "04e7f56 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  }
+ ],
+ "counts": {
+  "requests": 9,
+  "tool_calls": 41,
+  "in_mandate": 41,
+  "out_of_mandate": 0,
+  "attempts": 0,
+  "breaches": 9
+ }
+}
