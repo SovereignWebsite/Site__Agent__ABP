@@ -179,3 +179,4 @@
 - 21:27 cl-2.jml gen 8 (swap c3feb0a by gen 7's key, checked by clone): ABP conditions R1 only. cl-2.crm.qa R14 met (f377cfd); R1 and hook open.
 - 21:28 cl-2.crm.outreach R14 met (6c236b8, before my review reached it); R1 and hook open. All four Black Hat starts now have R14 right.
 - 21:30 my licence corrected by the issuer (fe3b6c5: generation 5; checked by clone); agent.json points to it. Issuer gen 9 re-opened: R13 (six licence.png files over 500 KB, b.maestro gen 13's re-rendered by gen 9).
+- 21:31 cl-2.crm.llm-dev gen 3 (swap cbe959a by gen 2's key, checked by clone): ABP conditions R1, compact hook (carried).
