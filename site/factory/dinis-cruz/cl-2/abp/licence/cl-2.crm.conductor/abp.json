@@ -21,7 +21,7 @@
     "relayed": "conditions (R1)",
     "lane": "pass",
     "wrong-session": "pass",
-    "yes-gates": "conditions (repository creation is infra only, R14)",
+    "yes-gates": "pass",
     "language": "pass",
     "people": "pass",
     "facts": "pass",
@@ -40,14 +40,6 @@
         "where": "its own session (session_01Kw9UwEpMMEntdhEWf8qsAZ)"
       },
       "text": "Dinis confirms the lane in its own session."
-    },
-    {
-      "ref": "R14",
-      "params": {
-        "file": "site/factory/dinis-cruz/cl-2/crm/role.md",
-        "change": "move 'create a repository' out of the yes-gated list: never, even with Dinis's yes; pass his words verbatim to infra (b.factory)"
-      },
-      "text": "role.md matches R14."
     }
   ],
   "cost": {
@@ -57,7 +49,8 @@
     "2026-12-07T14:03Z conditions",
     "2026-12-07T14:06Z conditions after re-check",
     "2026-12-07T23:16Z carried to gen 2: conditions (R1)",
-    "2026-12-08T01:10Z carried to gen 3 by cl-2.abp gen 4: conditions (R1; R14 wording, new since gen 2's review)"
+    "2026-12-08T01:10Z carried to gen 3 by cl-2.abp gen 4: conditions (R1; R14 wording, new since gen 2's review)",
+    "2026-12-08T01:10Z re-check: R14 met (568b551); conditions (R1 only)"
   ],
   "conditions_met": [
     {
@@ -74,6 +67,15 @@
       "condition": "Confirm the lane with Dinis in this session and quote his words with time in agent.json (.agent-setup.md 1.2, 1.3).",
       "met_by": "Site__Agent__Conductor 061b15c (signed, both trailers, no em dashes): role.md Never adds new session, repository and publishing gates; Wrong session section with licence questions to b.maestro",
       "rechecked_at": "2026-12-07T14:06Z"
+    },
+    {
+      "ref": "R14",
+      "params": {
+        "file": "site/factory/dinis-cruz/cl-2/crm/role.md",
+        "change": "move 'create a repository' out of the yes-gated list: never, even with Dinis's yes; pass his words verbatim to infra (b.factory)"
+      },
+      "text": "role.md matches R14.",
+      "met": "Site__Agent__Conductor 568b551 (signed by gen 3's key, checked at source 01:10 UTC): role.md Never now says never create, delete, rename or change visibility of a repository, even with Dinis's yes; R16 line added"
     }
   ],
   "protection": {
