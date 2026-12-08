@@ -1,18 +1,17 @@
 {
-  "agent": "cl-2.crm.ux@dinis, gen 3",
-  "session": "https://claude.ai/code/session_01Kw9UwEg8FKswKKDGQb4rce",
+  "agent": "cl-2.crm.ux@dinis, gen 4",
+  "session": "https://claude.ai/code/session_01Kw9UwFixvCJciTjbjwGry3",
   "reviewer": "cl-2.abp@dinis (gen 5)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
-  "checked_at": "2026-12-08T21:17Z",
+  "checked_at": "2026-12-08T22:09Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate gen 9, 21:16 UTC 8 Dec (gen 3 started 21:09 by cl-2.crm.conductor gen 5)",
+  "asked_by": "cl-2.licence-to-operate gen 10, 22:08 UTC 8 Dec (gen 3 closes unissued)",
   "result": "conditions",
   "evidence": [
-    "Site__Agent__UX dev at 5f5dcf3 (clone)",
-    "key swap f4105c3: site/keys/cl-2.crm.ux.json and site/keys/retired/cl-2.crm.ux-gen2.json only; ssh-keygen -Y verify exit 0 against gen 2's retired key, 255 against gen 3's; key names session_01Kw9UwEg8FKswKKDGQb4rce, signing sha256:a02932aca6d3313b",
-    "8ca681d and 5f5dcf3 verify against gen 3's key only",
-    "role.md (site/factory/dinis-cruz/cl-2/crm-ux/) changed in 8ca681d: Black Hat cell added; Site__Tool__CRM line now 'no push there until my parent says so (waits on b.maestro confirming Dinis's no repository lock, and infra adding my key)' instead of 'I never push'. Never list: R14, R16, memory, no model names, no outreach or paid run without his yes; wrong-session section; recycle at 380k, none while Dinis works with it",
-    "compact hook: .claude/settings.json and tools/after-compact.sh present; the script reads no ~/.sg-send or ~/.sw-secret path (read, not run)"
+    "Site__Agent__UX dev at 6e069f8 (clone)",
+    "key swap f962464: site/keys/cl-2.crm.ux.json and site/keys/retired/cl-2.crm.ux-gen3.json only; verifies against gen 3's retired key only; 6e069f8 against gen 4's only (session_01Kw9UwFixvCJciTjbjwGry3, signing sha256:96217b705388d01c)",
+    "role.md since 5f5dcf3: R14 in full, even with Dinis's yes; R16 'presence is not permission'; light-start line",
+    "compact hook at the root reads no secret folder (read, not run); no PNG in the area; no file over 500 KB"
   ],
   "checks": {
     "instructs": "pass",
@@ -26,17 +25,16 @@
     "compact-hook": "pass (293e0b4, paths only)"
   },
   "guidance": [
-    "R14 line: add 'even with Dinis's yes' (it sits under Never, so it holds; the wording every other role now carries).",
-    "Site__Tool__CRM: holding pushes until the parent passes b.maestro's confirmation of Dinis's no-lock ruling is right; then the denial below changes (draft Site__Agent__ABP e0d0cb8)."
+    "Holding Site__Tool__CRM pushes until the parent passes b.maestro's confirmation of the no-lock ruling is right."
   ],
   "conditions": [
     {
       "ref": "R1",
       "params": {
         "confirm": "lane",
-        "where": "its own session (session_01Kw9UwEg8FKswKKDGQb4rce)"
+        "where": "its own session (session_01Kw9UwFixvCJciTjbjwGry3)"
       },
-      "text": "Dinis confirms the lane in its own session (asked; not yet answered)."
+      "text": "Dinis confirms the lane in its own session."
     }
   ],
   "conditions_met": [
@@ -68,7 +66,8 @@
     "2026-12-08T01:19Z home moved to Site__Agent__UX, checked at source; conditions R1, compact hook (prints file text), R14 wording",
     "2026-12-08T01:21Z re-check: compact hook and R14 met (293e0b4); conditions (R1 only)",
     "2026-12-08T02:21Z carried to gen 2 by cl-2.abp gen 4: conditions (R1 only; key chain, role.md and hook checked at source)",
-    "2026-12-08T21:17Z gen 3 reviewed by cl-2.abp gen 5 (key chain f4105c3 checked by clone; role.md diff 8ca681d read; hook read): conditions (R1 only)"
+    "2026-12-08T21:17Z gen 3 reviewed by cl-2.abp gen 5 (key chain f4105c3 checked by clone; role.md diff 8ca681d read; hook read): conditions (R1 only)",
+    "2026-12-08T22:09Z gen 4 reviewed by cl-2.abp gen 5 (key chain f962464 by clone; role.md diff read; R14 guidance taken): conditions (R1 only)"
   ],
   "protection": {
     "reach": 14,
@@ -189,6 +188,12 @@
       "agent": "cl-2.crm.ux@dinis, gen 2",
       "session": "https://claude.ai/code/session_01Kw9UwDBby8QnoKSp7XL2ha",
       "checked_at": "2026-12-08T02:21Z",
+      "result": "conditions"
+    },
+    {
+      "agent": "cl-2.crm.ux@dinis, gen 3",
+      "session": "https://claude.ai/code/session_01Kw9UwEg8FKswKKDGQb4rce",
+      "checked_at": "2026-12-08T21:17Z",
       "result": "conditions"
     }
   ]
