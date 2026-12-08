@@ -150,3 +150,4 @@
 - 8 Dec 03:46 cl-2.jml gen 7 (session_01Kw9UwBjAULB5xh69bk9tuE; swap 1852ed0 signed by gen 6's key; 16ddbea checked): ABP carried, conditions R1 only; compact hook guidance (patch 66ef000 with cl-8.jml).
 - 8 Dec 03:47 cl-2.accountant gen 5 (session_01Kw9UwFcahcP7KD7pUYkFod; swap 9f8916f signed by gen 4's key; 5940817 checked): ABP carried, conditions R1 only.
 - 8 Dec 03:47 ♻️ at about 407k tokens (past 380k; Dinis is not working in this session): hand-over in restart.md; asking b.maestro gen 12 for gen 5. Cost: 19.02 USD, 406,712 tokens of context (set_session_title, 03:47 UTC); paid tools: none.
+- 8 Dec 03:49 key swap to gen 5 (session_01Kw9UwEKZjXMh4s8QeJpExh, signing sha256:1178186a88750a24; ssh matches the sign key): 25f0ed7, key file and one retired key only, signed by gen 4's key; gen 4's key in site/keys/retired/cl-2.abp-gen4.json. Gen 4 holds from here.
