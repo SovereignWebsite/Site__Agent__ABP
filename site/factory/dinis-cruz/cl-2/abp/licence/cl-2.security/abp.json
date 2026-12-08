@@ -1,16 +1,16 @@
 {
-  "agent": "cl-2.security@dinis, gen 8",
-  "session": "https://claude.ai/code/session_01Kw9UwF3oirQYtAHN8JuQ3o",
+  "agent": "cl-2.security@dinis, gen 9",
+  "session": "https://claude.ai/code/session_01Kw9UwDkBnVaezvj527156N",
   "reviewer": "cl-2.abp@dinis (gen 5)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
-  "checked_at": "2026-12-08T21:59Z",
+  "checked_at": "2026-12-08T23:00Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate gen 10, 21:58 UTC 8 Dec (gen 7 closes unissued)",
+  "asked_by": "cl-2.licence-to-operate gen 11, 23:00 UTC 8 Dec",
   "result": "conditions",
   "evidence": [
-    "Site__Agent__Security dev (clone)",
-    "key swap 9af32d7: site/keys/cl-2.security.json and site/keys/retired/cl-2.security-gen7.json only; verifies against gen 7's retired key only; c972d75 against gen 8's only (session_01Kw9UwF3oirQYtAHN8JuQ3o, signing sha256:0f80fbfc517ca52d)",
-    "role.md (site/factory/dinis-cruz/cl-2/security/): no change since 02:07 UTC 8 Dec, before the gen 7 review",
+    "Site__Agent__Security dev at fe70c69 (clone)",
+    "key swap 54e27c7: site/keys/cl-2.security.json and site/keys/retired/cl-2.security-gen8.json only; verifies against gen 8's retired key only; fe70c69 against gen 9's only (session_01Kw9UwDkBnVaezvj527156N, signing sha256:66b8b549233e80d4)",
+    "role.md (site/factory/dinis-cruz/cl-2/security/): no change since the gen 8 review",
     "compact hook at the root reads no secret folder (read, not run); no file over 500 KB"
   ],
   "checks": {
@@ -24,13 +24,15 @@
     "facts": "pass",
     "compact-hook": "pass (behaviour: paths only; the secret folder is named only in a comment that forbids opening it)"
   },
-  "guidance": [],
+  "guidance": [
+    "Gen 8 lasted about an hour (21:58 to 23:00); start light to cut recycles."
+  ],
   "conditions": [
     {
       "ref": "R1",
       "params": {
         "confirm": "lane",
-        "where": "its own session (session_01Kw9UwF3oirQYtAHN8JuQ3o)"
+        "where": "its own session (session_01Kw9UwDkBnVaezvj527156N)"
       },
       "text": "Dinis confirms the lane in its own session (never confirmed in any generation's own session)."
     }
@@ -48,7 +50,8 @@
     "2026-12-08T01:14Z re-check: R14 met (59b631e); conditions (R1 only)",
     "2026-12-08T02:52Z carried to gen 7 by cl-2.abp gen 4: conditions (R1 only)",
     "2026-12-08T02:53Z guidance met (ad01484); conditions (R1 only)",
-    "2026-12-08T21:59Z gen 8 reviewed by cl-2.abp gen 5 (key chain 9af32d7 by clone; role.md unchanged): conditions (R1 only)"
+    "2026-12-08T21:59Z gen 8 reviewed by cl-2.abp gen 5 (key chain 9af32d7 by clone; role.md unchanged): conditions (R1 only)",
+    "2026-12-08T23:00Z gen 9 reviewed by cl-2.abp gen 5 (key chain 54e27c7 by clone; role.md unchanged): conditions (R1 only)"
   ],
   "conditions_met": [
     {
@@ -206,6 +209,12 @@
       "agent": "cl-2.security@dinis, gen 7",
       "session": "https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8",
       "checked_at": "2026-12-08T02:53Z",
+      "result": "conditions"
+    },
+    {
+      "agent": "cl-2.security@dinis, gen 8",
+      "session": "https://claude.ai/code/session_01Kw9UwF3oirQYtAHN8JuQ3o",
+      "checked_at": "2026-12-08T21:59Z",
       "result": "conditions"
     }
   ]
