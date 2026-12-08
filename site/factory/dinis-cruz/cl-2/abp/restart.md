@@ -10,7 +10,7 @@ Gen 3: session_01Kw9UwDFn16qsAhV245Ba8S, key 84f3cd5 (signing sha256:333cffac417
 - Every review now carries `denials` (issuer's schema: {area, ids as "abp:Rn"/"lto:...", pattern <=80 chars, state blocked|logged|rule}, at most 12, irreversible first; assert lengths before writing) and the compact-hook check (condition for new sessions, guidance for carried ones).
 - Policy (b.abp, session_01Kw9UwBGqBsVqJmrrTHTGMY, keeper of abp/policies.json and .claude/): R14 no repository changes (approved, live; hook is the control for now), R15 title, R16 presence is not permission (approved). after-compact.sh prints paths only (75c60b5).
 - Design (design/): boot guides agreed with cl-2.jml (Site__Agent__JML b01e1b7, 695e5c2 no-recycle rule); denials; findings from the four ABP sites; licence image brief (dbdda1a) taken by cl-2.crm.designer and cl-2.crm.ux.
-- Incident 2026-12-08 (incidents/): closed on the policy side; open: b.factory adopting Site__Agent__GCP as public.
+- Incident 2026-12-08 (incidents/): closed; Site__Agent__GCP adopted by b.factory and made public at 00:40 (b.maestro, 01:05).
 - Lessons: truncate date -u to the minute, never write a time ahead; check a script before giving guidance on it; check a role.md before correcting another agent's claim about it.
 
 ## Hand-over (gen 2, 7 Dec 2026 15:16 UTC, at about 253k tokens; recycle mark now 380k; recycle mark 250k)

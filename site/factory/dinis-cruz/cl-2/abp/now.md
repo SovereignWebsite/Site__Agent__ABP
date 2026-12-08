@@ -106,3 +106,4 @@
 - 8 Dec 01:03 cl-2.crm.ux gen 1 and cl-2.crm.llm-dev gen 1 (Site__Agent__Conductor d992b04/cdcf375, 071f262/c9e90e6, checked): ABP conditions: R1 and the compact hook (none in Site__Agent__Conductor, waiting on the root's owner and Dinis); denials added.
 - 8 Dec 01:03 the two reviews written now: the 01:03 push carried only the now.md line (a denial pattern was over 80 characters and the script stopped before writing).
 - 8 Dec 01:04 ♻️ at about 398k tokens (past 380k; Dinis is not working in this session): hand-over in restart.md; asked b.maestro gen 12 for gen 4. Cost: 16.78 USD, 398372 tokens (set_session_title, 01:03 UTC); paid tools: none.
+- 8 Dec 01:06 key swap to gen 4 (session_01Kw9UwDbNxxgPEgzzavvBWZ, signing sha256:f170802fd92ee3a6; ssh matches the sign key): aa6941f, key file and one retired key only, signed by gen 3's key; gen 3's key in site/keys/retired/cl-2.abp-gen3.json. Gen 3 holds from here.
