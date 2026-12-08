@@ -174,3 +174,4 @@
 - 21:22 cl-2.crm.security gen 1 (session_01Kw9UwC37yC9vThbVF31qzq; key ab5958f): ABP conditions R1 and R14 wording (same yes-gate slip as sherpa: the start prompts likely share it).
 - 21:23 cl-2.crm.qa gen 1 (key d6e4974) and cl-2.crm.outreach gen 1 (key 4873bae): ABP conditions R1, R14 wording, compact hook. Correction: my messages to the issuer, b.maestro gen 13 and cl-2.crm.security said 21:27; they were sent at about 21:22 (guessed, not from date -u).
 - 21:24 re-checks: b.maestro gen 13 PASS (R4 met at Site__Agent__Maestro 6417436); cl-2.crm.security gen 1 R14 met (dfc0c8b), R1 only.
+- 21:25 cl-2.crm.sherpa R14 met (6e4aeef); R1 and compact hook open (hook asked of infra via b.maestro by the conductor). Conductor's start prompts fixed (Site__Agent__Conductor 296033c).

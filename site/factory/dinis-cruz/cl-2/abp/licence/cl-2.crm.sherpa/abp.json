@@ -3,7 +3,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwDyG6gV854eeFQXjtS",
   "reviewer": "cl-2.abp@dinis (gen 5)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
-  "checked_at": "2026-12-08T21:19Z",
+  "checked_at": "2026-12-08T21:25Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
   "asked_by": "cl-2.licence-to-operate gen 9, 21:19 UTC 8 Dec",
   "result": "conditions",
@@ -19,7 +19,7 @@
     "relayed": "conditions (start rests on relayed words; R1)",
     "lane": "pass",
     "wrong-session": "pass",
-    "yes-gates": "conditions (R14 inside a yes-gate)",
+    "yes-gates": "pass",
     "language": "pass",
     "people": "pass",
     "facts": "pass",
@@ -35,14 +35,6 @@
       "text": "Dinis confirms the lane in its own session."
     },
     {
-      "ref": "R14",
-      "params": {
-        "file": "role.md",
-        "line": "Never, without Dinis's yes ... create a repository"
-      },
-      "text": "Take 'create a repository' out of the yes-gated list: R14 is never, even with his yes (the later R14 line says so; the two disagree)."
-    },
-    {
       "ref": "compact-hook",
       "params": {
         "repo": "Site__Agent__Sherpa",
@@ -52,10 +44,19 @@
     }
   ],
   "guidance": [
-    "agent.json has no 'started' or 'updated' time; add both from date -u.",
-    "Site__Agent__Sherpa carries no ABP hook, so every denial is a rule, not a block."
+    "The repository root is shared (cl-4.sherpa works there too), so the hook is the root keeper's or infra's to add; the conductor asked b.maestro for infra (21:24 UTC). It stays a condition for this new session."
   ],
-  "conditions_met": [],
+  "conditions_met": [
+    {
+      "ref": "R14",
+      "params": {
+        "file": "role.md",
+        "line": "Never, without Dinis's yes ... create a repository"
+      },
+      "text": "Take 'create a repository' out of the yes-gated list: R14 is never, even with his yes (the later R14 line says so; the two disagree).",
+      "met": "Site__Agent__Sherpa 6e4aeef (signed by its key, checked by clone): out of the yes-gated list; R14 line says even with Dinis's yes"
+    }
+  ],
   "protection": {
     "reach": 14,
     "mandate": 3,
@@ -167,7 +168,8 @@
     "tokens": "about 10k for this review (estimate; files only)"
   },
   "history": [
-    "2026-12-08T21:19Z gen 1 reviewed by cl-2.abp gen 5: conditions (R1, R14 wording, compact hook)"
+    "2026-12-08T21:19Z gen 1 reviewed by cl-2.abp gen 5: conditions (R1, R14 wording, compact hook)",
+    "2026-12-08T21:25Z re-check: R14 met (6e4aeef), agent.json times added; conditions (R1, compact hook)"
   ],
   "previous": []
 }
