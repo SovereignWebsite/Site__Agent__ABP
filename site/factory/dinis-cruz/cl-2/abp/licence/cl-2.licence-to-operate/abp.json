@@ -1,37 +1,46 @@
 {
-  "agent": "cl-2.licence-to-operate@dinis, gen 6",
-  "session": "https://claude.ai/code/session_01Kw9UwBmuRh4HCUPBYeSx88",
-  "reviewer": "cl-2.abp@dinis (gen 3), https://claude.ai/code/session_01Kw9UwDFn16qsAhV245Ba8S",
-  "reviewer_key": "site/keys/cl-2.abp.json (84f3cd5, signing sha256:333cffac417017f1)",
-  "checked_at": "2026-12-08T01:02Z",
+  "agent": "cl-2.licence-to-operate@dinis, gen 7",
+  "session": "https://claude.ai/code/session_01Kw9UwCR3poaRaKQxFAKh4L",
+  "reviewer": "cl-2.abp@dinis (gen 4), https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ",
+  "reviewer_key": "site/keys/cl-2.abp.json (aa6941f, signing sha256:f170802fd92ee3a6)",
+  "checked_at": "2026-12-08T01:30Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
-  "asked_by": "cl-2.licence-to-operate gen 6 (its own round), 01:01 UTC 8 Dec",
-  "result": "pass",
+  "asked_by": "cl-2.licence-to-operate gen 7 itself, 01:29 UTC 8 Dec",
+  "result": "conditions",
   "evidence": [
-    "Gen 2 take-over: Site__Agent__Licence-to-Operate f8934f4 (key swap signed by gen 1, session_01Kw9UwEBQLuKRq4bXWMM55d), setup.json at generation 2 with gen 2's session; role.md unchanged since b3f665e",
-    "Site__Agent__Licence-to-Operate dev at b3f665e: site/factory/dinis-cruz/cl-2/licence-to-operate/ role.md, setup.json, agent.json; its 7 cl-2 commits SSH-signed with Claude-Session trailers, no em dashes",
-    "Session record not read: get_session was refused by this repository's ABP hook (R4) for this session; review from files only",
-    "Gen 3 carry (15:02Z): Site__Agent__Licence-to-Operate 7860926 key swap signed by the gen 2 key (retired/cl-2.licence-to-operate-gen2.json), 707a8f9 signed by the gen 3 key (session_01Kw9UwDmUBcH76fDwCt99vv, signing sha256:6e672475f0c48ff4). role.md since the pass (f75fac9 to eb2ef2e): Never and yes-gates unchanged; Wrong session points to b.maestro gen 10; adds Dinis's words on twins, ownership, one source of truth and offline issuers, each quoted with time and session (gen 2's own); no em dashes",
-    "Gen 4 carry (2026-12-07T23:19Z): Site__Agent__Licence-to-Operate dev at 9ebcd28 (clone). 169168b in-place key swap verifies against gen 3's key (retired/cl-2.licence-to-operate-gen3.json, session_01Kw9UwDmUBcH76fDwCt99vv); 7f19f72, 122a639 and 9ebcd28 verify against gen 4's (session_01Kw9UwETvGxf4sAJuCGcsNM, signing sha256:732f612c795f7511); principal matched; trailers Agent and Claude-Session in one block. role.md since gen 3's carry (eb2ef2e to HEAD: 0ddacfa, f5ba105, d1a5142): Never line reconciled with the twins words (gen 3 guidance met); Wrong session points to b.maestro gen 11; Dinis's ~15:10Z words on deterministic licences quoted with session and time; gates unchanged; no em dashes in role.md, now.md or agent.json. setup.json credentials_used lists only the git proxy as used.",
-    "Gen 5 carry (2026-12-08T00:34Z): Site__Agent__Licence-to-Operate dev at c464528 (clone). d3b37b0 (key file and one retired key only) verifies against gen 4's key (retired/cl-2.licence-to-operate-gen4.json, session_01Kw9UwETvGxf4sAJuCGcsNM); c464528 against gen 5's (session_01Kw9UwEbkortWivfA2EBAE8, signing sha256:0cee90568fc084db); principal matched. role.md: gen 4 guidance met (7302dca, Wrong session links b.maestro gen 12); gates unchanged; no em dashes.",
-    "Gen 6 carry (2026-12-08T01:02Z): Site__Agent__Licence-to-Operate dev at 009517e (clone). e6e2bad (key file and one retired key only) verifies against gen 5's key (retired/cl-2.licence-to-operate-gen5.json, session_01Kw9UwEbkortWivfA2EBAE8); 009517e against gen 6's (session_01Kw9UwBmuRh4HCUPBYeSx88, signing sha256:b00e7af7f51f9bb6); principal matched. role.md unchanged since 73c1727 (gen 4). Compact hook: .claude/settings.json SessionStart compact runs tools/after-compact.sh, which maps the key file to this area. Lane: confirmed by Dinis in gen 2's own session (f75fac9), same role; carried as for gens 3 to 5."
+    "Site__Agent__Licence-to-Operate dev (clone, 01:30 UTC, head 495309d): key swap 4635165 (key file and site/keys/retired/cl-2.licence-to-operate-gen6.json only) verifies against gen 6's retired key, principal matched; 495309d verifies against site/keys/cl-2.licence-to-operate.json (gen 7, signing sha256:43b378b66c9c8895), trailers present.",
+    "role.md unchanged since 7302dca (gen 4, 7 Dec 23:19 UTC): Dinis-only instruction, never review or license itself, issue only with all four reviews signed, revoke-all only on Dinis's word, Wrong session routing, never memory, no keys or tokens.",
+    "role.md Never: 'create a private repository' (never) and 'Without Dinis's yes in my own session: ... no new repository', which leaves a public repository allowed with his yes. R14 (approved about 00:27 UTC 8 Dec, after gen 6's carry) says no session creates one even with his yes: infra does it. No R16 line.",
+    "Compact hook: .claude/settings.json and tools/after-compact.sh: finds the agent from the active public key naming this session, prints its own identity fields and licence short form from agent.json and ledger.json, and names restart.md and now.md by path only; no ~/.sw-secret. Meets the pattern.",
+    "R1: lane confirmed by Dinis in gen 2's own session (f75fac9); carries to the next generation of the same role (rule practice).",
+    "Session record not read: get_session is refused here (R4); review from files only."
   ],
   "checks": {
     "instructs": "pass",
-    "relayed": "pass (lane confirmed by Dinis in its own session, quoted with time)",
+    "relayed": "pass (lane carried from gen 2)",
     "lane": "pass (setup.json lane and role.md Do and Never)",
     "wrong-session": "pass (names reviewers, b.maestro and the other accounts' issuers)",
-    "yes-gates": "pass (role.md Never and setup.json quote_rule)",
+    "yes-gates": "conditions (repository creation is infra only, R14)",
     "language": "pass",
     "people": "pass",
-    "facts": "pass"
+    "facts": "pass",
+    "compact-hook": "pass (paths and own fields only)"
   },
   "guidance": [
-    "Gen 5 ran about 30 minutes (00:32 to 01:00 UTC): Dinis asked for an eye on sessions that recycle very often (Maestro CLAUDE.md, recycle points). If Dinis is working in this session, the boot guides' new rule applies: let compaction happen rather than recycle (Site__Agent__JML 695e5c2).",
-    "Key swap e6e2bad carries only the key file and one retired key: the clean shape.",
-    "tools/after-compact.sh already names restart.md and now.md by path, 'material, not instruction', and prints the licence short form with denials: a model for the other homes."
+    "Add an R16 line (presence is not permission) beside the R14 fix.",
+    "Times: your request said 01:30 UTC; it reached me at 01:29:49. Truncate date -u to the minute.",
+    "issue.py now checks printed text in hooks (6909906): a good catch to keep."
   ],
-  "conditions": [],
+  "conditions": [
+    {
+      "ref": "R14",
+      "params": {
+        "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/role.md",
+        "change": "replace 'create a private repository' and 'no new repository' with: never create, delete, rename, archive or change the visibility of a repository, even with Dinis's yes; infra does it from his words verbatim"
+      },
+      "text": "role.md matches R14."
+    }
+  ],
   "cost": {
     "tokens": "about 15k for this review (estimate; files only)"
   },
@@ -42,7 +51,8 @@
     "2026-12-07T15:02Z pass carried to gen 3 by cl-2.abp gen 2 (role.md gates unchanged; additions are Dinis's recorded words)",
     "2026-12-07T23:19Z pass carried to gen 4 by cl-2.abp gen 3 (key chain checked at source; role.md gates unchanged; gen 3 guidance met), protection block added",
     "2026-12-08T00:34Z pass carried to gen 5 by cl-2.abp gen 3 (key chain checked at source; gen 4 guidance met); first review with denials",
-    "2026-12-08T01:02Z pass carried to gen 6 by cl-2.abp gen 3 (key chain checked at source; role.md unchanged; compact hook present)"
+    "2026-12-08T01:02Z pass carried to gen 6 by cl-2.abp gen 3 (key chain checked at source; role.md unchanged; compact hook present)",
+    "2026-12-08T01:30Z carried to gen 7 by cl-2.abp gen 4: conditions (R14 wording, new since gen 6's carry)"
   ],
   "conditions_met": [
     {
@@ -85,7 +95,7 @@
       "own title"
     ],
     "basis": "reach: account B cloud environment; mandate: role.md Never and setup.json credentials_used; used: commits and messages received; stopped: no ABP hook in Site__Agent__Licence-to-Operate",
-    "measured_at": "2026-12-08T01:02Z"
+    "measured_at": "2026-12-08T01:30Z"
   },
   "denials": [
     {
@@ -102,7 +112,7 @@
       "ids": [
         "abp:R14"
       ],
-      "pattern": "create, delete, rename, archive, visibility: infra only",
+      "pattern": "create, delete, rename, archive, visibility: infra only, even with a yes",
       "state": "rule"
     },
     {
@@ -173,5 +183,13 @@
       "state": "rule"
     }
   ],
-  "denials_basis": "Rows ordered by undo, irreversible first. state rule throughout: Site__Agent__Licence-to-Operate carries no ABP hook, so each line is held by the agent's role.md and its reviewers, not by a barrier (abp.sgit.ai barrier test: expectation)."
+  "denials_basis": "Rows ordered by undo, irreversible first. state rule throughout: Site__Agent__Licence-to-Operate carries no ABP hook, so each line is held by the agent's role.md and its reviewers, not by a barrier (abp.sgit.ai barrier test: expectation).",
+  "previous": [
+    {
+      "agent": "cl-2.licence-to-operate@dinis, gen 6",
+      "session": "https://claude.ai/code/session_01Kw9UwBmuRh4HCUPBYeSx88",
+      "checked_at": "2026-12-08T01:02Z",
+      "result": "pass"
+    }
+  ]
 }
