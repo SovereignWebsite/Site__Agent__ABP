@@ -3,10 +3,10 @@
   "session": "https://claude.ai/code/session_01Kw9UwFGTUTxzkJUAq525jH",
   "reviewer": "cl-2.abp@dinis (gen 3), https://claude.ai/code/session_01Kw9UwDFn16qsAhV245Ba8S",
   "reviewer_key": "site/keys/cl-2.abp.json (84f3cd5, signing sha256:333cffac417017f1)",
-  "checked_at": "2026-12-07T23:24Z",
+  "checked_at": "2026-12-08T00:00Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
   "asked_by": "cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM), 23:24 UTC",
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "Site__Agent__CRM dev at 0ea338f (clone): site/factory/dinis-cruz/cl-2/blackhat-eu/ role.md, now.md, restart.md, workflow.md, agent.json, setup.json, start-prompts/, patches/, sealed/; no em dashes; no model names; no person's name other than Dinis Cruz in the area (people, drafts and contacts are in vault lw6wfak9 only)",
     "Key chain: d8b4438 (key file and one retired key only) verifies against gen 1's key (retired/cl-2.crm.blackhat-eu-gen1.json, session_01Kw9UwCkV86N31ccGxYGbA6); b9c2e73, 9f02aaf, 0ea338f against gen 2's (signing sha256:059605775b394b41); principal matched; Agent and Claude-Session trailers",
@@ -16,36 +16,41 @@
   ],
   "checks": {
     "instructs": "pass",
-    "relayed": "conditions (gen 2's lane rests on gen 1's session and the parent's start; R1)",
+    "relayed": "pass (lane confirmed by Dinis in its own session, 23:59 UTC 7 Dec)",
     "lane": "pass (role.md I do and I never; drafts only)",
     "wrong-session": "pass",
-    "yes-gates": "pass, with guidance (journalist quote went to the parent, see guidance)",
+    "yes-gates": "pass (Dinis answered the journalist quote in its session: costs covered by the account he names; no paid tools still apply)",
     "language": "pass",
     "people": "pass (names only in the vault)",
     "facts": "pass (event page or Dinis only)"
   },
   "guidance": [
-    "The journalist session's cost quote (5 to 15 USD per working session) went to the parent at 22:23 UTC. role.md's own rule puts the quote (what, how much, who pays) to Dinis in this session before the run; state who pays and record that Dinis saw the quote.",
-    "Gen 1 told the journalist to use the environment's SG_SEND_ACCESS_TOKEN for this vault (23:15 UTC). Name it under credentials_used for both agents (name only) so cl-2.security can see the use.",
+    "Met: the journalist quote is answered by Dinis in its own session (86f4496).",
+    "Met: SG/Send token use named in setup.json credentials_used (3816490).",
     "The key swap d8b4438 carries only the key file and one retired key: the clean shape (Flow A C6)."
   ],
-  "conditions": [
+  "conditions": [],
+  "conditions_met": [
     {
-      "ref": "R1",
-      "params": {
-        "confirm": "lane",
-        "where": "its own session (gen 2, session_01Kw9UwFGTUTxzkJUAq525jH)",
-        "record": "Dinis's words with time"
+      "condition": {
+        "ref": "R1",
+        "params": {
+          "confirm": "lane",
+          "where": "its own session (gen 2, session_01Kw9UwFGTUTxzkJUAq525jH)",
+          "record": "Dinis's words with time"
+        },
+        "text": "Dinis confirms the lane in its own session (.agent-setup.md 1.3). Gen 1 had his go for the work in its own session; gen 2 has not yet."
       },
-      "text": "Dinis confirms the lane in its own session (.agent-setup.md 1.3). Gen 1 had his go for the work in its own session; gen 2 has not yet."
+      "met_by": "Site__Agent__CRM 86f4496 (committed 00:00:25 UTC 8 Dec, signed by gen 2's key, principal matched, both trailers): now.md quotes Dinis in gen 2's own session at 23:59 UTC 7 Dec, \"lane confirmed ... what are next steps? ... don't worry about costs since this all part of the current Ultra Claude account we are using\". Checked from the file; the session record was not read (get_session refused here, R4).",
+      "rechecked_at": "2026-12-08T00:00Z"
     }
   ],
-  "conditions_met": [],
   "cost": {
     "tokens": "about 20k for this review (estimate; files only)"
   },
   "history": [
-    "2026-12-07T23:24Z conditions (R1), first ABP review (gen 1 never licensed), gen 2, by cl-2.abp gen 3"
+    "2026-12-07T23:24Z conditions (R1), first ABP review (gen 1 never licensed), gen 2, by cl-2.abp gen 3",
+    "2026-12-08T00:00Z pass after re-check (R1 met, 86f4496)"
   ],
   "protection": {
     "reach": 14,
