@@ -85,7 +85,7 @@
     {
       "id": "R14",
       "barrier": "hook",
-      "rule": "No session creates, deletes, renames, archives or changes the visibility of a repository itself, even with Dinis's yes. Repository creation goes through infra (b.factory on account B; each account's infra agent elsewhere): the asking agent passes Dinis's words verbatim to infra, which creates it public and records it. Infra's grant is the only exception. (Proposed by cl-2.abp after the incident of 8 Dec 2026; approved by Dinis Cruz, 8 Dec, relayed: \"yes, approve R14 and the tool-level block\". Held by the hook in repositories that carry it; MCP repository tools (create, fork, delete, transfer, update) are blocked and logged as R14.)"
+      "rule": "No session creates, deletes, renames, archives or changes the visibility of a repository itself, even with Dinis's yes. Repository creation goes through infra (b.factory on account B; each account's infra agent elsewhere): the asking agent passes Dinis's words verbatim to infra, which creates it public and records it. Infra's grant is the only exception. (Proposed by cl-2.abp after the incident of 8 Dec 2026; approved by Dinis Cruz, 8 Dec, relayed: \"yes, approve R14 and the tool-level block\". Held by the hook in repositories that carry it, which is the control for now (Dinis, 8 Dec, relayed: \"we need to control this (for now) via ABP\"; no GitHub organisation setting); MCP repository tools (create, fork, delete, transfer, update) are blocked and logged as R14.)"
     },
     {
       "id": "R15",
@@ -95,7 +95,7 @@
     {
       "id": "R16",
       "barrier": "rule",
-      "rule": "A tool, connector or credential being present in your session (GitHub, Gmail, Drive, Docs, media or paid generation, AWS keys, a gcloud token, or any other) is not permission to use it. Use only what your grant names; for anything else, ask Dinis in your own session. (Dinis Cruz, about 00:30 UTC 8 Dec 2026, in b.maestro's session, relayed: \"it's not because you have a GitHub connector here that you should be using it, which is the whole point of the agent behavior policies\". Proposed by cl-2.abp; a tightening, in force here; Dinis's own approval of it as a rule awaited.)"
+      "rule": "A tool, connector or credential being present in your session (GitHub, Gmail, Drive, Docs, media or paid generation, AWS keys, a gcloud token, or any other) is not permission to use it. Use only what your grant names; for anything else, ask Dinis in your own session. (Dinis Cruz, about 00:30 UTC 8 Dec 2026, in b.maestro's session, relayed: \"it's not because you have a GitHub connector here that you should be using it, which is the whole point of the agent behavior policies\". Proposed by cl-2.abp; approved by Dinis Cruz, about 00:54 UTC 8 Dec 2026, in b.maestro's session, relayed: \"yes, approve R16\".)"
     }
   ],
   "breakers": {

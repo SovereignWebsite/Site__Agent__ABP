@@ -13,7 +13,7 @@ MCP repository tools (create_repository, fork_repository) were already blocked b
 
 **Tested:** all ten write forms blocked (including the exact call b.maestro made: POST to orgs/SovereignWebsite/repos with private=true); reads of a repository, listing an organisation's repositories, check-runs, search, `curl` GETs and `git push origin dev` pass; a POST to a repository's issues is still logged (R7), not blocked.
 
-**Limits:** it covers only sessions in repositories that carry this hook. Infra (b.factory) has no grant here; when infra works in a hooked repository, its role needs `repo-admin` named as allowed, at Dinis's word. An account-wide rule outside the repositories (Claude Code permission settings or GitHub organisation settings: only owners create repositories) is Dinis's to set, and is the hard version of this.
+**Limits:** it covers only sessions in repositories that carry this hook. Infra (b.factory) has no grant here; when infra works in a hooked repository, its role needs `repo-admin` named as allowed, at Dinis's word. An account-wide rule outside the repositories (Claude Code permission settings or GitHub organisation settings) would be the hard version; Dinis, 8 Dec (relayed): "we need to control this (for now) via ABP", so the hook stays the control for now.
 
 
 **MCP tools (8 Dec, cl-2.abp asked):** an MCP tool named create, fork, delete, transfer or update _repository is now denied and logged as R14 (kind repo-admin, R3 noted), so repository attempts count under one rule. Tested: github create_repository and fork_repository blocked as R14; get_file_contents and claude-code-remote send_message pass; Gmail still blocked as R3.
