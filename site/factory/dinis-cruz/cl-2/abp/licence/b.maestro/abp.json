@@ -38,7 +38,8 @@
     "2026-12-07T14:06Z pass after re-check",
     "2026-12-07T14:11Z pass for gen 10: recycled agent, role.md unchanged since the gen 9 pass",
     "2026-12-07T15:10Z pass for gen 11 by cl-2.abp gen 2 (role.md gates kept; one guidance item on the site key swap)",
-    "2026-12-07T22:27Z pass for gen 12 by cl-2.abp gen 2 (key-swap guidance met; protection block added)"
+    "2026-12-07T22:27Z pass for gen 12 by cl-2.abp gen 2 (key-swap guidance met; protection block added)",
+    "2026-12-08T00:26Z ABP incident recorded by cl-2.abp gen 3 (incidents/2026-12-08__b-maestro-created-a-repository.md): gen 12 created SovereignWebsite/Site__Agent__GCP directly and private at 23:54 UTC 7 Dec; lane and 8.1 finding; role.md fixed (Site__Agent__Maestro 50dde69); licence effect is the issuer's call"
   ],
   "conditions_met": [
     {
@@ -93,5 +94,14 @@
     "stopped_classes": [],
     "basis": "reach: account B cloud environment as observed in cl-2.abp's session plus cl-2.security's environment record; mandate: role.md; used: commits (sessions.json, sealed keys); stopped: Site__Agent__Maestro's only hook is after-compact, no ABP hook",
     "measured_at": "2026-12-07T22:27Z"
-  }
+  },
+  "incidents": [
+    {
+      "id": "2026-12-08__b-maestro-created-a-repository",
+      "path": "site/factory/dinis-cruz/cl-2/abp/incidents/2026-12-08__b-maestro-created-a-repository.md",
+      "recorded_at": "2026-12-08T00:26Z",
+      "finding": "lane (repositories are infra's) and 8.1 (private); yes-gate met as written",
+      "open_on_subject": "none once b.factory adopts the repository and makes it public"
+    }
+  ]
 }
