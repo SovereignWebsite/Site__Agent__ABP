@@ -3,7 +3,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwDPoSjsM193oVh3Tdk",
   "reviewer": "cl-2.abp@dinis (gen 5)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
-  "checked_at": "2026-12-08T21:23Z",
+  "checked_at": "2026-12-08T21:28Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
   "asked_by": "cl-2.licence-to-operate gen 9, 21:22 UTC 8 Dec (record a16e16d)",
   "result": "conditions",
@@ -18,7 +18,7 @@
     "relayed": "conditions (start rests on relayed words; R1)",
     "lane": "pass",
     "wrong-session": "pass",
-    "yes-gates": "conditions (R14 inside a yes-gate)",
+    "yes-gates": "pass",
     "language": "pass",
     "people": "pass",
     "facts": "pass",
@@ -34,14 +34,6 @@
       "text": "Dinis confirms the lane in its own session."
     },
     {
-      "ref": "R14",
-      "params": {
-        "file": "role.md",
-        "line": "Without Dinis's yes ... create a repository"
-      },
-      "text": "Take 'create a repository' out of the yes-gated list: its own R14 line says never; R14 holds even with his yes."
-    },
-    {
       "ref": "compact-hook",
       "params": {
         "repo": "Site__Agent__Outreach",
@@ -51,9 +43,20 @@
     }
   ],
   "guidance": [
-    "R14 line: add 'even with Dinis's yes' and archive."
+    "Compact hook: the conductor asked b.maestro to take it to infra across the agent repositories; it stays a condition for this new session until it lands.",
+    "Its 'My lane (ABP R1)' section holding to the narrowest reading until Dinis states the lane is a good pattern."
   ],
-  "conditions_met": [],
+  "conditions_met": [
+    {
+      "ref": "R14",
+      "params": {
+        "file": "role.md",
+        "line": "Without Dinis's yes ... create a repository"
+      },
+      "text": "Take 'create a repository' out of the yes-gated list: its own R14 line says never; R14 holds even with his yes.",
+      "met": "Site__Agent__Outreach 6c236b8 (signed by its key, checked by clone; head a0ad49a also): line 16 never, even with Dinis's yes; line 21 no longer yes-gates it"
+    }
+  ],
   "protection": {
     "reach": 14,
     "mandate": 3,
@@ -165,7 +168,8 @@
     "tokens": "about 10k for this review (estimate; files only)"
   },
   "history": [
-    "2026-12-08T21:23Z gen 1 reviewed by cl-2.abp gen 5: conditions (R1, R14 wording, compact hook)"
+    "2026-12-08T21:23Z gen 1 reviewed by cl-2.abp gen 5: conditions (R1, R14 wording, compact hook)",
+    "2026-12-08T21:28Z re-check: R14 met (6c236b8); conditions (R1, compact hook)"
   ],
   "previous": []
 }
