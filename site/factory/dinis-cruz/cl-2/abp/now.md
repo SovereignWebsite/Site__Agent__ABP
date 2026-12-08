@@ -135,3 +135,4 @@
 - 8 Dec 01:31 cl-2.jml gen 6 (session_01Kw9UwDTQjbXcQFeQvFds7t; swap b3d6f03 signed by gen 5's key, gen 6 commits checked): ABP carried, conditions R1 and R14 wording; compact hook as guidance (patch 66ef000 via b.maestro).
 - 8 Dec 01:31 cl-2.licence-to-operate gen 7: R14 met (Site__Agent__Licence-to-Operate bba0eea, checked at source): ABP PASS.
 - 8 Dec 01:32 cl-2.jml gen 6: R14 met (Site__Agent__JML 505a72e, checked at source); conditions R1 only.
+- 8 Dec 01:33 Site__Agent__AWS hook fixed by cl-2.aws.dev (4ccbcc1, checked at source: paths and fingerprints only). cl-2.aws.sign gen 1: conditions R1 only.
