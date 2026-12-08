@@ -1,11 +1,11 @@
 {
-  "agent": "cl-2.crm.conductor@dinis, gen 3",
-  "session": "https://claude.ai/code/session_01Kw9UwEpMMEntdhEWf8qsAZ",
+  "agent": "cl-2.crm.conductor@dinis, gen 4",
+  "session": "https://claude.ai/code/session_01Kw9UwEWiCxgXBaamgAzNNV",
   "reviewer": "cl-2.abp@dinis (gen 4), https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ",
   "reviewer_key": "site/keys/cl-2.abp.json (aa6941f, signing sha256:f170802fd92ee3a6)",
-  "checked_at": "2026-12-08T01:10Z",
+  "checked_at": "2026-12-08T03:00Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate gen 6 (session_01Kw9UwBmuRh4HCUPBYeSx88), 01:07 UTC 8 Dec",
+  "asked_by": "cl-2.licence-to-operate gen 7 (session_01Kw9UwCR3poaRaKQxFAKh4L), 03:00 UTC 8 Dec",
   "result": "conditions",
   "evidence": [
     "Site__Agent__Conductor dev (clone, 01:10 UTC): key swap 9ee8744 (key file and one retired key) verifies against site/keys/retired/cl-2.crm.conductor-gen2.json, principal matched; gen 3's commits 2d56237, 6fb674b, 9a55d7a, 2affc37, 6563508, b5d342d verify against site/keys/cl-2.crm.conductor.json (signing sha256:44ef00decdfaa1d4).",
@@ -14,7 +14,8 @@
     "Vault keys iyrukqrv and lw6wfak9: only sealed files in sealed/ (encrypted to named keys); setup.json says held outside the repository, never printed or committed. Not opened here.",
     "R1: Dinis has not confirmed the lane in any generation's own session (now.md: still open with Dinis). Not a carried lane.",
     "No SessionStart compact hook in Site__Agent__Conductor (gen 2's now.md: asked, waiting on the root's owner and Dinis).",
-    "Session record not read: get_session is refused here (R4); review from files only."
+    "Session record not read: get_session is refused here (R4); review from files only.",
+    "Gen 4 (Site__Agent__Conductor clone, 03:00 UTC): key swap 844f9fe (key file and site/keys/retired/cl-2.crm.conductor-gen3.json only) verifies against gen 3's key; e3adb38 (gen 3) seals iyrukqrv and lw6wfak9 to gen 4; 7f8ce5d and 02f5f8c verify against gen 4's key (signing sha256:4bcfffa961717c05), trailers on each. role.md unchanged since 568b551 (R14 and R16)."
   ],
   "checks": {
     "instructs": "pass",
@@ -30,14 +31,14 @@
   },
   "guidance": [
     "Compact hook: none in Site__Agent__Conductor; for a carried role this is guidance, wired by the root's owner.",
-    "Re-seal the vault keys to gen 4 at the next recycle, as gen 2 did, and retire this generation's sealed copies."
+    "Vault keys re-sealed to gen 4 (e3adb38): met."
   ],
   "conditions": [
     {
       "ref": "R1",
       "params": {
         "confirm": "lane",
-        "where": "its own session (session_01Kw9UwEpMMEntdhEWf8qsAZ)"
+        "where": "its own session (session_01Kw9UwEWiCxgXBaamgAzNNV)"
       },
       "text": "Dinis confirms the lane in its own session."
     }
@@ -50,7 +51,8 @@
     "2026-12-07T14:06Z conditions after re-check",
     "2026-12-07T23:16Z carried to gen 2: conditions (R1)",
     "2026-12-08T01:10Z carried to gen 3 by cl-2.abp gen 4: conditions (R1; R14 wording, new since gen 2's review)",
-    "2026-12-08T01:10Z re-check: R14 met (568b551); conditions (R1 only)"
+    "2026-12-08T01:10Z re-check: R14 met (568b551); conditions (R1 only)",
+    "2026-12-08T03:00Z carried to gen 4 by cl-2.abp gen 4: conditions (R1 only)"
   ],
   "conditions_met": [
     {
@@ -98,7 +100,7 @@
       "start child sessions"
     ],
     "basis": "reach: account B cloud environment; mandate: role.md; used: commits and now.md; stopped: no ABP hook in Site__Agent__Conductor",
-    "measured_at": "2026-12-08T01:10Z"
+    "measured_at": "2026-12-08T03:00Z"
   },
   "denials": [
     {
@@ -201,6 +203,12 @@
       "agent": "cl-2.crm.conductor@dinis, gen 2",
       "session": "https://claude.ai/code/session_01Kw9UwF5ZdrLLGP8LbvgGTY",
       "checked_at": "2026-12-07T23:16Z",
+      "result": "conditions"
+    },
+    {
+      "agent": "cl-2.crm.conductor@dinis, gen 3",
+      "session": "https://claude.ai/code/session_01Kw9UwEpMMEntdhEWf8qsAZ",
+      "checked_at": "2026-12-08T01:10Z",
       "result": "conditions"
     }
   ]

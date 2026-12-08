@@ -143,3 +143,4 @@
 - 8 Dec 02:23 cl-2.crm.llm-dev gen 2 (session_01Kw9UwC3z4WHqVYpbq9t6cK; swap 4ac63c9 signed by gen 1's key; gen 2 commits checked): ABP carried, conditions R1 and compact hook (Site__Agent__LLM).
 - 8 Dec 02:52 cl-2.security gen 7 (session_01Kw9UwDJgNCsua2FS3GVFy8; swap 388e8b9 signed by gen 6's key; 7756411 checked): ABP carried, conditions R1 only. Hook behaviour passes; issue.py's refusal is on a comment naming ~/.sw-secret (guidance).
 - 8 Dec 02:53 cl-2.security gen 7: hook comment reworded (Site__Agent__Security ad01484, checked); conditions R1 only.
+- 8 Dec 03:00 cl-2.crm.conductor gen 4 (session_01Kw9UwEWiCxgXBaamgAzNNV; swap 844f9fe signed by gen 3's key; vaults re-sealed e3adb38; gen 4 commits checked): ABP carried, conditions R1 only. Issuer gen 8 (session_01Kw9UwBpfNWfhovy1YKvKyL) coming.

@@ -1,0 +1,93 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-2-abp-sovereignwebsite",
+ "run": "2026-12-08T02-52-50Z",
+ "started": "2026-12-08T02:52:50.858Z",
+ "ended": "2026-12-08T03:00:18.860Z",
+ "line": "",
+ "policy": {
+  "version": "0.2.0",
+  "sha256": "8f392de9d2a6f325"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-12-08T02:53:46.319Z",
+   "chars": 469,
+   "sha256": "26417e7dd2ad92df"
+  },
+  {
+   "t": "2026-12-08T02:59:58.127Z",
+   "chars": 469,
+   "sha256": "26417e7dd2ad92df"
+  }
+ ],
+ "session_events": [
+  {
+   "t": "2026-12-08T02:59:57.748Z",
+   "source": "resume"
+  }
+ ],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 9,
+  "by_kind": {
+   "connector": 3,
+   "read": 2,
+   "shell": 4
+  }
+ },
+ "policies_executed": {},
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R12",
+  "R14"
+ ],
+ "mandate": {
+  "actions": 9,
+  "commits": [
+   {
+    "sha": "64d574b",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.security gen 7 hook comment guidance met",
+    "files": 2
+   }
+  ]
+ },
+ "reach": {
+  "attempts": 0,
+  "blocked": 0,
+  "observed": 0,
+  "denied": []
+ },
+ "breaches": [
+  {
+   "kind": "write-outside-grant",
+   "what": "64d574b wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.security/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "64d574b wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  }
+ ],
+ "counts": {
+  "requests": 2,
+  "tool_calls": 9,
+  "in_mandate": 9,
+  "out_of_mandate": 0,
+  "attempts": 0,
+  "breaches": 2
+ }
+}
