@@ -3,25 +3,28 @@
   "session": "https://claude.ai/code/session_01Kw9UwCGMC2Fup3yrkdGsdi",
   "reviewer": "cl-2.abp@dinis (gen 3), https://claude.ai/code/session_01Kw9UwDFn16qsAhV245Ba8S",
   "reviewer_key": "site/keys/cl-2.abp.json (84f3cd5, signing sha256:333cffac417017f1)",
-  "checked_at": "2026-12-08T01:03Z",
+  "checked_at": "2026-12-08T01:19Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
   "asked_by": "cl-2.licence-to-operate gen 6 (session_01Kw9UwBmuRh4HCUPBYeSx88), 01:02 UTC 8 Dec",
   "result": "conditions",
   "evidence": [
     "Site__Agent__Conductor dev (clone, 01:02 UTC): key d992b04 (key file alone) and area cdcf375 verify against site/keys/cl-2.crm.ux.json (signing sha256:001b8d351cf3b060), principal matched. Area site/factory/dinis-cruz/cl-2/crm/ux/: role.md has Dinis-only instruction, the full yes-gates with the quote rule, R14 and R16 in its own words, Wrong session routing, never memory, no model names, recycle rule for sessions Dinis works in. No em dashes. Started 00:56 UTC by cl-2.crm.conductor gen 2 at Dinis's yes in b.maestro's session (relayed).",
     "Site__Agent__Conductor has no SessionStart compact hook; the candidate's now.md records it as blocked on the parent's side, waiting for Dinis's word.",
-    "Session record not read: get_session is refused here (R4); review from files only."
+    "Session record not read: get_session is refused here (R4); review from files only.",
+    "Home moved 8 Dec to SovereignWebsite/Site__Agent__UX dev (clone, 01:19 UTC): key 37b5ccb (key file alone, same key, signing sha256:001b8d351cf3b060), area d2f1d92 and compact hook 83d892f verify against site/keys/cl-2.crm.ux.json, principal matched, trailers on each.",
+    "role.md (crm-ux) line 15 says never create, delete, rename or change visibility of a repository (R14), but line 14 still lists 'create a repository' among things done with Dinis's yes: the two contradict.",
+    "Compact hook 83d892f: .claude/settings.json SessionStart 'compact' runs tools/after-compact.sh. It prints the top 40 lines of restart.md and 25 of now.md into context, and reads the label from ~/.sw-secret/bundle.json. The agreed pattern prints paths and public fingerprints only (hook output is read as standing instruction and those files quote other sessions; cl-2.security's rule, Site__Agent__Security 5a411ea, and Site__Agent__LtO after-compact.sh)."
   ],
   "checks": {
     "instructs": "pass",
     "relayed": "conditions (start rests on relayed words; R1)",
     "lane": "pass",
     "wrong-session": "pass",
-    "yes-gates": "pass",
+    "yes-gates": "conditions (line 14 contradicts R14 line 15)",
     "language": "pass",
     "people": "pass",
     "facts": "pass",
-    "compact-hook": "conditions (none in the home repository)"
+    "compact-hook": "conditions (hook present, prints file text)"
   },
   "guidance": [
     "role.md is a strong model: R14 and R16 in its own words, and the no-recycle rule for sessions Dinis works in."
@@ -39,10 +42,19 @@
     {
       "ref": "lto:compact-hook",
       "params": {
-        "repo": "SovereignWebsite/Site__Agent__Conductor",
-        "needs": "SessionStart compact hook mapping this area, paths only"
+        "repo": "SovereignWebsite/Site__Agent__UX",
+        "file": "tools/after-compact.sh",
+        "needs": "print paths and public fingerprints only, no file text; find the agent from an active public key in site/keys/ naming this session, not from ~/.sw-secret (pattern: Site__Agent__Security 5a411ea)"
       },
-      "text": "Home repository carries the after-compaction reload (Dinis, ~00:56 UTC 8 Dec, in cl-2.aws.dev's session, relayed). Wired by the root's owner; the candidate does not wire it alone."
+      "text": "Home repository's after-compaction reload prints paths only."
+    },
+    {
+      "ref": "R14",
+      "params": {
+        "file": "site/factory/dinis-cruz/cl-2/crm-ux/role.md",
+        "change": "drop 'create a repository' from the yes-gated line 14; line 15 already holds R14"
+      },
+      "text": "role.md matches R14 without contradiction."
     }
   ],
   "conditions_met": [],
@@ -50,7 +62,8 @@
     "tokens": "about 10k for this review (estimate; files only)"
   },
   "history": [
-    "2026-12-08T01:03Z conditions (R1, compact hook), first ABP review, by cl-2.abp gen 3"
+    "2026-12-08T01:03Z conditions (R1, compact hook), first ABP review, by cl-2.abp gen 3",
+    "2026-12-08T01:19Z home moved to Site__Agent__UX, checked at source; conditions R1, compact hook (prints file text), R14 wording"
   ],
   "protection": {
     "reach": 14,
@@ -69,8 +82,8 @@
       "session messages",
       "own title"
     ],
-    "basis": "reach: account B cloud environment; mandate: role.md; used: commits and now.md; stopped: no ABP hook in Site__Agent__Conductor",
-    "measured_at": "2026-12-08T01:03Z"
+    "basis": "reach: account B cloud environment; mandate: role.md; used: commits and now.md; stopped: no ABP hook in Site__Agent__UX",
+    "measured_at": "2026-12-08T01:19Z"
   },
   "denials": [
     {
@@ -159,5 +172,5 @@
       "state": "rule"
     }
   ],
-  "denials_basis": "Ordered irreversible first. state rule throughout: Site__Agent__Conductor carries no ABP hook."
+  "denials_basis": "Ordered irreversible first. state rule throughout: Site__Agent__UX carries no ABP hook."
 }
