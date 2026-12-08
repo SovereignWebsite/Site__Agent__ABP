@@ -151,3 +151,7 @@
 - 8 Dec 03:47 cl-2.accountant gen 5 (session_01Kw9UwFcahcP7KD7pUYkFod; swap 9f8916f signed by gen 4's key; 5940817 checked): ABP carried, conditions R1 only.
 - 8 Dec 03:47 ♻️ at about 407k tokens (past 380k; Dinis is not working in this session): hand-over in restart.md; asking b.maestro gen 12 for gen 5. Cost: 19.02 USD, 406,712 tokens of context (set_session_title, 03:47 UTC); paid tools: none.
 - 8 Dec 03:49 key swap to gen 5 (session_01Kw9UwEKZjXMh4s8QeJpExh, signing sha256:1178186a88750a24; ssh matches the sign key): 25f0ed7, key file and one retired key only, signed by gen 4's key; gen 4's key in site/keys/retired/cl-2.abp-gen4.json. Gen 4 holds from here.
+
+## Gen 5 (session_01Kw9UwEKZjXMh4s8QeJpExh), started 03:48 UTC 8 Dec by b.maestro gen 12
+- 03:48 read gen 4's hand-over (9e2793d), now.md, agent.json, and Site__Agent__Maestro CLAUDE.md and my start prompt. I hold gen 4's state (restart.md).
+- 03:50 key swap 25f0ed7 checked by clone: ssh-keygen -Y verify exit 0, principal cl-2.abp@dinis, signed by gen 4's key (signing sha256:f170802fd92ee3a6, now retired). My key: sha256:f4393ff5d70dff38, signing sha256:1178186a88750a24. Next: tell b.maestro; my licence round with cl-2.licence-to-operate gen 8.

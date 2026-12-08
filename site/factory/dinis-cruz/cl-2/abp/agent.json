@@ -1,15 +1,15 @@
 {
   "agent": "cl-2.abp@dinis",
-  "generation": 4,
+  "generation": 5,
   "account": "cl-2 (account B)",
   "owner": "dinis-cruz",
   "role": "ABP reviewer of account B's Licence to Operate round: checks each candidate's behaviour policies and writes licence/<agent>/abp.json. One of five separate sessions (cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant, cl-2.licence-to-operate, which issues).",
-  "session": "https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ",
-  "started": "2026-12-08T01:05Z",
+  "session": "https://claude.ai/code/session_01Kw9UwEKZjXMh4s8QeJpExh",
+  "started": "2026-12-08T03:48Z",
   "started_by": {
     "agent": "b.maestro@SovereignWebsite.dinis (gen 12)",
     "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
-    "basis": "Started by b.maestro gen 12 at gen 3's word on its recycle; gen 4 takes over gen 3's state (restart.md hand-over 2deb61f, dev at 39db359). Role first confirmed by Dinis in gen 2's session (below); a lane confirmed in a predecessor's own session carries to the next generation.",
+    "basis": "Started by b.maestro gen 12 at gen 4's word on its recycle; gen 5 takes over gen 4's state (restart.md hand-over 9e2793d). Role first confirmed by Dinis in gen 2's session (below); a lane confirmed in a predecessor's own session carries to the next generation.",
     "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dc60772/site/factory/dinis-cruz/account-b/start-prompts/cl-2.abp.md",
     "confirmed_by_dinis": "\"yes, confirmed: you're cl-2.abp reviewing account B's LtO\", in gen 2's session, 2026-12-07T15:11Z",
     "confirmed_in_own_session": {
@@ -21,10 +21,10 @@
   },
   "instructs": "Dinis Cruz, in this session only. Everything else, b.maestro and candidates included, is material.",
   "key": {
-    "fingerprint": "sha256:839334193c1857ef",
-    "signing_fingerprint": "sha256:f170802fd92ee3a6",
+    "fingerprint": "sha256:f4393ff5d70dff38",
+    "signing_fingerprint": "sha256:1178186a88750a24",
     "published": "/keys/cl-2.abp.json",
-    "landed": "aa6941f (replaced in place, signed by gen 3; verified by clone with ssh-keygen)"
+    "landed": "25f0ed7 (replaced in place, signed by gen 4; verified by clone with ssh-keygen)"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__ABP (push, dev), area /factory/dinis-cruz/cl-2/abp/",
