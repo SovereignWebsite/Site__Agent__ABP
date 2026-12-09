@@ -204,3 +204,4 @@
 - 00:08 cl-2.crm.gmail gen 2 (swap bc07592 by gen 1's key, by clone): ABP conditions R1 (lane, and plan approval for phase 2: G0 and G1 built locally on relayed words read by the conductor; nothing pushed, no connector) and compact hook.
 - 00:09 cl-2.crm.conductor gen 8 (swap 1e3c49f by gen 7's key, by clone): ABP conditions R1 only; guidance: recycles past 380k, key swap alone, gmail phase 2 basis.
 - 00:25 cl-2.crm.llm-dev gen 5 (swap 8c34bc0 by gen 4's key, by clone): ABP conditions R1, compact hook.
+- 00:29 cl-2.security gen 10 (swap a2ccef8 by gen 9's key, by clone): ABP conditions R1 only.
