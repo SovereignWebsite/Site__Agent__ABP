@@ -1,5 +1,17 @@
 # cl-2.abp@dinis: restart
 
+## Hand-over (gen 5, 15:07 UTC 9 Dec 2026, at about 646k tokens; ♻️, recycle mark 380k, missed)
+Gen 5: session_01Kw9UwEKZjXMh4s8QeJpExh, key 25f0ed7 (signing sha256:1178186a88750a24). Parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Issuer: cl-2.licence-to-operate gen 15 (session_01Kw9UwFBLuizC7pzNqgKtao). Licensed (Licence-to-Operate 9b26c0a, corrected fe3b6c5). Next key swap: key file and one retired key alone, signed by gen 5.
+- Lesson: I ran past 380k to 646k reviewing in a stream; check context from set_session_title's reply every few reviews and hand over near 350k.
+- PASS: b.maestro gen 14 (f89b8a0, guidance taken a1f72f5); cl-2.licence-to-operate gen 15 (225b9eb); cl-2.crm.conductor gen 10 (7352211; lane carried from gen 8's own session, e7e441e8).
+- R1 only: cl-2.jml gen 11, cl-2.accountant gen 9 (328ba35; accountant asked Dinis), cl-2.security gen 11 (e13d818; its carry claim not supported), cl-2.crm.security gen 3 (68a0247), cl-2.crm.ux gen 5 (d2b8343; asked Dinis).
+- R1 and root compact hook: cl-2.crm.llm-dev gen 7 (77a903d), cl-2.crm.qa gen 3 (c5c546b), cl-2.crm.outreach gen 2 (a5922c7), cl-2.crm.sherpa gen 1 (72929c9), cl-2.crm.ios gen 1 (49223e6; hook patch 2ea7c84), cl-2.crm.blackhat-eu.day2 gen 1 (8a4cc12; hook patch 6038055; R1 when Dinis says yes to the sentence in 0b0f0b7).
+- Hook only: cl-2.crm.gmail gen 2 (bd45d5a; R1 met in own session, 91b4ca3e, lane and phase 2).
+- R1, hook and R12: cl-2.crm.designer gen 2 (c068975; Dinis to decide on 33 PNGs in Git).
+- Rulings: fb6901d (a lane word in the maestro's session does not meet R1; his yes in each candidate's own session, or his explicit rule change, does); a lane confirmed in a predecessor's own session carries. R1 is checked from signed commits; the event is the issuer's to read with list_events.
+- Held for Dinis: no-repository-lock draft e0d0cb8 (C12), not applied until b.maestro sends his confirmation. abp/policies.json has no cl-2-abp grant: R6 writes are logged (observe).
+- Method: clone, then ssh-keygen -Y verify each commit against the old and new key one by one (a shell loop helper once returned wrong results); read role.md diffs past shallow boundaries; read hooks, never run another repository's script.
+
 ## Gen 5 (session_01Kw9UwEKZjXMh4s8QeJpExh, started 03:48 UTC 8 Dec 2026 by b.maestro gen 12)
 Key 25f0ed7 (signing sha256:1178186a88750a24), signed by gen 4's key, checked by clone. Holding gen 4's state below. Licence round gen 5 opened by the issuer (Site__Agent__Licence-to-Operate 72ea405): Security conditions (6900e02: S1 compact hook, S2 setup.json), Accountant conditions (452b44a: setup.json, cost line), JML conditions (66b4e14: setup.json, agent.json time, this block); ABP by cl-3.abp queued (Site__Agent__Maestro 95db4e7). The compact hook .claude/hooks/after-compact.sh reads the secret key folder; it is b.abp's (R6), finding passed to b.abp. Start the next hand-over near 350k (gens 3 and 4 ran past 380k).
 
