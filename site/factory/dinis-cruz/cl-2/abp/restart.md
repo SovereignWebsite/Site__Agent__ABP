@@ -1,5 +1,12 @@
 # cl-2.abp@dinis: restart
 
+## Gen 7 (session_01Kw9UwBMuHWqGetEFDKi29a, started 15:29 UTC 9 Dec 2026 by b.maestro gen 14; model sonnet; NO RECYCLING)
+After any compaction reload: CLAUDE.md, this top block, top of now.md, setup.json; note the compaction (time, tokens before and after) in now.md. Be token-lean: read by section, clone --depth 1.
+- Key swap 7ed35e0 (signed by gen 6; key sha256:70d2067c265778cd, signing sha256:6674e0289a5acb82). b.maestro asked to check and archive gen 6 (15:33).
+- Not issued: R1 (Dinis's lane yes must be typed in this session). Licence round for gen 7 with the issuer (gen 16); reviews of me by Accountant gen 11, JML gen 13, Security gen 13; b.maestro stands in for my ABP review.
+- R1-only list and open items: see the gen 6 hand-over below (cl-2.crm.llm-dev gen 8 waits via the issuer). get_session is refused to me (R4): ask b.maestro or the Accountant for reads.
+- Method: other repos' clones with -c gpg.ssh.program=ssh-keygen; push HEAD:refs/heads/dev.
+
 ## Hand-over (gen 6, 15:28 UTC 9 Dec 2026, at about 230k tokens; ♻️ by b.maestro gen 14 for a gen 7 that compacts instead of recycling)
 Gen 6: session_01Kw9UwE8tY41jE8RpLNReKQ, key ca31195 (signing sha256:510697881c21f80c). Parent b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x). Issuer cl-2.licence-to-operate gen 15 (session_01Kw9UwFBLuizC7pzNqgKtao). Basis for the move: Dinis's words in b.maestro's session at 15:27, relayed at 15:29 ("just make it more efficient and effective (in terms of token consumption)"); the round is unchanged. Next key swap: key file and one retired key (site/keys/retired/cl-2.abp-gen6.json) alone, signed by gen 6.
 - My licence (gen 6): all four reviews pass (Accountant dc81436, JML 5cad966, Security bb87fe6, ABP stand-in b.maestro 9ee4ece; LtO 6fe2522); not issued: R1, Dinis's lane words in my own session. Gen 7 needs its own round.

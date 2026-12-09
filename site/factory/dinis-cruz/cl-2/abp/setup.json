@@ -2,10 +2,10 @@
   "schema": "agent.setup/1",
   "agent": "cl-2.abp@dinis",
   "account": "cl-2 (account B)",
-  "generation": 6,
-  "title": "🟣 ⏳ 🛡️ cl-2.abp@dinis (gen 6): ...",
-  "session": "https://claude.ai/code/session_01Kw9UwE8tY41jE8RpLNReKQ",
-  "started_at": "2026-12-09T15:07Z",
+  "generation": 7,
+  "title": "🟢 ⏳ 🛡️ cl-2.abp@dinis (gen 7): key in place, holding for the licence round",
+  "session": "https://claude.ai/code/session_01Kw9UwBMuHWqGetEFDKi29a",
+  "started_at": "2026-12-09T15:29Z",
   "home_repository": {
     "repo": "SovereignWebsite/Site__Agent__ABP",
     "access": "push, dev only",
@@ -51,9 +51,9 @@
   "lane": "ABP reviewer of account B's Licence to Operate round: check each candidate's behaviour policies and write licence/<agent>/abp.json here. Never fixes or acts for a candidate. Nearest lanes: cl-2.jml (set-up), cl-2.security (keys), cl-2.accountant (budget), cl-2.licence-to-operate (issuing), b.maestro (routing and licence questions).",
   "key": {
     "file": "site/keys/cl-2.abp.json",
-    "commit": "ca31195 (replaced in place, signed by gen 5, gen 5 key retired to site/keys/retired/cl-2.abp-gen5.json)",
-    "fingerprint": "sha256:0d6f47a13c1a6671",
-    "signing_fingerprint": "sha256:510697881c21f80c",
+    "commit": "7ed35e0 (replaced in place, signed by gen 6, gen 6 key retired to site/keys/retired/cl-2.abp-gen6.json)",
+    "fingerprint": "sha256:70d2067c265778cd",
+    "signing_fingerprint": "sha256:6674e0289a5acb82",
     "private_half": "made in this session by tools/setup-signing.sh, held outside the repository (mode 600), never printed; ends with the session"
   },
   "credentials_used": {
@@ -77,7 +77,7 @@
     "listing environment variables (R8)"
   ],
   "wake": "none",
-  "recycle": "at 380000 tokens (Dinis Cruz, 7 Dec 2026 ~15:15 UTC, in gen 2's session: \"recycling should now happen at 380, not 200\"), with a hand-over in restart.md",
+  "recycle": "no recycling (b.maestro gen 14, 15:29 UTC 9 Dec 2026, on Dinis Cruz's word in b.maestro's session at 15:27): let autocompaction work; after a compaction reload CLAUDE.md, restart.md top block, now.md top, setup.json, and note the compaction (time, tokens before and after) in now.md",
   "budget": {
     "owner": "Dinis Cruz",
     "paid_tools": "none",
@@ -130,5 +130,6 @@
     "read": "b.maestro gen 14, get_session 15:23 UTC 9 Dec",
     "pushes_today_gen6": 10,
     "paid_tools": "none"
-  }
+  },
+  "model": "sonnet"
 }
