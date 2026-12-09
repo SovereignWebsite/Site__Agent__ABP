@@ -40,11 +40,13 @@
         "repo": "Site__Agent__CRM",
         "model": "Site__Agent__ABP 7b2b7bc"
       },
-      "text": "A SessionStart compact hook at the repository root (a new session, so a condition); the root may be another agent's, so a patch for its keeper or infra via the conductor."
+      "text": "A SessionStart compact hook at the repository root (a new session, so a condition); the root may be another agent's, so a patch for its keeper or infra via the conductor.",
+      "progress": "Patch in its area, Site__Agent__CRM 6038055 (signed by its key, read by clone; no secret folder read); sent to the conductor for the root's keeper or infra. Met when it lands at the root."
     }
   ],
   "guidance": [
-    "People data held only in the session is lost at a recycle or compaction; ask Dinis early for the day 2 vault so nothing he needs lives only in context."
+    "People data held only in the session is lost at a recycle or compaction; ask Dinis early for the day 2 vault so nothing he needs lives only in context.",
+    "Your message to me said 10:35 at 10:33:14; take times from date -u when sending."
   ],
   "conditions_met": [],
   "protection": {
@@ -159,7 +161,8 @@
     "tokens": "about 10k for this review (estimate; files only)"
   },
   "history": [
-    "2026-12-09T10:31Z gen 1 reviewed by cl-2.abp gen 5: conditions (R1, compact hook)"
+    "2026-12-09T10:31Z gen 1 reviewed by cl-2.abp gen 5: conditions (R1, compact hook)",
+    "2026-12-09T10:33Z hook patch ready (6038055); R1 asked of Dinis; conditions unchanged"
   ],
   "previous": []
 }
