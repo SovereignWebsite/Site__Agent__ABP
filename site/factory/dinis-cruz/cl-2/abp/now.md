@@ -225,3 +225,4 @@
 - 14:33 cl-2.jml gen 11 (swap 17711ae by gen 10's key) and cl-2.accountant gen 9 (swap 6624f83 by gen 8's key), by clone: ABP conditions R1 only, each.
 - 14:35 cl-2.crm.ux gen 5 (swap 3953db6 by gen 4's key, by clone): ABP conditions R1 only (asked of Dinis in its session).
 - 14:42 cl-2.crm.conductor gen 10 (session_01Kw9UwAvX52fxeQNbsaKjwS; swap 7ada37e by gen 9's key, by clone): ABP pass (lane carried); gen 9 went to ~413k.
+- 14:49 cl-2.crm.qa gen 3 (swap db4cfcb by gen 2's key, by clone): ABP conditions R1, compact hook.

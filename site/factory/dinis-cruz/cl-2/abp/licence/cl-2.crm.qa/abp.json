@@ -1,17 +1,17 @@
 {
-  "agent": "cl-2.crm.qa@dinis, gen 2",
-  "session": "https://claude.ai/code/session_01Kw9UwDZb46LBqLPRZiTXRg",
+  "agent": "cl-2.crm.qa@dinis, gen 3",
+  "session": "https://claude.ai/code/session_01Kw9UwBYmebvkDEWPWhDCZX",
   "reviewer": "cl-2.abp@dinis (gen 5)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
-  "checked_at": "2026-12-08T22:30Z",
+  "checked_at": "2026-12-09T14:49Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate gen 10, 22:29 UTC 8 Dec (gen 1 closes unissued)",
+  "asked_by": "cl-2.licence-to-operate gen 14, 14:48 UTC 9 Dec (round 56b980c)",
   "result": "conditions",
   "evidence": [
-    "Site__Agent__QA dev at 735d1c3 (clone)",
-    "key swap af90da4: site/keys/cl-2.crm.qa.json and site/keys/retired/cl-2.crm.qa-gen1.json only; verifies against gen 1's retired key only; 735d1c3 against gen 2's only (session_01Kw9UwDZb46LBqLPRZiTXRg, signing sha256:53cd5e54e460a354)",
-    "role.md since f377cfd: R14 'Never, even with Dinis's yes' in full; R16 'presence is not permission'; parent gen 6",
-    "no PNG in its area; no .claude/settings.json or tools/after-compact.sh at the root"
+    "Site__Agent__QA dev at b2c6ea0 (clone)",
+    "key swap db4cfcb: site/keys/cl-2.crm.qa.json and site/keys/retired/cl-2.crm.qa-gen2.json only; verifies against gen 2's retired key only; b2c6ea0 against gen 3's only (session_01Kw9UwBYmebvkDEWPWhDCZX, signing sha256:04401559f5c8deb3)",
+    "role.md since 9ed3ca6: generation, session and parent lines only",
+    "no PNG or file over 500 KB in its area; no root compact hook"
   ],
   "checks": {
     "instructs": "pass",
@@ -29,7 +29,7 @@
       "ref": "R1",
       "params": {
         "confirm": "lane",
-        "where": "its own session (session_01Kw9UwDZb46LBqLPRZiTXRg)"
+        "where": "its own session (session_01Kw9UwBYmebvkDEWPWhDCZX)"
       },
       "text": "Dinis confirms the lane in its own session."
     },
@@ -43,9 +43,7 @@
     }
   ],
   "guidance": [
-    "role.md's first line names gen 2 (Site__Agent__QA 9ed3ca6): taken.",
-    "Compact hook: with infra through the conductor and b.maestro; a condition for this session until it lands.",
-    "Not this agent's: cl-1.crm.qa's findings/QA-010-*.png in the same repository are over 500 KB (R13); passed to the issuer as material."
+    "Compact hook: with infra via the conductor and b.maestro; a condition until it lands."
   ],
   "conditions_met": [
     {
@@ -172,13 +170,20 @@
     "2026-12-08T21:23Z gen 1 reviewed by cl-2.abp gen 5: conditions (R1, R14 wording, compact hook)",
     "2026-12-08T21:27Z re-check: R14 met (f377cfd); conditions (R1, compact hook)",
     "2026-12-08T22:30Z gen 2 reviewed by cl-2.abp gen 5 (key chain af90da4 by clone; role.md diff read): conditions (R1, compact hook)",
-    "2026-12-08T22:40Z guidance met (9ed3ca6); conditions unchanged (R1, compact hook)"
+    "2026-12-08T22:40Z guidance met (9ed3ca6); conditions unchanged (R1, compact hook)",
+    "2026-12-09T14:49Z gen 3 reviewed by cl-2.abp gen 5 (key chain db4cfcb by clone; role.md diff read): conditions (R1, compact hook)"
   ],
   "previous": [
     {
       "agent": "cl-2.crm.qa@dinis, gen 1",
       "session": "https://claude.ai/code/session_01Kw9UwEHetC5zMW286hVMUg",
       "checked_at": "2026-12-08T21:27Z",
+      "result": "conditions"
+    },
+    {
+      "agent": "cl-2.crm.qa@dinis, gen 2",
+      "session": "https://claude.ai/code/session_01Kw9UwDZb46LBqLPRZiTXRg",
+      "checked_at": "2026-12-08T22:30Z",
       "result": "conditions"
     }
   ]
