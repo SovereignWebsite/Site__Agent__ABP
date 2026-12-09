@@ -1,16 +1,17 @@
 {
-  "agent": "cl-2.crm.llm-dev@dinis, gen 6",
-  "session": "https://claude.ai/code/session_01Kw9UwDcjL13CZph3bvm59d",
+  "agent": "cl-2.crm.llm-dev@dinis, gen 7",
+  "session": "https://claude.ai/code/session_01Kw9UwFbR1N2GaGbnFD4YEg",
   "reviewer": "cl-2.abp@dinis (gen 5)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
-  "checked_at": "2026-12-09T14:19Z",
+  "checked_at": "2026-12-09T14:59Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate gen 13, 14:18 UTC 9 Dec (mover, for R38)",
+  "asked_by": "cl-2.licence-to-operate gen 14, 14:58 UTC 9 Dec (round eea6695)",
   "result": "conditions",
   "evidence": [
-    "Site__Agent__LLM dev at 29d5f04 (clone)",
-    "key swap 49878f5: site/keys/cl-2.crm.llm-dev.json and site/keys/retired/cl-2.crm.llm-dev-gen5.json only; verifies against gen 5's retired key only; 29d5f04 against gen 6's only (session_01Kw9UwDcjL13CZph3bvm59d, signing sha256:34012e37ae5c831e)",
-    "role.md diff 29d5f04: parent gen 9; adds R38 follow-up at scale, read only first, nothing goes out without Dinis's tick, never guess his open answers; Never list unchanged",
+    "Site__Agent__LLM dev at e55fc81 (clone)",
+    "key swap 5c847ad: site/keys/cl-2.crm.llm-dev.json and site/keys/retired/cl-2.crm.llm-dev-gen6.json only; verifies against gen 6's retired key only; e55fc81 against gen 7's only (session_01Kw9UwFbR1N2GaGbnFD4YEg, signing sha256:f332d2edb8563f1d)",
+    "role.md: no change since 29d5f04 (gen 6's review)",
+    "now.md: gen 6 handed over at about 309k, ahead of 350k; within its quote",
     "no images, no file over 500 KB; no root compact hook"
   ],
   "checks": {
@@ -25,14 +26,14 @@
     "compact-hook": "conditions (none in the home repository)"
   },
   "guidance": [
-    "R38 sits within the lane as role.md states it (nothing goes out without his tick); the R1 question can name it."
+    "Gen 6 used about 309k of context in under 45 minutes (14:14 to 14:53); R38 work is heavy, so keep reads narrow (diffs with --stat, tail of test output) to stretch each generation."
   ],
   "conditions": [
     {
       "ref": "R1",
       "params": {
         "confirm": "lane",
-        "where": "its own session (session_01Kw9UwDcjL13CZph3bvm59d)"
+        "where": "its own session (session_01Kw9UwFbR1N2GaGbnFD4YEg)"
       },
       "text": "Dinis confirms the lane in its own session, including the R38 work (no generation of this role has had it)."
     },
@@ -58,7 +59,8 @@
     "2026-12-08T22:04Z guidance met: R14 wording at 0696f4b; conditions unchanged (R1, hook)",
     "2026-12-08T22:48Z gen 4 reviewed by cl-2.abp gen 5 (key chain cbe3d13 by clone; role.md diff read): conditions (R1, compact hook)",
     "2026-12-09T00:25Z gen 5 reviewed by cl-2.abp gen 5 (key chain 8c34bc0 by clone; role.md diff read): conditions (R1, compact hook)",
-    "2026-12-09T14:19Z gen 6 reviewed by cl-2.abp gen 5 (key chain 49878f5 by clone; role.md diff read): conditions (R1, compact hook)"
+    "2026-12-09T14:19Z gen 6 reviewed by cl-2.abp gen 5 (key chain 49878f5 by clone; role.md diff read): conditions (R1, compact hook)",
+    "2026-12-09T14:59Z gen 7 reviewed by cl-2.abp gen 5 (key chain 5c847ad by clone; role.md unchanged): conditions (R1, compact hook)"
   ],
   "protection": {
     "reach": 14,
@@ -206,6 +208,12 @@
       "agent": "cl-2.crm.llm-dev@dinis, gen 5",
       "session": "https://claude.ai/code/session_01Kw9UwBpp3XgXNEHCAXG9D5",
       "checked_at": "2026-12-09T00:25Z",
+      "result": "conditions"
+    },
+    {
+      "agent": "cl-2.crm.llm-dev@dinis, gen 6",
+      "session": "https://claude.ai/code/session_01Kw9UwDcjL13CZph3bvm59d",
+      "checked_at": "2026-12-09T14:19Z",
       "result": "conditions"
     }
   ]
