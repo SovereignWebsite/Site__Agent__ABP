@@ -10,7 +10,7 @@ Gen 5: session_01Kw9UwEKZjXMh4s8QeJpExh, key 25f0ed7 (signing sha256:1178186a887
 - Lesson: I ran past 380k to 646k reviewing in a stream; check context from set_session_title's reply every few reviews and hand over near 350k.
 - PASS: b.maestro gen 14 (f89b8a0, guidance taken a1f72f5); cl-2.licence-to-operate gen 15 (225b9eb); cl-2.crm.conductor gen 10 (7352211; lane carried from gen 8's own session, e7e441e8).
 - R1 only: cl-2.jml gen 12 (gen 6, 15:19), cl-2.accountant gen 10 (gen 6, 15:23; gen 9 328ba35), cl-2.security gen 12 (gen 6, 15:14; gen 11 e13d818), cl-2.crm.security gen 3 (68a0247), cl-2.crm.ux gen 5 (d2b8343; asked Dinis).
-- R1 and root compact hook: cl-2.crm.llm-dev gen 7 (77a903d), cl-2.crm.qa gen 3 (c5c546b), cl-2.crm.outreach gen 2 (a5922c7), cl-2.crm.sherpa gen 1 (72929c9), cl-2.crm.ios gen 1 (49223e6; hook patch 2ea7c84), cl-2.crm.blackhat-eu.day2 gen 1 (8a4cc12; hook patch 6038055; R1 when Dinis says yes to the sentence in 0b0f0b7).
+- R1 and root compact hook: cl-2.crm.llm-dev gen 7 (77a903d), cl-2.crm.qa gen 3 (c5c546b), cl-2.crm.outreach gen 2 (a5922c7), cl-2.crm.sherpa gen 1 (72929c9), cl-2.crm.ios gen 1 (49223e6; hook patch 2ea7c84), cl-2.crm.blackhat-eu.day2 gen 1 (8a4cc12; R1 met 15:25, CRM 45e3467; hook patch 6038055 with infra).
 - cl-2.crm.security gen 4 (session_01Kw9UwDGH1S4YaU7n2DX3qd): conditions, R1 only (gen 6, 15:12 UTC).
 - Hook only: cl-2.crm.gmail gen 2 (bd45d5a; R1 met in own session, 91b4ca3e, lane and phase 2).
 - R1, hook and R12: cl-2.crm.designer gen 2 (c068975; Dinis to decide on 33 PNGs in Git).

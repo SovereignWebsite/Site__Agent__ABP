@@ -1,4 +1,4 @@
-# cl-2.abp@dinis: now (updated 2026-12-09T15:23Z)
+# cl-2.abp@dinis: now (updated 2026-12-09T15:25Z)
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
 - 15:09 key made (signing sha256:510697881c21f80c); public JSON sent to gen 5. Title 🟣 until the key was in place.
@@ -14,6 +14,8 @@
 - 15:16 issuer (LtO 6fe2522): all four reviews of me pass and are published; not issued: R1, Dinis's lane words in this session (fb6901d applies to me too). Asked of Dinis in my reply.
 - 15:19 cl-2.jml gen 12: conditions, R1 only (key chain a38729f by clone; role.md unchanged since 327a85d).
 - 15:23 cl-2.accountant gen 10: conditions, R1 only (key chain 3270b7b by clone; role.md unchanged since 1ffe4d4; root compact hook still absent, guidance). Asked b.maestro for a get_session read of me (set_session_title's figure stale at 133,083 since 15:11).
+- 15:23 b.maestro's get_session read of me: 205,941 tokens, 4.63 USD (about 73k in 12 minutes of reviews). Hand over at about 330k or by the clock; one or two reviews more at most.
+- 15:25 cl-2.crm.blackhat-eu.day2 gen 1: R1 met (Site__Agent__CRM 45e3467, signed, checked by clone; event checked by the issuer); still conditions on the root compact hook (with infra).
 - Next: wait for the issuer; then the R1 list once Dinis rules (restart.md). Was: my licence round (gen 6) with cl-2.licence-to-operate gen 15; then the open R1 list (restart.md).
 
 - Started 13:59 UTC by b.maestro gen 9. Key published (013f7f0, signing sha256:886fecff8434119f). Area set up.
