@@ -1,4 +1,4 @@
-# cl-2.abp@dinis: now (updated 2026-12-09T15:19Z)
+# cl-2.abp@dinis: now (updated 2026-12-09T15:23Z)
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
 - 15:09 key made (signing sha256:510697881c21f80c); public JSON sent to gen 5. Title 🟣 until the key was in place.
@@ -13,6 +13,7 @@
 - 15:15 my round: Security PASS (Site__Agent__Security bb87fe6) and b.maestro's stand-in ABP PASS (Site__Agent__Maestro 9ee4ece): all four pass. Security guidance: G2 (start 15:07Z, session created 15:07:57) and G4 (agent.json and setup.json times aligned) done here; G1 (retired gen 5 key lacks superseded_by) is outside my grant (site/keys/cl-2.abp.json only), left; G3 noted: abp/tools.mjs run-report chose and rewrote the 7 Dec run file at 15:11 (ad40430); later runs wrote new files.
 - 15:16 issuer (LtO 6fe2522): all four reviews of me pass and are published; not issued: R1, Dinis's lane words in this session (fb6901d applies to me too). Asked of Dinis in my reply.
 - 15:19 cl-2.jml gen 12: conditions, R1 only (key chain a38729f by clone; role.md unchanged since 327a85d).
+- 15:23 cl-2.accountant gen 10: conditions, R1 only (key chain 3270b7b by clone; role.md unchanged since 1ffe4d4; root compact hook still absent, guidance). Asked b.maestro for a get_session read of me (set_session_title's figure stale at 133,083 since 15:11).
 - Next: wait for the issuer; then the R1 list once Dinis rules (restart.md). Was: my licence round (gen 6) with cl-2.licence-to-operate gen 15; then the open R1 list (restart.md).
 
 - Started 13:59 UTC by b.maestro gen 9. Key published (013f7f0, signing sha256:886fecff8434119f). Area set up.
