@@ -16,6 +16,7 @@
 - 16:19 cl-2.services.conductor gen 4 PASS (lane carries under fb6901d), key chain e3e1b1c by clone.
 - 16:22 re-check cl-2.devin.research gen 1 at 12fd0dc: conditions down to R1 and the root compact hook.
 - 16:27 cl-2.crm.llm-dev gen 10 CONDITIONS (R1 only), key chain 59fe514 by clone.
+- 16:32 cl-2.crm.conductor gen 12 CONDITIONS (R1), key chain 43cb1e9 by clone.
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14

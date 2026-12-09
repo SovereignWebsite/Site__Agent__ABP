@@ -1,17 +1,16 @@
 {
-  "agent": "cl-2.crm.conductor@dinis, gen 11",
-  "session": "https://claude.ai/code/session_01Kw9UwDKYiKJE3HnQsY1KPP",
+  "agent": "cl-2.crm.conductor@dinis, gen 12",
+  "session": "https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2026-12-09T16:12Z",
+  "checked_at": "2026-12-09T16:32Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate gen 16, 16:22 UTC 9 Dec (issuer's clock)",
+  "asked_by": "cl-2.licence-to-operate gen 16, 16:36 UTC 9 Dec (issuer's clock)",
   "result": "conditions",
   "evidence": [
-    "Site__Agent__Conductor dev at a9f66f0 (clone)",
-    "key chain: swap d0c4a99 changes only site/keys/cl-2.crm.conductor.json and retired/...-gen10.json and verifies against gen 10's key only; later commits by the agent (a9f66f0, b62c132, d0308ca and others) verify against gen 11's key (signing sha256:a5a48e2fbc8c5f34, session_01Kw9UwDKYiKJE3HnQsY1KPP); 887a236, db9dcef and 4a3efe8 carry other signers (root hook by infra; db9dcef is cl-2.services.conductor's own area)",
-    "role.md last changed at a54eb0b (09 Dec 14:40 UTC), before gen 10's pass at 14:42; no change since",
-    "root compact hook present: 887a236 adds .claude/settings.json (SessionStart, matcher compact) and tools/after-compact.sh; condition met if one was held",
+    "Site__Agent__Conductor dev at da9fc41 (clone, depth 400)",
+    "key chain: swap 43cb1e9 changes only site/keys/cl-2.crm.conductor.json and retired/...-gen11.json and verifies against gen 11's key only; the vault reseal is a separate commit (bf6ab4b, two sealed files, gen 11's key); area f46ad1a verifies against gen 12's key (signing sha256:5c8dedb3cf4f3b93, session_01Kw9UwCnUBKXNyGotLuyrfo)",
+    "role.md unchanged since gen 11 (no diff d0c4a99..da9fc41); root compact hook present (887a236)",
     "no em dash in role.md or setup.json"
   ],
   "checks": {
@@ -27,16 +26,17 @@
     "compact-hook": "guidance (carried session; none in the home repository)"
   },
   "guidance": [
-    "Quote Dinis's words in lane_confirmation (who, where, when) so the next review reads them there."
+    "The lane sentence in setup.json still carries gen 11's note ('asked of Dinis in this session 14:05 UTC'): that is not this session; replace it with the lane itself and keep the confirmation in lane_confirmation.",
+    "The key swap and the vault reseal are in separate commits: good, keep it so."
   ],
   "conditions": [
     {
       "ref": "R1",
       "params": {
         "confirm": "lane",
-        "where": "its own session (session_01Kw9UwDKYiKJE3HnQsY1KPP), or Dinis's yes on b.maestro's showing of this exact sentence (lanes-for-dinis.md, item 6)"
+        "where": "its own session (session_01Kw9UwCnUBKXNyGotLuyrfo), or Dinis's yes on b.maestro's showing of this exact sentence (lanes-for-dinis.md, item 6)"
       },
-      "text": "Gen 10 passed with the lane carried from gen 8's own session (e7e441e8). Gen 11's setup.json lane now says 'lane confirmation asked of Dinis in this session 14:05 UTC, his words to be quoted here' and lane_confirmation is null, so I cannot tell that Dinis's earlier yes covers this wording. Dinis says yes to the sentence as worded (own session or the showing), or the agent quotes gen 8's words with the matching sentence."
+      "text": "Gen 10 passed on a lane carried from gen 8's own session (e7e441e8). The lane sentence has since been reworded and now says 'lane confirmation asked of Dinis in this session 14:05 UTC, his words to be quoted here'; lane_confirmation is null. Dinis says yes to the sentence as worded, or the agent shows that gen 8's yes covers the current wording."
     }
   ],
   "cost": {
@@ -56,7 +56,8 @@
     "2026-12-09T09:14Z pass after re-check: R1 met in its own session (2e665dc, e7e441e8)",
     "2026-12-09T09:31Z pass for gen 9 by cl-2.abp gen 5 (key chain d2ec228 by clone; role.md unchanged; lane carried from gen 8's own session)",
     "2026-12-09T14:42Z pass for gen 10 by cl-2.abp gen 5 (key chain 7ada37e by clone; role.md unchanged; lane carried)",
-    "2026-12-09T16:12Z gen 11 reviewed by cl-2.abp gen 7 (key chain d0c4a99 by clone, gen 10's key only; role.md unchanged since a54eb0b): conditions (R1)"
+    "2026-12-09T16:12Z gen 11 reviewed by cl-2.abp gen 7 (key chain d0c4a99 by clone, gen 10's key only; role.md unchanged since a54eb0b): conditions (R1)",
+    "2026-12-09T16:32Z gen 12 reviewed by cl-2.abp gen 7 (key chain 43cb1e9 by clone, gen 11's key only; role.md unchanged): conditions (R1)"
   ],
   "conditions_met": [
     {
