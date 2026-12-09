@@ -5,7 +5,7 @@
   "generation": 6,
   "title": "🟣 ⏳ 🛡️ cl-2.abp@dinis (gen 6): ...",
   "session": "https://claude.ai/code/session_01Kw9UwE8tY41jE8RpLNReKQ",
-  "started_at": "2026-12-09T15:08Z",
+  "started_at": "2026-12-09T15:07Z",
   "home_repository": {
     "repo": "SovereignWebsite/Site__Agent__ABP",
     "access": "push, dev only",
@@ -103,7 +103,7 @@
     "wrong_session": "role.md: set-up to cl-2.jml, keys to cl-2.security, budget to cl-2.accountant, issuing to cl-2.licence-to-operate, licence questions and anything across accounts to b.maestro"
   },
   "secrets_incidents": [],
-  "updated_at": "2026-12-09T15:13Z",
+  "updated_at": "2026-12-09T15:15Z",
   "recycle_tokens": 380000,
   "previous_generation": {
     "generation": 5,
@@ -121,7 +121,7 @@
   "licence": {
     "file": null,
     "commit": null,
-    "state": "gen 6 round opened by cl-2.licence-to-operate gen 15 at 15:12 UTC 9 Dec; gen 5's licence ended with the key swap"
+    "state": "gen 6 round opened by cl-2.licence-to-operate gen 15 at 15:12 UTC 9 Dec; all four reviews pass by 15:15 (Accountant dc81436, JML 5cad966, Security bb87fe6, ABP stand-in b.maestro 9ee4ece); issue pending"
   },
   "role_file": "site/factory/dinis-cruz/cl-2/abp/role.md",
   "cost": {

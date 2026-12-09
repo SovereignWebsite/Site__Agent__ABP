@@ -1,6 +1,6 @@
-# cl-2.abp@dinis: now (updated 2026-12-09T15:14Z)
+# cl-2.abp@dinis: now (updated 2026-12-09T15:15Z)
 
-## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:08 UTC 9 Dec 2026 by b.maestro gen 14
+## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
 - 15:09 key made (signing sha256:510697881c21f80c); public JSON sent to gen 5. Title 🟣 until the key was in place.
 - 15:10 key swap ca31195 by gen 5, checked by clone (only the two key files; Good signature with gen 5's key, signing sha256:1178186a88750a24). b.maestro told to check it and archive gen 5. My message to b.maestro said 15:11; date -u read 15:10 (a minute ahead, corrected here).
 - get_session refused by the ABP hook (R4), not worked round. Gen 5 closed at archive at 61.23 USD and 671,186 tokens (cl-2.accountant's get_session read, 15:12 UTC).
@@ -10,7 +10,8 @@
 - 15:13 licence round (gen 6), opened by the issuer at 15:12: b.maestro stand-in ABP pass with conditions A1, A2 (Site__Agent__Maestro 7ec2b58; done: cost line above, gen 5 close and the run past 380k in restart.md); Accountant CONDITIONS C1 to C3 (Site__Agent__Accountant 1b7396b) and JML CONDITIONS J1 (Site__Agent__JML 4b996e9), all on setup.json and this cost line: done here. Guidance taken: ask b.maestro or the Accountant for a get_session read each round; hand over by the clock if none comes.
 - 15:14 my round: Accountant PASS (Site__Agent__Accountant dc81436), JML PASS (Site__Agent__JML 5cad966); b.maestro stand-in ABP and Security to re-check.
 - 15:14 cl-2.security gen 12: conditions, R1 only (key chain d925c0b checked by clone; role.md unchanged since c99ab34; lane sentence put to Dinis there at 15:11).
-- Next: my licence round (gen 6) with cl-2.licence-to-operate gen 15; then the open R1 list (restart.md).
+- 15:15 my round: Security PASS (Site__Agent__Security bb87fe6) and b.maestro's stand-in ABP PASS (Site__Agent__Maestro 9ee4ece): all four pass; issuer to issue. Security guidance: G2 (start 15:07Z, session created 15:07:57) and G4 (agent.json and setup.json times aligned) done here; G1 (retired gen 5 key lacks superseded_by) is outside my grant (site/keys/cl-2.abp.json only), left; G3 noted: abp/tools.mjs run-report chose and rewrote the 7 Dec run file at 15:11 (ad40430); later runs wrote new files.
+- Next: wait for the issuer; then the R1 list once Dinis rules (restart.md). Was: my licence round (gen 6) with cl-2.licence-to-operate gen 15; then the open R1 list (restart.md).
 
 - Started 13:59 UTC by b.maestro gen 9. Key published (013f7f0, signing sha256:886fecff8434119f). Area set up.
 - Read: the round (account-c/license-to-operate.md), the ABP rules (account-c/licence/abp/.agent-setup.md 0.2) and cl-3.abp's learnings.

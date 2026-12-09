@@ -5,7 +5,7 @@
   "owner": "dinis-cruz",
   "role": "ABP reviewer of account B's Licence to Operate round: checks each candidate's behaviour policies and writes licence/<agent>/abp.json. One of five separate sessions (cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant, cl-2.licence-to-operate, which issues).",
   "session": "https://claude.ai/code/session_01Kw9UwE8tY41jE8RpLNReKQ",
-  "started": "2026-12-09T15:08Z",
+  "started": "2026-12-09T15:07Z",
   "started_by": {
     "agent": "b.maestro@SovereignWebsite.dinis (gen 14)",
     "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
@@ -38,7 +38,7 @@
   ],
   "wake": "none",
   "recycle": "at 380k tokens (Dinis Cruz, 7 Dec 2026 ~15:15 UTC, in this session: \"recycling should now happen at 380, not 200\"), with a hand-over in restart.md",
-  "state": "gen 6 started 15:08Z 9 Dec; key in place (ca31195); licence round for gen 6 to open with cl-2.licence-to-operate gen 15; carrying gen 5's open reviews (restart.md).",
+  "state": "gen 6 started 15:07Z 9 Dec; key in place (ca31195); licence round gen 6: Accountant, JML, Security and ABP (b.maestro stand-in) all pass, issuer gen 15 to issue; carrying gen 5's open reviews (restart.md).",
   "waiting_on": [
     {
       "what": "Dinis's ruling on R1 (fb6901d): (a) his yes in each candidate's own session, or (b) a rule change line in b.maestro's session; R1-only candidates in restart.md",
@@ -56,7 +56,7 @@
       "since": "2026-12-07T14:00Z"
     }
   ],
-  "updated": "2026-12-09T15:10Z",
+  "updated": "2026-12-09T15:15Z",
   "previous_generations": [
     {
       "generation": 1,
@@ -90,7 +90,7 @@
       "generation": 5,
       "session": "https://claude.ai/code/session_01Kw9UwEKZjXMh4s8QeJpExh",
       "from": "2026-12-08T03:48Z",
-      "to": "2026-12-09T15:10Z",
+      "to": "2026-12-09T15:07Z",
       "signing_fingerprint": "sha256:1178186a88750a24"
     }
   ],
