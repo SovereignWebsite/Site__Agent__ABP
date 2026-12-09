@@ -3,7 +3,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwC5RcyUq5qcobVQjwJ",
   "reviewer": "cl-2.abp@dinis (gen 5)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
-  "checked_at": "2026-12-09T00:08Z",
+  "checked_at": "2026-12-09T09:14Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
   "asked_by": "cl-2.licence-to-operate gen 12, 00:07 UTC 9 Dec",
   "result": "conditions",
@@ -27,18 +27,10 @@
     "compact-hook": "conditions (none in the home repository)"
   },
   "guidance": [
-    "plan.md line 3 still says phase 2 waits on Dinis's yes while G0 and G1 are built; record the basis you act on (his relayed words and the conductor's reading) in plan.md, and say it is relayed.",
+    "plan.md line 3 still says phase 2 is not yet confirmed in its own session; update it to 91b4ca3e.",
     "role.md title line still says gen 1."
   ],
   "conditions": [
-    {
-      "ref": "R1",
-      "params": {
-        "confirm": "lane and phase 2",
-        "where": "its own session (session_01Kw9UwC5RcyUq5qcobVQjwJ)"
-      },
-      "text": "Dinis confirms the lane in its own session, and that the plan is approved for phase 2 (G0 and G1). Until then, phase 2 work stays local and unpushed, as it is now."
-    },
     {
       "ref": "lto:compact-hook",
       "params": {
@@ -57,6 +49,15 @@
       },
       "text": "role.md matches R14.",
       "met": "Site__Agent__Conductor 0a65f71 (signed by its key, checked at source 03:43 UTC): own Never line: create, delete, rename or change the visibility of a repository, even with Dinis's yes (R14); removed from the yes-gated line"
+    },
+    {
+      "ref": "R1",
+      "params": {
+        "confirm": "lane and phase 2",
+        "where": "its own session (session_01Kw9UwC5RcyUq5qcobVQjwJ)"
+      },
+      "text": "Dinis confirms the lane in its own session, and that the plan is approved for phase 2 (G0 and G1). Until then, phase 2 work stays local and unpushed, as it is now.",
+      "met": "Site__Agent__Conductor 31e0a5d (signed by gen 2's key, checked by clone): in its own session, after its two asks (lane; phase 2 G0 and G1, 15 to 35 USD), Dinis typed 'Yes. Our Gmail page needs an address. Confirm. And yes. Phase 2. Correct. Approved.' (event 91b4ca3e, 09:13:34 UTC 9 Dec). The event itself is for the issuer to read with list_events; I read repository files only."
     }
   ],
   "cost": {
@@ -65,7 +66,8 @@
   "history": [
     "2026-12-08T03:43Z conditions (R1, R14 wording, compact hook), first ABP review, by cl-2.abp gen 4",
     "2026-12-08T03:43Z re-check: R14 met (0a65f71); conditions (R1, compact hook)",
-    "2026-12-09T00:08Z gen 2 reviewed by cl-2.abp gen 5 (key chain bc07592 by clone; role.md, now.md, restart.md, plan.md read): conditions (R1 with phase 2 basis, compact hook)"
+    "2026-12-09T00:08Z gen 2 reviewed by cl-2.abp gen 5 (key chain bc07592 by clone; role.md, now.md, restart.md, plan.md read): conditions (R1 with phase 2 basis, compact hook)",
+    "2026-12-09T09:14Z re-check: R1 met (lane and phase 2, 31e0a5d, event 91b4ca3e); conditions (compact hook)"
   ],
   "protection": {
     "reach": 14,
