@@ -13,6 +13,7 @@
 - 16:12 cl-2.crm.security gen 5 CONDITIONS, R1 only, key chain fef9b80 by clone.
 - 16:14 re-check cl-2.services.conductor gen 3 (same generation): PASS, key chain intact, hook present.
 - 16:18 first review cl-2.devin.research gen 1 CONDITIONS (R1, setup.json fields, Wrong session line, compact hook, quote the basis), key 3f828e3 by clone.
+- 16:19 cl-2.services.conductor gen 4 PASS (lane carries under fb6901d), key chain e3e1b1c by clone.
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
