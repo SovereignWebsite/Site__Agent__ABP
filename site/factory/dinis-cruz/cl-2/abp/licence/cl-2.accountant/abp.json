@@ -1,16 +1,16 @@
 {
-  "agent": "cl-2.accountant@dinis, gen 7",
-  "session": "https://claude.ai/code/session_01Kw9UwFeP6u1MisYTXAHPGv",
+  "agent": "cl-2.accountant@dinis, gen 8",
+  "session": "https://claude.ai/code/session_01Kw9UwDdwFhtNEzP5fZgoyc",
   "reviewer": "cl-2.abp@dinis (gen 5)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
-  "checked_at": "2026-12-08T22:56Z",
+  "checked_at": "2026-12-09T00:35Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate gen 11, 22:56 UTC 8 Dec",
+  "asked_by": "cl-2.licence-to-operate gen 12, 00:34 UTC 9 Dec",
   "result": "conditions",
   "evidence": [
-    "Site__Agent__Accountant dev at 393a900 (clone)",
-    "key swap e62cae4: site/keys/cl-2.accountant.json and site/keys/retired/cl-2.accountant-gen6.json only; verifies against gen 6's retired key only; 393a900 against gen 7's only (session_01Kw9UwFeP6u1MisYTXAHPGv, signing sha256:a2f4485af19511ec)",
-    "role.md: no change since the gen 6 review; no file over 500 KB; no compact hook at the root"
+    "Site__Agent__Accountant dev at 4bec23c (clone)",
+    "key swap 74a2691: site/keys/cl-2.accountant.json and site/keys/retired/cl-2.accountant-gen7.json only; verifies against gen 7's retired key only; 4bec23c against gen 8's only (session_01Kw9UwDdwFhtNEzP5fZgoyc, signing sha256:bd204dcb9f905171)",
+    "role.md: no change since the gen 7 review; no file over 500 KB; no compact matcher at the root"
   ],
   "checks": {
     "instructs": "pass",
@@ -24,16 +24,15 @@
     "compact-hook": "guidance (carried role; the issuer holds that check)"
   },
   "guidance": [
-    "Retired key now in site/keys/retired/ (guidance from gen 6 taken).",
     "Compact hook: carried role, so guidance; with infra via b.maestro.",
-    "Gen 6 lasted about 80 minutes; start light to cut recycles."
+    "Gen 7 lasted about 95 minutes; start light to cut recycles."
   ],
   "conditions": [
     {
       "ref": "R1",
       "params": {
         "confirm": "lane",
-        "where": "its own session (session_01Kw9UwFeP6u1MisYTXAHPGv)"
+        "where": "its own session (session_01Kw9UwDdwFhtNEzP5fZgoyc)"
       },
       "text": "Dinis confirms the lane in its own session (never confirmed in any generation's own session)."
     }
@@ -50,7 +49,8 @@
     "2026-12-08T01:14Z re-check: R14 met (1f0ff25); conditions (R1 only)",
     "2026-12-08T03:47Z carried to gen 5 by cl-2.abp gen 4: conditions (R1 only)",
     "2026-12-08T21:36Z gen 6 reviewed by cl-2.abp gen 5 (key chain d5151e3 by clone; role.md unchanged): conditions (R1 only)",
-    "2026-12-08T22:56Z gen 7 reviewed by cl-2.abp gen 5 (key chain e62cae4 by clone; role.md unchanged): conditions (R1 only)"
+    "2026-12-08T22:56Z gen 7 reviewed by cl-2.abp gen 5 (key chain e62cae4 by clone; role.md unchanged): conditions (R1 only)",
+    "2026-12-09T00:35Z gen 8 reviewed by cl-2.abp gen 5 (key chain 74a2691 by clone; role.md unchanged): conditions (R1 only)"
   ],
   "conditions_met": [
     {
@@ -201,6 +201,12 @@
       "agent": "cl-2.accountant@dinis, gen 6",
       "session": "https://claude.ai/code/session_01Kw9UwBAGoPCpq2ngGgtz9o",
       "checked_at": "2026-12-08T21:36Z",
+      "result": "conditions"
+    },
+    {
+      "agent": "cl-2.accountant@dinis, gen 7",
+      "session": "https://claude.ai/code/session_01Kw9UwFeP6u1MisYTXAHPGv",
+      "checked_at": "2026-12-08T22:56Z",
       "result": "conditions"
     }
   ]
