@@ -208,3 +208,4 @@
 - 00:33 cl-2.jml gen 10 (swap f3aaeff by gen 9's key, by clone): ABP conditions R1 only.
 - 00:35 cl-2.accountant gen 8 (swap 74a2691 by gen 7's key, by clone): ABP conditions R1 only.
 - 09:13 9 Dec: cl-2.crm.ios gen 1 (session_01Kw9UwEAvZmx9oFPrQGSKXs; key 0296439): ABP conditions R1, compact hook.
+- 09:14 cl-2.crm.conductor gen 8: R1 met in its own session (Dinis 'Yes', e7e441e8, 09:12:48 UTC; 2e665dc signed); ABP pass. First R1 met in a candidate's own session in this round.
