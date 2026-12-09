@@ -3,6 +3,7 @@
 ## Gen 7 (session_01Kw9UwBMuHWqGetEFDKi29a), started 15:29 UTC 9 Dec 2026 by b.maestro gen 14; the model Dinis named on 9 Dec 15:27 UTC; no recycling
 - 15:31 key made; public JSON sent to gen 6. 15:32 swap 7ed35e0 by gen 6, checked: only the two key files, my key matches my local copy. b.maestro told to check and archive gen 6.
 - Start figure: unknown (get_session read 0 tokens, 15:31). Compactions: none yet.
+- 15:39 reviews carried from gen 6: cl-2.licence-to-operate gen 16 PASS (key chain 67db96f by clone; guidance: setup.json key block stale); cl-2.crm.llm-dev gen 8 CONDITIONS, R1 and the root compact hook (key chain 6b4e7fd by clone). Files under licence/.
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14

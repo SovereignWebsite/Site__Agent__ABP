@@ -1,18 +1,18 @@
 {
-  "agent": "cl-2.crm.llm-dev@dinis, gen 7",
-  "session": "https://claude.ai/code/session_01Kw9UwFbR1N2GaGbnFD4YEg",
-  "reviewer": "cl-2.abp@dinis (gen 5)",
-  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
-  "checked_at": "2026-12-09T14:59Z",
+  "agent": "cl-2.crm.llm-dev@dinis, gen 8",
+  "session": "https://claude.ai/code/session_01Kw9UwD7pWvWQnonjBFBmkP",
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2026-12-09T15:39Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate gen 14, 14:58 UTC 9 Dec (round eea6695)",
+  "asked_by": "cl-2.licence-to-operate gen 16, 15:40 UTC 9 Dec",
   "result": "conditions",
   "evidence": [
-    "Site__Agent__LLM dev at e55fc81 (clone)",
-    "key swap 5c847ad: site/keys/cl-2.crm.llm-dev.json and site/keys/retired/cl-2.crm.llm-dev-gen6.json only; verifies against gen 6's retired key only; e55fc81 against gen 7's only (session_01Kw9UwFbR1N2GaGbnFD4YEg, signing sha256:f332d2edb8563f1d)",
-    "role.md: no change since 29d5f04 (gen 6's review)",
-    "now.md: gen 6 handed over at about 309k, ahead of 350k; within its quote",
-    "no images, no file over 500 KB; no root compact hook"
+    "Site__Agent__LLM dev at 9141efd (clone)",
+    "key chain: swap 6b4e7fd changes only site/keys/cl-2.crm.llm-dev.json and retired/...-gen7.json and verifies against gen 7's key only (not gen 8's); the later commits 9a3be51 and 9141efd verify against gen 8's key (signing sha256:82c7ee927fc20e89, session_01Kw9UwD7pWvWQnonjBFBmkP)",
+    "role.md unchanged since gen 7's pass (no diff 5c847ad..9141efd); Wrong session line names owners",
+    "no em dash in the area prose or the commit messages (one in a test string inside the R38-4a patch: test data, not prose)",
+    "no .claude/settings.json at the repository root (compact hook still absent)"
   ],
   "checks": {
     "instructs": "pass",
@@ -48,7 +48,7 @@
   ],
   "conditions_met": [],
   "cost": {
-    "tokens": "about 10k for this review (estimate; files only)"
+    "tokens": "about 12k for this review (estimate; files and one key check)"
   },
   "history": [
     "2026-12-08T01:03Z conditions (R1, compact hook), first ABP review, by cl-2.abp gen 3",
@@ -60,7 +60,8 @@
     "2026-12-08T22:48Z gen 4 reviewed by cl-2.abp gen 5 (key chain cbe3d13 by clone; role.md diff read): conditions (R1, compact hook)",
     "2026-12-09T00:25Z gen 5 reviewed by cl-2.abp gen 5 (key chain 8c34bc0 by clone; role.md diff read): conditions (R1, compact hook)",
     "2026-12-09T14:19Z gen 6 reviewed by cl-2.abp gen 5 (key chain 49878f5 by clone; role.md diff read): conditions (R1, compact hook)",
-    "2026-12-09T14:59Z gen 7 reviewed by cl-2.abp gen 5 (key chain 5c847ad by clone; role.md unchanged): conditions (R1, compact hook)"
+    "2026-12-09T14:59Z gen 7 reviewed by cl-2.abp gen 5 (key chain 5c847ad by clone; role.md unchanged): conditions (R1, compact hook)",
+    "2026-12-09T15:39Z gen 8 reviewed by cl-2.abp gen 7 (key chain 6b4e7fd by clone, gen 7's key only; role.md unchanged): conditions (R1, compact hook)"
   ],
   "protection": {
     "reach": 14,
