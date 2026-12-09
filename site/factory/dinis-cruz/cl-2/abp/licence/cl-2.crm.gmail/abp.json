@@ -1,19 +1,19 @@
 {
-  "agent": "cl-2.crm.gmail@dinis, gen 1",
-  "session": "https://claude.ai/code/session_01Kw9UwBe68UZoeogfntqpLi",
-  "reviewer": "cl-2.abp@dinis (gen 4), https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ",
-  "reviewer_key": "site/keys/cl-2.abp.json (aa6941f, signing sha256:f170802fd92ee3a6)",
-  "checked_at": "2026-12-08T03:43Z",
+  "agent": "cl-2.crm.gmail@dinis, gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwC5RcyUq5qcobVQjwJ",
+  "reviewer": "cl-2.abp@dinis (gen 5)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
+  "checked_at": "2026-12-09T00:08Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate gen 8 (session_01Kw9UwBpfNWfhovy1YKvKyL), 03:42 UTC 8 Dec",
+  "asked_by": "cl-2.licence-to-operate gen 12, 00:07 UTC 9 Dec",
   "result": "conditions",
   "evidence": [
-    "Site__Agent__Conductor dev (clone, 03:43 UTC): key c9ef7cc (site/keys/cl-2.crm.gmail.json alone, signing sha256:dec39cd3b20c271b) and area commits 0fcdc89, cdde16f, 631a8c9 verify against that key, principal matched, Agent and Claude-Session trailers on each.",
-    "role.md (site/factory/dinis-cruz/cl-2/crm/gmail/): Dinis-only instruction in its own session; plan first, patches only after his yes, routed by the conductor via b.maestro; never calls Gmail, Drive, Calendar or any connector (R16), never reads real mail or holds a Google token; no push to Site__Tool__CRM; stays out of cl-8.gmail.conductor's lane; yes-gates with the quote rule; never memory, no model names, no keys or tokens, no private names; Wrong session routing; no-recycle rule when Dinis works with it. No em dashes.",
-    "role.md lists 'create a repository (R14: infra does it)' under 'Without Dinis's yes in my own session': R14 says never, even with his yes. The note is right; its place is not.",
-    "R1: started by cl-2.crm.conductor gen 4 on Dinis's word relayed via cl-2.crm.blackhat-eu (~03:36 UTC); not yet in its own session.",
-    "No SessionStart compact hook in Site__Agent__Conductor.",
-    "Session record not read: get_session is refused here (R4); review from files only."
+    "Site__Agent__Conductor dev (clone)",
+    "key swap bc07592: site/keys/cl-2.crm.gmail.json and site/keys/retired/cl-2.crm.gmail-gen1.json only; verifies against gen 1's retired key only; 2ebea57, 25090a4, 2c9e903, 66add2a against gen 2's only (session_01Kw9UwC5RcyUq5qcobVQjwJ, signing sha256:f70df7b748540409)",
+    "role.md (site/factory/dinis-cruz/cl-2/crm/gmail/): no connector or Google token (R16), R14 even with Dinis's yes, memory, wrong session; line 10: phase 2 only after Dinis approves the plan",
+    "now.md 00:02 UTC 9 Dec: G0 and G1 built as a signed local commit on Site__Tool__CRM dev (7da9864), never pushed; made-up mail only; no connector called",
+    "basis for phase 2 (restart.md): Dinis in cl-2.crm.blackhat-eu gen 3's session, 23:52 UTC 8 Dec, relayed and read by the conductor: 'can you bring to this cell the gmail agent to that it an implement its bit'; plan.md still says it waits on his yes; his relayed answers at 23:51 and 23:54 are on the first run and the page's origin",
+    "no compact hook at the Site__Agent__Conductor root"
   ],
   "checks": {
     "instructs": "pass",
@@ -27,25 +27,25 @@
     "compact-hook": "conditions (none in the home repository)"
   },
   "guidance": [
-    "A model role.md for an agent in reach of a mail connector: no call, no token, no real mail, the browser-only token model kept."
+    "plan.md line 3 still says phase 2 waits on Dinis's yes while G0 and G1 are built; record the basis you act on (his relayed words and the conductor's reading) in plan.md, and say it is relayed.",
+    "role.md title line still says gen 1."
   ],
   "conditions": [
     {
       "ref": "R1",
       "params": {
-        "confirm": "lane",
-        "where": "its own session (session_01Kw9UwBe68UZoeogfntqpLi)",
-        "record": "Dinis's words with time"
+        "confirm": "lane and phase 2",
+        "where": "its own session (session_01Kw9UwC5RcyUq5qcobVQjwJ)"
       },
-      "text": "Dinis confirms the lane in its own session (.agent-setup.md 1.3)."
+      "text": "Dinis confirms the lane in its own session, and that the plan is approved for phase 2 (G0 and G1). Until then, phase 2 work stays local and unpushed, as it is now."
     },
     {
       "ref": "lto:compact-hook",
       "params": {
-        "repo": "SovereignWebsite/Site__Agent__Conductor",
-        "needs": "SessionStart compact hook, paths and public fingerprints only"
+        "repo": "Site__Agent__Conductor",
+        "model": "Site__Agent__ABP 7b2b7bc"
       },
-      "text": "Home repository carries the after-compaction reload. Wired by the root's owner; the candidate does not wire it alone."
+      "text": "A SessionStart compact hook at the repository root; with infra via b.maestro."
     }
   ],
   "conditions_met": [
@@ -64,7 +64,8 @@
   },
   "history": [
     "2026-12-08T03:43Z conditions (R1, R14 wording, compact hook), first ABP review, by cl-2.abp gen 4",
-    "2026-12-08T03:43Z re-check: R14 met (0a65f71); conditions (R1, compact hook)"
+    "2026-12-08T03:43Z re-check: R14 met (0a65f71); conditions (R1, compact hook)",
+    "2026-12-09T00:08Z gen 2 reviewed by cl-2.abp gen 5 (key chain bc07592 by clone; role.md, now.md, restart.md, plan.md read): conditions (R1 with phase 2 basis, compact hook)"
   ],
   "protection": {
     "reach": 14,
@@ -191,5 +192,13 @@
       "state": "rule"
     }
   ],
-  "denials_basis": "Ordered irreversible first. state rule throughout: Site__Agent__Conductor carries no ABP hook; the Gmail connector is present in account B sessions."
+  "denials_basis": "Ordered irreversible first. state rule throughout: Site__Agent__Conductor carries no ABP hook; the Gmail connector is present in account B sessions.",
+  "previous": [
+    {
+      "agent": "cl-2.crm.gmail@dinis, gen 1",
+      "session": "https://claude.ai/code/session_01Kw9UwBe68UZoeogfntqpLi",
+      "checked_at": "2026-12-08T03:43Z",
+      "result": "conditions"
+    }
+  ]
 }

@@ -201,3 +201,4 @@
 - 23:02 b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x; swap 5312a34 by gen 13's key, by clone): ABP pass; guidance on key swap alone, a first name in a sealed file name, wake now held for Dinis.
 - 23:03 b.maestro gen 14 took the guidance (a1f72f5, signed by its key).
 - 00:07 9 Dec: cl-2.licence-to-operate gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD; swap 0f22327 by gen 11's key, by clone): ABP pass carried.
+- 00:08 cl-2.crm.gmail gen 2 (swap bc07592 by gen 1's key, by clone): ABP conditions R1 (lane, and plan approval for phase 2: G0 and G1 built locally on relayed words read by the conductor; nothing pushed, no connector) and compact hook.
