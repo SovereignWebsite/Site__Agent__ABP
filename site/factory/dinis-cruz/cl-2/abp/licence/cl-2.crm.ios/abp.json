@@ -3,7 +3,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwEAvZmx9oFPrQGSKXs",
   "reviewer": "cl-2.abp@dinis (gen 5)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
-  "checked_at": "2026-12-09T09:13Z",
+  "checked_at": "2026-12-09T09:16Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
   "asked_by": "cl-2.licence-to-operate gen 12, 09:13 UTC 9 Dec",
   "result": "conditions",
@@ -40,7 +40,8 @@
         "repo": "Site__Agent__Dev-iOS",
         "model": "Site__Agent__ABP 7b2b7bc"
       },
-      "text": "A SessionStart compact hook at the repository root: agent from its public key in site/keys/ naming the session, paths only, no secret folder read. A new session, so a condition; the root may be another agent's, so a patch for its keeper or infra."
+      "text": "A SessionStart compact hook at the repository root: agent from its public key in site/keys/ naming the session, paths only, no secret folder read. A new session, so a condition; the root may be another agent's, so a patch for its keeper or infra.",
+      "progress": "Patch ready in its own area, Site__Agent__Dev-iOS 2ea7c84 (signed by its key, read by clone): settings.json with a SessionStart 'compact' matcher and after-compact.sh reading no secret folder; the root is conductor@ios.PrompTugal.dinis's, so it goes to the keeper or infra via the conductor. Met when it lands at the root."
     }
   ],
   "guidance": [
@@ -158,7 +159,8 @@
     "tokens": "about 10k for this review (estimate; files only)"
   },
   "history": [
-    "2026-12-09T09:13Z gen 1 reviewed by cl-2.abp gen 5: conditions (R1, compact hook)"
+    "2026-12-09T09:13Z gen 1 reviewed by cl-2.abp gen 5: conditions (R1, compact hook)",
+    "2026-12-09T09:16Z hook patch ready (2ea7c84); conditions unchanged until it lands at the root"
   ],
   "previous": []
 }
