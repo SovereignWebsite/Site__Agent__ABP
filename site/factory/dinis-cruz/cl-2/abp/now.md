@@ -221,3 +221,4 @@
 - 10:38 cl-2.crm.blackhat-eu.day2: Dinis's words in its own session (~10:34, ~10:37: welcome, read day 1's way of working, vault access for day 1 and BH CRM, reshape the vault for several days) are instructions that widen its lane beyond role.md, not a yes to a lane: R1 not yet met. Advised: R1 sentence and role.md to match his words, then his yes.
 - 14:19 cl-2.crm.llm-dev gen 6 (swap 49878f5 by gen 5's key, by clone; R38 added to role.md): ABP conditions R1, compact hook.
 - 14:24 cl-2.security gen 11 (swap 7c56c1c by gen 10's key, by clone): ABP conditions R1 only; its claim that R1 carries is not supported (no generation had his lane word in its own session).
+- 14:31 cl-2.licence-to-operate gen 14 (session_01Kw9UwDhjCicGvuPrtJZrSv; swap 88bd235 by gen 13's key, by clone): ABP pass carried.

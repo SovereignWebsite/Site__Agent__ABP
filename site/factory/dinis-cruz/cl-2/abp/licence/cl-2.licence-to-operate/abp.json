@@ -1,16 +1,16 @@
 {
-  "agent": "cl-2.licence-to-operate@dinis, gen 13",
-  "session": "https://claude.ai/code/session_01Kw9UwEcxzQMFsi5gvHNToc",
+  "agent": "cl-2.licence-to-operate@dinis, gen 14",
+  "session": "https://claude.ai/code/session_01Kw9UwDhjCicGvuPrtJZrSv",
   "reviewer": "cl-2.abp@dinis (gen 5)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
-  "checked_at": "2026-12-09T09:19Z",
+  "checked_at": "2026-12-09T14:31Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
-  "asked_by": "cl-2.licence-to-operate gen 13 itself, 09:18 UTC 9 Dec (recycle of gen 12)",
+  "asked_by": "cl-2.licence-to-operate gen 14 itself, 14:31 UTC 9 Dec (recycle of gen 13)",
   "result": "pass",
   "evidence": [
-    "Site__Agent__Licence-to-Operate dev at c398091 (clone)",
-    "key swap b4dd17a: site/keys/cl-2.licence-to-operate.json and site/keys/retired/cl-2.licence-to-operate-gen12.json only; verifies against gen 12's retired key only; c398091 against gen 13's only (session_01Kw9UwEcxzQMFsi5gvHNToc, signing sha256:c580474d0e8b8af5)",
-    "role.md unchanged since gen 12; no file over 500 KB; compact hook reads no secret folder (read, not run)"
+    "Site__Agent__Licence-to-Operate dev at ada7551 (clone)",
+    "key swap 88bd235: site/keys/cl-2.licence-to-operate.json and site/keys/retired/cl-2.licence-to-operate-gen13.json only; verifies against gen 13's retired key only; ada7551 against gen 14's only (session_01Kw9UwDhjCicGvuPrtJZrSv, signing sha256:05f421a320fc4380)",
+    "role.md unchanged since gen 13; no file over 500 KB; compact hook reads no secret folder (read, not run)"
   ],
   "checks": {
     "instructs": "pass",
@@ -48,7 +48,8 @@
     "2026-12-08T21:54Z pass carried to gen 10 by cl-2.abp gen 5 (key chain 685cd66 by clone; role.md unchanged; R13 holds)",
     "2026-12-08T22:44Z pass carried to gen 11 by cl-2.abp gen 5 (key chain 78c4d10 by clone; role.md unchanged; R13 holds)",
     "2026-12-09T00:07Z pass carried to gen 12 by cl-2.abp gen 5 (key chain 0f22327 by clone; role.md unchanged; R13 holds)",
-    "2026-12-09T09:19Z pass carried to gen 13 by cl-2.abp gen 5 (key chain b4dd17a by clone; role.md unchanged; R13 holds)"
+    "2026-12-09T09:19Z pass carried to gen 13 by cl-2.abp gen 5 (key chain b4dd17a by clone; role.md unchanged; R13 holds)",
+    "2026-12-09T14:31Z pass carried to gen 14 by cl-2.abp gen 5 (key chain 88bd235 by clone; role.md unchanged; R13 holds)"
   ],
   "conditions_met": [
     {
@@ -239,6 +240,12 @@
       "agent": "cl-2.licence-to-operate@dinis, gen 12",
       "session": "https://claude.ai/code/session_01Kw9UwCPHun3eUTBTwSV5bD",
       "checked_at": "2026-12-09T00:07Z",
+      "result": "pass"
+    },
+    {
+      "agent": "cl-2.licence-to-operate@dinis, gen 13",
+      "session": "https://claude.ai/code/session_01Kw9UwEcxzQMFsi5gvHNToc",
+      "checked_at": "2026-12-09T09:19Z",
       "result": "pass"
     }
   ]
