@@ -1,16 +1,16 @@
 {
-  "agent": "cl-2.licence-to-operate@dinis, gen 14",
-  "session": "https://claude.ai/code/session_01Kw9UwDhjCicGvuPrtJZrSv",
+  "agent": "cl-2.licence-to-operate@dinis, gen 15",
+  "session": "https://claude.ai/code/session_01Kw9UwFBLuizC7pzNqgKtao",
   "reviewer": "cl-2.abp@dinis (gen 5)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
-  "checked_at": "2026-12-09T14:31Z",
+  "checked_at": "2026-12-09T15:07Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
-  "asked_by": "cl-2.licence-to-operate gen 14 itself, 14:31 UTC 9 Dec (recycle of gen 13)",
+  "asked_by": "cl-2.licence-to-operate gen 15 itself, 15:06 UTC 9 Dec (recycle of gen 14)",
   "result": "pass",
   "evidence": [
-    "Site__Agent__Licence-to-Operate dev at ada7551 (clone)",
-    "key swap 88bd235: site/keys/cl-2.licence-to-operate.json and site/keys/retired/cl-2.licence-to-operate-gen13.json only; verifies against gen 13's retired key only; ada7551 against gen 14's only (session_01Kw9UwDhjCicGvuPrtJZrSv, signing sha256:05f421a320fc4380)",
-    "role.md unchanged since gen 13; no file over 500 KB; compact hook reads no secret folder (read, not run)"
+    "Site__Agent__Licence-to-Operate dev at 269c0df (clone)",
+    "key swap 0ef9e7a: site/keys/cl-2.licence-to-operate.json and site/keys/retired/cl-2.licence-to-operate-gen14.json only; verifies against gen 14's retired key only; 269c0df against gen 15's only (session_01Kw9UwFBLuizC7pzNqgKtao, signing sha256:b4284977b83ee249)",
+    "role.md unchanged since gen 14 (ada7551); no file over 500 KB; no HOLD.md"
   ],
   "checks": {
     "instructs": "pass",
@@ -24,8 +24,7 @@
     "compact-hook": "pass (paths and own fields only)"
   },
   "guidance": [
-    "agent.json still has no 'updated' field (open since gen 9).",
-    "Gen 10 lasted under an hour (21:53 to 22:43); a lighter start (top of restart.md and now.md only) would cut recycles."
+    "Gen 14 lasted about 35 minutes (14:28 to 15:03); start light to cut recycles."
   ],
   "conditions": [],
   "cost": {
@@ -49,7 +48,8 @@
     "2026-12-08T22:44Z pass carried to gen 11 by cl-2.abp gen 5 (key chain 78c4d10 by clone; role.md unchanged; R13 holds)",
     "2026-12-09T00:07Z pass carried to gen 12 by cl-2.abp gen 5 (key chain 0f22327 by clone; role.md unchanged; R13 holds)",
     "2026-12-09T09:19Z pass carried to gen 13 by cl-2.abp gen 5 (key chain b4dd17a by clone; role.md unchanged; R13 holds)",
-    "2026-12-09T14:31Z pass carried to gen 14 by cl-2.abp gen 5 (key chain 88bd235 by clone; role.md unchanged; R13 holds)"
+    "2026-12-09T14:31Z pass carried to gen 14 by cl-2.abp gen 5 (key chain 88bd235 by clone; role.md unchanged; R13 holds)",
+    "2026-12-09T15:07Z pass carried to gen 15 by cl-2.abp gen 5 (key chain 0ef9e7a by clone; role.md unchanged; R13 holds)"
   ],
   "conditions_met": [
     {
@@ -246,6 +246,12 @@
       "agent": "cl-2.licence-to-operate@dinis, gen 13",
       "session": "https://claude.ai/code/session_01Kw9UwEcxzQMFsi5gvHNToc",
       "checked_at": "2026-12-09T09:19Z",
+      "result": "pass"
+    },
+    {
+      "agent": "cl-2.licence-to-operate@dinis, gen 14",
+      "session": "https://claude.ai/code/session_01Kw9UwDhjCicGvuPrtJZrSv",
+      "checked_at": "2026-12-09T14:31Z",
       "result": "pass"
     }
   ]
