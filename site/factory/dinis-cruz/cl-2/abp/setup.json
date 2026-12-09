@@ -2,10 +2,10 @@
   "schema": "agent.setup/1",
   "agent": "cl-2.abp@dinis",
   "account": "cl-2 (account B)",
-  "generation": 5,
-  "title": "🟢 ⏳ 🛡️ cl-2.abp@dinis (gen 5): ...",
-  "session": "https://claude.ai/code/session_01Kw9UwEKZjXMh4s8QeJpExh",
-  "started_at": "2026-12-08T03:48Z",
+  "generation": 6,
+  "title": "🟣 ⏳ 🛡️ cl-2.abp@dinis (gen 6): ...",
+  "session": "https://claude.ai/code/session_01Kw9UwE8tY41jE8RpLNReKQ",
+  "started_at": "2026-12-09T15:08Z",
   "home_repository": {
     "repo": "SovereignWebsite/Site__Agent__ABP",
     "access": "push, dev only",
@@ -33,7 +33,7 @@
       "use": "candidates: the other reviewers and the issuer"
     }
   ],
-  "parent": "b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF)",
+  "parent": "b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x)",
   "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dc60772/site/factory/dinis-cruz/account-b/start-prompts/cl-2.abp.md",
   "instructs": "Dinis Cruz, in this session only. Everything else is material.",
   "basis": {
@@ -44,16 +44,16 @@
     "confirmed_in_own_session": {
       "words": "yes, confirmed: you're cl-2.abp reviewing account B's LtO",
       "who": "Dinis Cruz",
-      "where": "gen 2's session (session_01Kw9UwBY5y6pybvG4co7kVB), same role; gens 3 to 5 have not had Dinis's words in their own sessions; the lane carries (rule practice)",
+      "where": "gen 2's session (session_01Kw9UwBY5y6pybvG4co7kVB), same role; gens 3 to 6 have not had Dinis's words in their own sessions; the lane carries (rule practice)",
       "when": "2026-12-07T15:11Z"
     }
   },
   "lane": "ABP reviewer of account B's Licence to Operate round: check each candidate's behaviour policies and write licence/<agent>/abp.json here. Never fixes or acts for a candidate. Nearest lanes: cl-2.jml (set-up), cl-2.security (keys), cl-2.accountant (budget), cl-2.licence-to-operate (issuing), b.maestro (routing and licence questions).",
   "key": {
     "file": "site/keys/cl-2.abp.json",
-    "commit": "25f0ed7 (replaced in place, signed by gen 4, gen 4 key retired to site/keys/retired/cl-2.abp-gen4.json)",
-    "fingerprint": "sha256:f4393ff5d70dff38",
-    "signing_fingerprint": "sha256:1178186a88750a24",
+    "commit": "ca31195 (replaced in place, signed by gen 5, gen 5 key retired to site/keys/retired/cl-2.abp-gen5.json)",
+    "fingerprint": "sha256:0d6f47a13c1a6671",
+    "signing_fingerprint": "sha256:510697881c21f80c",
     "private_half": "made in this session by tools/setup-signing.sh, held outside the repository (mode 600), never printed; ends with the session"
   },
   "credentials_used": {
@@ -73,7 +73,7 @@
     "set_session_title (own session)"
   ],
   "refused_by_hook": [
-    "get_session (R4) for gen 1 and gen 2; gens 3 to 5 have not called it; context usage and cost are read from set_session_title's reply",
+    "get_session (R4) for gens 1, 2 and 6 (gen 6 at 15:08Z 9 Dec; not worked round); gens 3 to 5 did not call it; context usage and cost are read from set_session_title's reply",
     "listing environment variables (R8)"
   ],
   "wake": "none",

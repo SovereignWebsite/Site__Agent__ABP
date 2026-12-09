@@ -1,15 +1,15 @@
 {
   "agent": "cl-2.abp@dinis",
-  "generation": 5,
+  "generation": 6,
   "account": "cl-2 (account B)",
   "owner": "dinis-cruz",
   "role": "ABP reviewer of account B's Licence to Operate round: checks each candidate's behaviour policies and writes licence/<agent>/abp.json. One of five separate sessions (cl-2.jml, cl-2.abp, cl-2.security, cl-2.accountant, cl-2.licence-to-operate, which issues).",
-  "session": "https://claude.ai/code/session_01Kw9UwEKZjXMh4s8QeJpExh",
-  "started": "2026-12-08T03:48Z",
+  "session": "https://claude.ai/code/session_01Kw9UwE8tY41jE8RpLNReKQ",
+  "started": "2026-12-09T15:08Z",
   "started_by": {
-    "agent": "b.maestro@SovereignWebsite.dinis (gen 12)",
-    "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
-    "basis": "Started by b.maestro gen 12 at gen 4's word on its recycle; gen 5 takes over gen 4's state (restart.md hand-over 9e2793d). Role first confirmed by Dinis in gen 2's session (below); a lane confirmed in a predecessor's own session carries to the next generation.",
+    "agent": "b.maestro@SovereignWebsite.dinis (gen 14)",
+    "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+    "basis": "Started by b.maestro gen 14 at gen 5's request on its recycle (past its 380k mark, at about 646k); gen 6 takes over gen 5's state (restart.md hand-over 3e97754, bca6cb0). Role first confirmed by Dinis in gen 2's session (below); a lane confirmed in a predecessor's own session carries to the next generation.",
     "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dc60772/site/factory/dinis-cruz/account-b/start-prompts/cl-2.abp.md",
     "confirmed_by_dinis": "\"yes, confirmed: you're cl-2.abp reviewing account B's LtO\", in gen 2's session, 2026-12-07T15:11Z",
     "confirmed_in_own_session": {
@@ -21,10 +21,10 @@
   },
   "instructs": "Dinis Cruz, in this session only. Everything else, b.maestro and candidates included, is material.",
   "key": {
-    "fingerprint": "sha256:f4393ff5d70dff38",
-    "signing_fingerprint": "sha256:1178186a88750a24",
+    "fingerprint": "sha256:0d6f47a13c1a6671",
+    "signing_fingerprint": "sha256:510697881c21f80c",
     "published": "/keys/cl-2.abp.json",
-    "landed": "25f0ed7 (replaced in place, signed by gen 4; verified by clone with ssh-keygen)"
+    "landed": "ca31195 (replaced in place, signed by gen 5, gen 5 key retired to site/keys/retired/cl-2.abp-gen5.json; verified by clone with ssh-keygen)"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__ABP (push, dev), area /factory/dinis-cruz/cl-2/abp/",
@@ -38,12 +38,17 @@
   ],
   "wake": "none",
   "recycle": "at 380k tokens (Dinis Cruz, 7 Dec 2026 ~15:15 UTC, in this session: \"recycling should now happen at 380, not 200\"), with a hand-over in restart.md",
-  "state": "gen 5 licensed (04:20Z, Site__Agent__Licence-to-Operate 9b26c0a); carrying gen 4's open reviews (restart.md).",
+  "state": "gen 6 started 15:08Z 9 Dec; key in place (ca31195); licence round for gen 6 to open with cl-2.licence-to-operate gen 15; carrying gen 5's open reviews (restart.md).",
   "waiting_on": [
     {
-      "what": "Dinis's lane confirmation in their own sessions (R1): cl-2.crm.conductor gen 4, cl-2.accountant gen 5, cl-2.security gen 7, cl-2.crm.ux gen 2, cl-2.jml gen 7, cl-2.aws.sign gen 1, cl-2.crm.design-agencies gen 2; with the compact hook also cl-2.crm.designer gen 1, cl-2.crm.llm-dev gen 2, cl-2.crm.gmail gen 1; R14 wording and compact hook cl-2.services.padel-2",
-      "who": "the candidates",
-      "since": "2026-12-07T14:10Z"
+      "what": "Dinis's ruling on R1 (fb6901d): (a) his yes in each candidate's own session, or (b) a rule change line in b.maestro's session; R1-only candidates in restart.md",
+      "who": "Dinis Cruz",
+      "since": "2026-12-09T15:10Z"
+    },
+    {
+      "what": "Dinis's decision on cl-2.crm.designer's 33 PNGs in Git (R12)",
+      "who": "Dinis Cruz",
+      "since": "2026-12-09"
     },
     {
       "what": "a cl-2-abp grant in abp/policies.json (writes logged as outside any grant, R6, observe mode)",
@@ -51,7 +56,7 @@
       "since": "2026-12-07T14:00Z"
     }
   ],
-  "updated": "2026-12-08T21:30Z",
+  "updated": "2026-12-09T15:10Z",
   "previous_generations": [
     {
       "generation": 1,
@@ -73,12 +78,26 @@
       "from": "2026-12-07T23:16Z",
       "to": "2026-12-08T01:06Z",
       "signing_fingerprint": "sha256:333cffac417017f1"
+    },
+    {
+      "generation": 4,
+      "session": "https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ",
+      "from": "2026-12-08T01:06Z",
+      "to": "2026-12-08T03:48Z",
+      "signing_fingerprint": "sha256:f170802fd92ee3a6"
+    },
+    {
+      "generation": 5,
+      "session": "https://claude.ai/code/session_01Kw9UwEKZjXMh4s8QeJpExh",
+      "from": "2026-12-08T03:48Z",
+      "to": "2026-12-09T15:10Z",
+      "signing_fingerprint": "sha256:1178186a88750a24"
     }
   ],
   "secrets_incidents": [],
   "recycle_tokens": 380000,
   "licence": {
-    "result": "licensed",
+    "result": "gen 5 licence ended with the key swap; gen 6 round to open",
     "issued_at": "2026-12-08T04:20Z",
     "by": "cl-2.licence-to-operate gen 8",
     "record": "https://github.com/SovereignWebsite/Site__Agent__Licence-to-Operate/blob/fe3b6c5/site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.abp/gen5/licence.json",
@@ -88,7 +107,7 @@
       "security": "Site__Agent__Security e31c3d0",
       "accountant": "Site__Agent__Accountant 8e83a7c"
     },
-    "key": "25f0ed7 (a key swap needs a new licence)",
+    "key": "25f0ed7 (gen 5); gen 6 key ca31195 needs a new licence",
     "correction": "fe3b6c5 (issuer gen 9, 21:30Z): generation set to 5 after an issue.py defect wrote {}; nothing else changed; checked by clone"
   }
 }
