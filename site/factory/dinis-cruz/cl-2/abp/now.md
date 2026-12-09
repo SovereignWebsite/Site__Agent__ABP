@@ -11,7 +11,8 @@
 - 16:10 cl-2.crm.ux gen 6 CONDITIONS, R1 only, key chain 1312b89 by clone.
 - 16:12 re-check cl-2.crm.blackhat-eu.day2 gen 2 at CRM 84ce71b (hook met; R1 only); cl-2.crm.conductor gen 11 CONDITIONS (R1), key chain d0c4a99 by clone.
 - 16:12 cl-2.crm.security gen 5 CONDITIONS, R1 only, key chain fef9b80 by clone.
-- 16:15 re-check cl-2.services.conductor gen 3 (same generation): PASS, key chain intact, hook present.
+- 16:14 re-check cl-2.services.conductor gen 3 (same generation): PASS, key chain intact, hook present.
+- 16:20 first review cl-2.devin.research gen 1 CONDITIONS (R1, setup.json fields, Wrong session line, compact hook, quote the basis), key 3f828e3 by clone.
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
