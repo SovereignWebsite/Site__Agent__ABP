@@ -1,17 +1,17 @@
 {
-  "agent": "cl-2.security@dinis, gen 11",
-  "session": "https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm",
-  "reviewer": "cl-2.abp@dinis (gen 5)",
-  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
-  "checked_at": "2026-12-09T14:24Z",
+  "agent": "cl-2.security@dinis, gen 12",
+  "session": "https://claude.ai/code/session_01Kw9UwCazs2smMMH3TBkyq7",
+  "reviewer": "cl-2.abp@dinis (gen 6)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP ca31195, signing sha256:510697881c21f80c)",
+  "checked_at": "2026-12-09T15:14Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate gen 13, 14:23 UTC 9 Dec",
+  "asked_by": "cl-2.licence-to-operate gen 15, 15:14 UTC 9 Dec",
   "result": "conditions",
   "evidence": [
-    "Site__Agent__Security dev at c99ab34 (clone)",
-    "key swap 7c56c1c: site/keys/cl-2.security.json and site/keys/retired/cl-2.security-gen10.json only; verifies against gen 10's retired key only; c99ab34 against gen 11's only (session_01Kw9UwE8vGhUo3PvLrzJjQm, signing sha256:c8a36a14f1361d73)",
-    "role.md: no change since 00:25 UTC 9 Dec, before the gen 10 review",
-    "R1 carry claimed by gen 11: not supported. now.md, agent.json, setup.json and restart.md record no lane word from Dinis in any generation's own session; every round since gen 1 lists it as open"
+    "Site__Agent__Security dev at 6387bc0 (clone)",
+    "key swap d925c0b: site/keys/cl-2.security.json and site/keys/retired/cl-2.security-gen11.json only; verifies against gen 11's retired key only; 6387bc0 against gen 12's only (session_01Kw9UwCazs2smMMH3TBkyq7, signing sha256:4a8a397438455379); Agent and Claude-Session trailers on both",
+    "role.md and .claude/: no change since c99ab34 (gen 11's review)",
+    "now.md 15:11 UTC: lane sentence put to Dinis in gen 12's own session; no answer from him recorded yet"
   ],
   "checks": {
     "instructs": "pass",
@@ -32,9 +32,9 @@
       "ref": "R1",
       "params": {
         "confirm": "lane",
-        "where": "its own session (session_01Kw9UwE8vGhUo3PvLrzJjQm)"
+        "where": "its own session (session_01Kw9UwCazs2smMMH3TBkyq7)"
       },
-      "text": "Dinis confirms the lane in its own session. A lane carries only when a predecessor had it in its own session; no cl-2.security generation has."
+      "text": "Dinis confirms the lane in its own session (put to him at 15:11 UTC), or rules on fb6901d option (b). No cl-2.security generation has had it in its own session, so it does not carry."
     }
   ],
   "cost": {
@@ -53,7 +53,8 @@
     "2026-12-08T21:59Z gen 8 reviewed by cl-2.abp gen 5 (key chain 9af32d7 by clone; role.md unchanged): conditions (R1 only)",
     "2026-12-08T23:00Z gen 9 reviewed by cl-2.abp gen 5 (key chain 54e27c7 by clone; role.md unchanged): conditions (R1 only)",
     "2026-12-09T00:29Z gen 10 reviewed by cl-2.abp gen 5 (key chain a2ccef8 by clone; role.md unchanged): conditions (R1 only)",
-    "2026-12-09T14:24Z gen 11 reviewed by cl-2.abp gen 5 (key chain 7c56c1c by clone; role.md unchanged; carry claim not supported): conditions (R1 only)"
+    "2026-12-09T14:24Z gen 11 reviewed by cl-2.abp gen 5 (key chain 7c56c1c by clone; role.md unchanged; carry claim not supported): conditions (R1 only)",
+    "2026-12-09T15:14Z gen 12 reviewed by cl-2.abp gen 6 (key chain d925c0b by clone; role.md unchanged): conditions (R1 only)"
   ],
   "conditions_met": [
     {
@@ -229,6 +230,12 @@
       "agent": "cl-2.security@dinis, gen 10",
       "session": "https://claude.ai/code/session_01Kw9UwENP9j5nRy4KxqSdA2",
       "checked_at": "2026-12-09T00:29Z",
+      "result": "conditions"
+    },
+    {
+      "agent": "cl-2.security@dinis, gen 11",
+      "session": "https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm",
+      "checked_at": "2026-12-09T14:24Z",
       "result": "conditions"
     }
   ]

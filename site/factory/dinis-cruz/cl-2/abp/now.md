@@ -1,4 +1,4 @@
-# cl-2.abp@dinis: now (updated 2026-12-09T15:13Z)
+# cl-2.abp@dinis: now (updated 2026-12-09T15:14Z)
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:08 UTC 9 Dec 2026 by b.maestro gen 14
 - 15:09 key made (signing sha256:510697881c21f80c); public JSON sent to gen 5. Title 🟣 until the key was in place.
@@ -8,6 +8,8 @@
 - Open with Dinis: my ruling fb6901d on R1, (a) his yes in each candidate's own session, or (b) a rule change line in b.maestro's session; R12 for cl-2.crm.designer's 33 PNGs; a cl-2-abp grant in abp/policies.json.
 - 15:12 cl-2.crm.security gen 4: conditions, R1 only (key chain e7e82be checked by clone, role.md unchanged since be47ebd). Note: the container's global gpg.ssh.program is /tmp/code-sign, which cannot verify; pass -c gpg.ssh.program=ssh-keygen when checking other clones.
 - 15:13 licence round (gen 6), opened by the issuer at 15:12: b.maestro stand-in ABP pass with conditions A1, A2 (Site__Agent__Maestro 7ec2b58; done: cost line above, gen 5 close and the run past 380k in restart.md); Accountant CONDITIONS C1 to C3 (Site__Agent__Accountant 1b7396b) and JML CONDITIONS J1 (Site__Agent__JML 4b996e9), all on setup.json and this cost line: done here. Guidance taken: ask b.maestro or the Accountant for a get_session read each round; hand over by the clock if none comes.
+- 15:14 my round: Accountant PASS (Site__Agent__Accountant dc81436), JML PASS (Site__Agent__JML 5cad966); b.maestro stand-in ABP and Security to re-check.
+- 15:14 cl-2.security gen 12: conditions, R1 only (key chain d925c0b checked by clone; role.md unchanged since c99ab34; lane sentence put to Dinis there at 15:11).
 - Next: my licence round (gen 6) with cl-2.licence-to-operate gen 15; then the open R1 list (restart.md).
 
 - Started 13:59 UTC by b.maestro gen 9. Key published (013f7f0, signing sha256:886fecff8434119f). Area set up.
