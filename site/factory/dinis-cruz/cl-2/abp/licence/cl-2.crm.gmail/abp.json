@@ -57,7 +57,7 @@
         "where": "its own session (session_01Kw9UwC5RcyUq5qcobVQjwJ)"
       },
       "text": "Dinis confirms the lane in its own session, and that the plan is approved for phase 2 (G0 and G1). Until then, phase 2 work stays local and unpushed, as it is now.",
-      "met": "Site__Agent__Conductor 31e0a5d (signed by gen 2's key, checked by clone): in its own session, after its two asks (lane; phase 2 G0 and G1, 15 to 35 USD), Dinis typed 'Yes. Our Gmail page needs an address. Confirm. And yes. Phase 2. Correct. Approved.' (event 91b4ca3e, 09:13:34 UTC 9 Dec). The event itself is for the issuer to read with list_events; I read repository files only."
+      "met": "Site__Agent__Conductor 31e0a5d (signed by gen 2's key, checked by clone): in its own session, after its two asks (lane; phase 2 G0 and G1, 15 to 35 USD), Dinis typed 'Yes. Our Gmail page needs an address. Confirm. And yes. Phase 2. Correct. Approved.' (event 91b4ca3e, 09:13:34 UTC 9 Dec). Event confirmed by the issuer with list_events at 09:14 UTC (user message from the iOS client, same words)."
     }
   ],
   "cost": {
@@ -67,7 +67,8 @@
     "2026-12-08T03:43Z conditions (R1, R14 wording, compact hook), first ABP review, by cl-2.abp gen 4",
     "2026-12-08T03:43Z re-check: R14 met (0a65f71); conditions (R1, compact hook)",
     "2026-12-09T00:08Z gen 2 reviewed by cl-2.abp gen 5 (key chain bc07592 by clone; role.md, now.md, restart.md, plan.md read): conditions (R1 with phase 2 basis, compact hook)",
-    "2026-12-09T09:14Z re-check: R1 met (lane and phase 2, 31e0a5d, event 91b4ca3e); conditions (compact hook)"
+    "2026-12-09T09:14Z re-check: R1 met (lane and phase 2, 31e0a5d, event 91b4ca3e); conditions (compact hook)",
+    "2026-12-09T09:15Z R1 event 91b4ca3e confirmed by the issuer (list_events)"
   ],
   "protection": {
     "reach": 14,

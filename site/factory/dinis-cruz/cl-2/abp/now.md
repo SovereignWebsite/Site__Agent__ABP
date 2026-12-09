@@ -210,3 +210,4 @@
 - 09:13 9 Dec: cl-2.crm.ios gen 1 (session_01Kw9UwEAvZmx9oFPrQGSKXs; key 0296439): ABP conditions R1, compact hook.
 - 09:14 cl-2.crm.conductor gen 8: R1 met in its own session (Dinis 'Yes', e7e441e8, 09:12:48 UTC; 2e665dc signed); ABP pass. First R1 met in a candidate's own session in this round.
 - 09:14 cl-2.crm.gmail gen 2: R1 met in own session (lane and phase 2, 91b4ca3e, 31e0a5d signed); compact hook open.
+- 09:15 gmail's R1 event 91b4ca3e confirmed by the issuer (list_events).

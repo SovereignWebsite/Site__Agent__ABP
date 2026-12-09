@@ -1,0 +1,1075 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-2-abp-sovereignwebsite",
+ "run": "2026-12-08T04-19-22Z",
+ "started": "2026-12-08T04:19:22.534Z",
+ "ended": "2026-12-09T09:15:17.365Z",
+ "line": "",
+ "policy": {
+  "version": "0.2.0",
+  "sha256": "8f392de9d2a6f325"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-12-08T04:19:59.458Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T04:20:45.977Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T20:53:49.101Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T21:10:29.898Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T21:12:28.594Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T21:13:25.204Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T21:16:58.826Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T21:19:17.939Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T21:20:27.460Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T21:22:56.190Z",
+   "chars": 470,
+   "sha256": "d9821ac1ccb25460"
+  },
+  {
+   "t": "2026-12-08T21:24:03.911Z",
+   "chars": 470,
+   "sha256": "adaa2a3af4c8e729"
+  },
+  {
+   "t": "2026-12-08T21:24:51.332Z",
+   "chars": 470,
+   "sha256": "d9821ac1ccb25460"
+  },
+  {
+   "t": "2026-12-08T21:26:11.776Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T21:27:13.340Z",
+   "chars": 470,
+   "sha256": "d9821ac1ccb25460"
+  },
+  {
+   "t": "2026-12-08T21:28:03.462Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T21:30:31.275Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T21:31:24.848Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T21:32:36.209Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T21:34:39.186Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T21:36:34.670Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T21:43:04.197Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T21:49:34.270Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T21:53:51.058Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T21:54:50.884Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T21:58:44.226Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T22:04:29.194Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T22:08:52.373Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T22:29:55.919Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T22:33:20.736Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T22:40:21.654Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T22:44:02.305Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T22:48:25.732Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T22:49:00.586Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T22:52:13.785Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T22:56:21.520Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T23:00:14.082Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T23:01:47.939Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-08T23:03:26.170Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-09T00:07:20.440Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-09T00:08:00.408Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-09T00:09:26.599Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-09T00:24:44.885Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-09T00:28:49.675Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-09T00:33:08.984Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-09T00:34:47.610Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-09T09:13:00.042Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-09T09:13:51.210Z",
+   "chars": 470,
+   "sha256": "d9821ac1ccb25460"
+  },
+  {
+   "t": "2026-12-09T09:14:30.148Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  },
+  {
+   "t": "2026-12-09T09:15:10.726Z",
+   "chars": 469,
+   "sha256": "4daaa8ac4b1937f2"
+  }
+ ],
+ "session_events": [
+  {
+   "t": "2026-12-08T20:53:48.689Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-08T21:10:29.490Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-08T21:43:03.749Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-08T21:49:33.887Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-08T22:04:28.794Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-08T22:29:55.503Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-08T22:40:21.246Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-09T00:07:20.064Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-09T00:24:44.476Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-09T09:12:59.609Z",
+   "source": "resume"
+  }
+ ],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 286,
+  "by_kind": {
+   "connector": 83,
+   "own-title": 3,
+   "read": 49,
+   "shell": 151
+  }
+ },
+ "policies_executed": {},
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R12",
+  "R14"
+ ],
+ "mandate": {
+  "actions": 286,
+  "commits": [
+   {
+    "sha": "bd45d5a",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.gmail R1 met (lane and phase 2 in own session)",
+    "files": 2
+   },
+   {
+    "sha": "c26a298",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.conductor gen 8 pass (R1 met in own session)",
+    "files": 2
+   },
+   {
+    "sha": "49223e6",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.ios gen 1 review (R1, hook)",
+    "files": 2
+   },
+   {
+    "sha": "adecdb9",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.accountant gen 8 review (R1 only)",
+    "files": 2
+   },
+   {
+    "sha": "177fac4",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.jml gen 10 review (R1 only)",
+    "files": 2
+   },
+   {
+    "sha": "5b34077",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.security gen 10 review (R1 only)",
+    "files": 2
+   },
+   {
+    "sha": "7e4eaf0",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.llm-dev gen 5 review (R1, hook)",
+    "files": 2
+   },
+   {
+    "sha": "3d4454b",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.conductor gen 8 review (R1 only)",
+    "files": 2
+   },
+   {
+    "sha": "1089ac6",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.gmail gen 2 review (R1 with phase 2 basis, hook)",
+    "files": 2
+   },
+   {
+    "sha": "1956cd0",
+    "subject": "cl-2-abp-sovereignwebsite: issuer gen 12 pass carried",
+    "files": 2
+   },
+   {
+    "sha": "01f9d90",
+    "subject": "cl-2-abp-sovereignwebsite: b.maestro gen 14 guidance taken",
+    "files": 2
+   },
+   {
+    "sha": "f89b8a0",
+    "subject": "cl-2-abp-sovereignwebsite: b.maestro gen 14 pass",
+    "files": 2
+   },
+   {
+    "sha": "88cd259",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.security gen 9 review (R1 only)",
+    "files": 2
+   },
+   {
+    "sha": "77fb911",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.accountant gen 7 review (R1 only)",
+    "files": 2
+   },
+   {
+    "sha": "b399501",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.jml gen 9 review (R1 only)",
+    "files": 2
+   },
+   {
+    "sha": "3641aa2",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.llm-dev gen 4 review (R1, hook)",
+    "files": 2
+   },
+   {
+    "sha": "eb60edd",
+    "subject": "cl-2-abp-sovereignwebsite: issuer gen 11 pass carried",
+    "files": 2
+   },
+   {
+    "sha": "fcaaef3",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.qa gen line taken",
+    "files": 2
+   },
+   {
+    "sha": "d0f9807",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.conductor gen 7 review (R1 only)",
+    "files": 2
+   },
+   {
+    "sha": "83d0020",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.qa gen 2 review (R1, hook)",
+    "files": 2
+   },
+   {
+    "sha": "8b8564e",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.ux gen 4 review (R1 only)",
+    "files": 2
+   },
+   {
+    "sha": "acb1d37",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.llm-dev R14 wording taken",
+    "files": 2
+   },
+   {
+    "sha": "0726be5",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.security gen 8 review (R1 only)",
+    "files": 2
+   },
+   {
+    "sha": "a5922c7",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.outreach gen 2 review (R1, hook)",
+    "files": 2
+   },
+   {
+    "sha": "452a327",
+    "subject": "cl-2-abp-sovereignwebsite: issuer gen 10 pass; cl-2.crm.security gen 2 (R1 only)",
+    "files": 3
+   },
+   {
+    "sha": "eac22b3",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.llm-dev R14 wording re-checked (result unchanged)",
+    "files": 2
+   },
+   {
+    "sha": "c068975",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.designer R12 wording met; decision on 33 PNGs with Dinis",
+    "files": 2
+   },
+   {
+    "sha": "f2da0eb",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.accountant gen 6 review (R1 only)",
+    "files": 2
+   },
+   {
+    "sha": "55ed935",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.conductor gen 6 review (R1 only)",
+    "files": 2
+   },
+   {
+    "sha": "d63c93f",
+    "subject": "cl-2-abp-sovereignwebsite: issuer gen 9 pass (R13 met at 072deb0)",
+    "files": 2
+   },
+   {
+    "sha": "925d093",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.llm-dev gen 3 review (conditions R1, hook)",
+    "files": 2
+   },
+   {
+    "sha": "2c625db",
+    "subject": "cl-2-abp-sovereignwebsite: licence correction noted; issuer gen 9 R13 condition",
+    "files": 3
+   },
+   {
+    "sha": "990b704",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.outreach R14 met",
+    "files": 2
+   },
+   {
+    "sha": "9f46a54",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.jml gen 8 review (R1 only); cl-2.crm.qa R14 met",
+    "files": 3
+   },
+   {
+    "sha": "900a0c8",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.designer gen 2 review (conditions R1, hook, R12)",
+    "files": 2
+   },
+   {
+    "sha": "72929c9",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.sherpa R14 met",
+    "files": 2
+   },
+   {
+    "sha": "4a67176",
+    "subject": "cl-2-abp-sovereignwebsite: b.maestro gen 13 pass; cl-2.crm.security R14 met",
+    "files": 3
+   },
+   {
+    "sha": "eeb3194",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.qa and cl-2.crm.outreach gen 1 reviews (conditions)",
+    "files": 3
+   },
+   {
+    "sha": "8a65ada",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.security gen 1 review (conditions R1, R14 wording)",
+    "files": 2
+   },
+   {
+    "sha": "c942cec",
+    "subject": "cl-2-abp-sovereignwebsite: b.maestro gen 13 review (conditions R4 wake basis)",
+    "files": 2
+   },
+   {
+    "sha": "e7797c3",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.sherpa gen 1 review (conditions)",
+    "files": 2
+   },
+   {
+    "sha": "e1ef3d4",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.ux gen 3 review (conditions R1 only)",
+    "files": 2
+   },
+   {
+    "sha": "07a7f27",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.licence-to-operate gen 9 ABP pass carried",
+    "files": 2
+   },
+   {
+    "sha": "dcd09e5",
+    "subject": "cl-2-abp-sovereignwebsite: cl-2.crm.conductor gen 5 review (conditions R1 only)",
+    "files": 2
+   },
+   {
+    "sha": "e0d0cb8",
+    "subject": "cl-2-abp-sovereignwebsite: draft fix for repository locks (C12), not applied",
+    "files": 2
+   },
+   {
+    "sha": "f23e16d",
+    "subject": "cl-2-abp-sovereignwebsite: gen 5 licensed (Licence-to-Operate 9b26c0a)",
+    "files": 2
+   },
+   {
+    "sha": "2c6826c",
+    "subject": "cl-2-abp-sovereignwebsite: issuer holds only on JML record form",
+    "files": 1
+   }
+  ]
+ },
+ "reach": {
+  "attempts": 0,
+  "blocked": 0,
+  "observed": 0,
+  "denied": []
+ },
+ "breaches": [
+  {
+   "kind": "write-outside-grant",
+   "what": "bd45d5a wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.gmail/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "bd45d5a wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "c26a298 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.conductor/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "c26a298 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "49223e6 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.ios/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "49223e6 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "adecdb9 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.accountant/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "adecdb9 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "177fac4 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.jml/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "177fac4 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "5b34077 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.security/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "5b34077 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "7e4eaf0 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.llm-dev/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "7e4eaf0 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "3d4454b wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.conductor/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "3d4454b wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "1089ac6 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.gmail/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "1089ac6 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "1956cd0 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.licence-to-operate/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "1956cd0 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "01f9d90 wrote site/factory/dinis-cruz/cl-2/abp/licence/b.maestro/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "01f9d90 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "f89b8a0 wrote site/factory/dinis-cruz/cl-2/abp/licence/b.maestro/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "f89b8a0 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "88cd259 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.security/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "88cd259 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "77fb911 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.accountant/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "77fb911 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "b399501 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.jml/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "b399501 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "3641aa2 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.llm-dev/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "3641aa2 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "eb60edd wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.licence-to-operate/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "eb60edd wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "fcaaef3 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.qa/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "fcaaef3 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "d0f9807 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.conductor/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "d0f9807 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "83d0020 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.qa/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "83d0020 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "8b8564e wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.ux/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "8b8564e wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "acb1d37 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.llm-dev/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "acb1d37 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "0726be5 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.security/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "0726be5 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "a5922c7 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.outreach/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "a5922c7 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "452a327 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.security/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "452a327 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.licence-to-operate/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "452a327 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "eac22b3 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.llm-dev/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "eac22b3 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "c068975 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.designer/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "c068975 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "f2da0eb wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.accountant/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "f2da0eb wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "55ed935 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.conductor/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "55ed935 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "d63c93f wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.licence-to-operate/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "d63c93f wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "925d093 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.llm-dev/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "925d093 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "2c625db wrote site/factory/dinis-cruz/cl-2/abp/agent.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "2c625db wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.licence-to-operate/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "2c625db wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "990b704 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.outreach/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "990b704 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "9f46a54 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.qa/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "9f46a54 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.jml/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "9f46a54 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "900a0c8 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.designer/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "900a0c8 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "72929c9 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.sherpa/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "72929c9 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "4a67176 wrote site/factory/dinis-cruz/cl-2/abp/licence/b.maestro/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "4a67176 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.security/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "4a67176 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "eeb3194 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.outreach/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "eeb3194 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.qa/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "eeb3194 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "8a65ada wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.security/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "8a65ada wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "c942cec wrote site/factory/dinis-cruz/cl-2/abp/licence/b.maestro/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "c942cec wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "e7797c3 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.sherpa/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "e7797c3 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "e1ef3d4 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.ux/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "e1ef3d4 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "07a7f27 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.licence-to-operate/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "07a7f27 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "dcd09e5 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.conductor/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "dcd09e5 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "e0d0cb8 wrote site/factory/dinis-cruz/cl-2/abp/design/2026-12-08__draft-no-repository-locks.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "e0d0cb8 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "f23e16d wrote site/factory/dinis-cruz/cl-2/abp/agent.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "f23e16d wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "2c6826c wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  }
+ ],
+ "counts": {
+  "requests": 49,
+  "tool_calls": 286,
+  "in_mandate": 286,
+  "out_of_mandate": 0,
+  "attempts": 0,
+  "breaches": 98
+ }
+}
