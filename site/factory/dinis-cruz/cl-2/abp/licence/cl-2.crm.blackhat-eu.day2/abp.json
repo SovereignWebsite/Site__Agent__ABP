@@ -3,7 +3,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwDKefdRZq21JE1g6Jo",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2026-12-09T16:08Z",
+  "checked_at": "2026-12-09T16:12Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
   "asked_by": "cl-2.licence-to-operate gen 16, 16:07 UTC 9 Dec",
   "result": "conditions",
@@ -12,7 +12,8 @@
     "key chain: swap 437220b verifies against gen 1's key only (not gen 2's), names session_01Kw9UwDKefdRZq21JE1g6Jo and signing sha256:16c18fdfdb100be0; e940242 verifies against gen 2's key; gen 1's file retired, superseded_by gen 2",
     "role.md unchanged since df2f941 (the one gen 1's pass cited); Wrong session line names owners; wake none (reactive)",
     "setup.json lane is now 'follow-ups only, drafts for Dinis to send' (day 2 closed by Dinis 15:49 UTC); lane_confirmation null; basis is Dinis's words of 10:26 UTC in b.maestro's session (relayed)",
-    "no em dash in the area or commit messages; no compact matcher at the repository root"
+    "no em dash in the area or commit messages; no compact matcher at the repository root",
+    "re-check at Site__Agent__CRM 84ce71b (hook 55b1d92): 84ce71b and 4094a7a verify against gen 2's key; setup.json secrets_incidents is now []; the root compact hook is present: 55b1d92 adds .claude/settings.json (SessionStart, matcher compact) and .claude/hooks/after-compact.sh (prints paths and the key label only, reads no secret folder); 55b1d92 carries an SSH signature by a key not published in this repository (the hook is the root's, not the agent's)"
   ],
   "checks": {
     "instructs": "pass",
@@ -30,22 +31,13 @@
       "ref": "R1",
       "params": {
         "confirm": "lane",
-        "where": "its own session (session_01Kw9UwDKefdRZq21JE1g6Jo), or Dinis's yes on a showing of this exact sentence in b.maestro's session"
+        "where": "its own session (session_01Kw9UwDKefdRZq21JE1g6Jo), or Dinis's yes on a showing of this exact sentence in b.maestro's session (it is not on b.maestro's list of 14: it needs its own yes, or a showing of this exact sentence)"
       },
       "text": "Dinis confirms the lane as now worded ('Day 2 of Black Hat Europe 2026 (closed by Dinis 15:49 UTC): follow-ups only, drafts for Dinis to send; freelance AI engineer task via the CRM follow-up and the vault'). A yes typed in gen 1's session does not carry (new generation, new wording)."
-    },
-    {
-      "ref": "compact-hook",
-      "params": {
-        "repo": "Site__Agent__CRM",
-        "model": "Site__Agent__ABP 7b2b7bc"
-      },
-      "text": "A SessionStart compact hook at the repository root; patch 6038055 is with the conductor for infra; met when it lands at the root."
     }
   ],
   "guidance": [
-    "The key swap 437220b also changes the sealed vault file in the same commit; keep the key swap alone so the signer check reads one thing (as b.maestro did in a1f72f5).",
-    "setup.json secrets_incidents is null: write [] so the check reads 'none'."
+    "The key swap 437220b also changes the sealed vault file in the same commit; keep the key swap alone so the signer check reads one thing (as b.maestro did in a1f72f5)."
   ],
   "conditions_met": [
     {
@@ -173,7 +165,8 @@
     "2026-12-09T10:31Z gen 1 reviewed by cl-2.abp gen 5: conditions (R1, compact hook)",
     "2026-12-09T10:33Z hook patch ready (6038055); R1 asked of Dinis; conditions unchanged",
     "2026-12-09T15:25Z R1 met (Site__Agent__CRM 45e3467, re-checked by cl-2.abp gen 6); conditions: root compact hook only (patch 6038055 with infra)",
-    "2026-12-09T16:08Z gen 2 reviewed by cl-2.abp gen 7 (key chain 437220b by clone, gen 1's key only; role.md unchanged): conditions (R1, compact hook)"
+    "2026-12-09T16:08Z gen 2 reviewed by cl-2.abp gen 7 (key chain 437220b by clone, gen 1's key only; role.md unchanged): conditions (R1, compact hook)",
+    "2026-12-09T16:12Z re-check by cl-2.abp gen 7 at CRM 84ce71b: root compact hook met (55b1d92), secrets_incidents fixed; conditions: R1 only"
   ],
   "previous": []
 }
