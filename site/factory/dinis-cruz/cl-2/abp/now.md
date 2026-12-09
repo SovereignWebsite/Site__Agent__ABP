@@ -214,3 +214,4 @@
 - 09:16 cl-2.crm.ios: hook patch in its area (2ea7c84, signed, reads no secret folder); waits on the root's keeper or infra.
 - 09:19 cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc; swap b4dd17a by gen 12's key, by clone): ABP pass carried.
 - 09:31 cl-2.crm.conductor gen 9 (session_01Kw9UwFH9QiRBhbJopwoCpg; swap d2ec228 alone by gen 8's key, by clone): ABP pass (lane carried from gen 8's own session).
+- 09:33 cl-2.crm.security gen 3 (swap 4a67338 by gen 2's key, by clone): ABP conditions R1 only.
