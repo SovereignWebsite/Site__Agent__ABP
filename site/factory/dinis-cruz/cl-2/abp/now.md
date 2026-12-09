@@ -207,3 +207,4 @@
 - 00:29 cl-2.security gen 10 (swap a2ccef8 by gen 9's key, by clone): ABP conditions R1 only.
 - 00:33 cl-2.jml gen 10 (swap f3aaeff by gen 9's key, by clone): ABP conditions R1 only.
 - 00:35 cl-2.accountant gen 8 (swap 74a2691 by gen 7's key, by clone): ABP conditions R1 only.
+- 09:13 9 Dec: cl-2.crm.ios gen 1 (session_01Kw9UwEAvZmx9oFPrQGSKXs; key 0296439): ABP conditions R1, compact hook.
