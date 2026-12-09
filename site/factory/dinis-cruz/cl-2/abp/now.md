@@ -219,3 +219,4 @@
 - 10:31 cl-2.crm.blackhat-eu.day2 gen 1 (session_01Kw9UwBcy9sg3SWH5FszvSR; key 4384952): ABP conditions R1, compact hook; guidance: people data held only in session is lost at a recycle, ask for the day 2 vault early.
 - 10:33 cl-2.crm.blackhat-eu.day2: hook patch 6038055 (signed, no secret folder); R1 asked of Dinis; conditions unchanged.
 - 10:38 cl-2.crm.blackhat-eu.day2: Dinis's words in its own session (~10:34, ~10:37: welcome, read day 1's way of working, vault access for day 1 and BH CRM, reshape the vault for several days) are instructions that widen its lane beyond role.md, not a yes to a lane: R1 not yet met. Advised: R1 sentence and role.md to match his words, then his yes.
+- 14:19 cl-2.crm.llm-dev gen 6 (swap 49878f5 by gen 5's key, by clone; R38 added to role.md): ABP conditions R1, compact hook.
