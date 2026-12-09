@@ -1,18 +1,17 @@
 {
-  "agent": "cl-2.crm.llm-dev@dinis, gen 9",
-  "session": "https://claude.ai/code/session_01Kw9UwCkkVmnsArXBiYE6Zo",
+  "agent": "cl-2.crm.llm-dev@dinis, gen 10",
+  "session": "https://claude.ai/code/session_01Kw9UwFTMa1r9Hoe7QdaJ63",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2026-12-09T16:09Z",
+  "checked_at": "2026-12-09T16:27Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate gen 16, 16:14 UTC 9 Dec (issuer's clock)",
+  "asked_by": "cl-2.licence-to-operate gen 16, 16:28 UTC 9 Dec (issuer's clock)",
   "result": "conditions",
   "evidence": [
-    "Site__Agent__LLM dev at 80f1f01 (clone)",
-    "key chain: swap caad59d changes only site/keys/cl-2.crm.llm-dev.json and retired/...-gen8.json and verifies against gen 8's key only; 074e761 (area move) verifies against gen 9's key (signing sha256:e5a3b8f59b2c8751, session_01Kw9UwCkkVmnsArXBiYE6Zo)",
-    "role.md and lane unchanged since gen 8's review (no diff 9141efd..80f1f01); lane_confirmation null",
-    "root compact hook now present: 80f1f01 adds .claude/settings.json (SessionStart, matcher compact) and tools/after-compact.sh; the script prints paths and public fingerprints only, reads no secret folder",
-    "no em dash in the area prose or the commit messages"
+    "Site__Agent__LLM dev at b651960 (clone)",
+    "key chain: swap 59fe514 changes only site/keys/cl-2.crm.llm-dev.json and retired/...-gen9.json and verifies against gen 9's key only; 31e9738 and b651960 verify against gen 10's key (signing sha256:2e1de360e3b8f93a, session_01Kw9UwFTMa1r9Hoe7QdaJ63)",
+    "role.md, lane and the root hook files unchanged since 80f1f01 (no diff in role.md, .claude or tools); lane_confirmation null",
+    "no em dash in role.md, setup.json or the commit messages"
   ],
   "checks": {
     "instructs": "pass",
@@ -25,17 +24,15 @@
     "facts": "pass",
     "compact-hook": "conditions (none in the home repository)"
   },
-  "guidance": [
-    "The hook's step 3 tells the agent to call get_session; where a session's hook refuses it, the agent asks its parent for a read. No change needed."
-  ],
+  "guidance": [],
   "conditions": [
     {
       "ref": "R1",
       "params": {
         "confirm": "lane",
-        "where": "its own session (session_01Kw9UwFbR1N2GaGbnFD4YEg)"
+        "where": "its own session (session_01Kw9UwFTMa1r9Hoe7QdaJ63), or Dinis's yes on b.maestro's showing of this exact sentence (lanes-for-dinis.md, item 10)"
       },
-      "text": "Dinis confirms the lane in its own session, or says yes to this exact sentence on b.maestro's showing (lanes-for-dinis.md, item 10); no generation of this role has had it."
+      "text": "Dinis confirms the lane in its own session or on the showing; no generation of this role has had it."
     }
   ],
   "conditions_met": [],
@@ -54,7 +51,8 @@
     "2026-12-09T14:19Z gen 6 reviewed by cl-2.abp gen 5 (key chain 49878f5 by clone; role.md diff read): conditions (R1, compact hook)",
     "2026-12-09T14:59Z gen 7 reviewed by cl-2.abp gen 5 (key chain 5c847ad by clone; role.md unchanged): conditions (R1, compact hook)",
     "2026-12-09T15:39Z gen 8 reviewed by cl-2.abp gen 7 (key chain 6b4e7fd by clone, gen 7's key only; role.md unchanged): conditions (R1, compact hook)",
-    "2026-12-09T16:09Z gen 9 reviewed by cl-2.abp gen 7 (key chain caad59d by clone, gen 8's key only; role.md unchanged): conditions (R1 only; root compact hook met by 80f1f01)"
+    "2026-12-09T16:09Z gen 9 reviewed by cl-2.abp gen 7 (key chain caad59d by clone, gen 8's key only; role.md unchanged): conditions (R1 only; root compact hook met by 80f1f01)",
+    "2026-12-09T16:27Z gen 10 reviewed by cl-2.abp gen 7 (key chain 59fe514 by clone, gen 9's key only; role.md and hook unchanged): conditions (R1 only)"
   ],
   "protection": {
     "reach": 14,
