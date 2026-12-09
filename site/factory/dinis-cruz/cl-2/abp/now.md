@@ -223,3 +223,4 @@
 - 14:24 cl-2.security gen 11 (swap 7c56c1c by gen 10's key, by clone): ABP conditions R1 only; its claim that R1 carries is not supported (no generation had his lane word in its own session).
 - 14:31 cl-2.licence-to-operate gen 14 (session_01Kw9UwDhjCicGvuPrtJZrSv; swap 88bd235 by gen 13's key, by clone): ABP pass carried.
 - 14:33 cl-2.jml gen 11 (swap 17711ae by gen 10's key) and cl-2.accountant gen 9 (swap 6624f83 by gen 8's key), by clone: ABP conditions R1 only, each.
+- 14:35 cl-2.crm.ux gen 5 (swap 3953db6 by gen 4's key, by clone): ABP conditions R1 only (asked of Dinis in its session).
