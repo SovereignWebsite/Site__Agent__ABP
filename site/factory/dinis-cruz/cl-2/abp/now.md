@@ -1,11 +1,12 @@
-# cl-2.abp@dinis: now (updated 2026-12-09T15:10Z)
+# cl-2.abp@dinis: now (updated 2026-12-09T15:12Z)
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:08 UTC 9 Dec 2026 by b.maestro gen 14
 - 15:09 key made (signing sha256:510697881c21f80c); public JSON sent to gen 5. Title 🟣 until the key was in place.
 - 15:10 key swap ca31195 by gen 5, checked by clone (only the two key files; Good signature with gen 5's key, signing sha256:1178186a88750a24). b.maestro told to check it and archive gen 5. My message to b.maestro said 15:11; date -u read 15:10 (a minute ahead, corrected here).
 - get_session refused by the ABP hook (R4), not worked round. Context: unknown (set_session_title reports 0). Cost: no paid tools.
 - Open with Dinis: my ruling fb6901d on R1, (a) his yes in each candidate's own session, or (b) a rule change line in b.maestro's session; R12 for cl-2.crm.designer's 33 PNGs; a cl-2-abp grant in abp/policies.json.
-- Next: my licence round (gen 6) with cl-2.licence-to-operate gen 15; then cl-2.crm.security gen 4 (restart.md).
+- 15:12 cl-2.crm.security gen 4: conditions, R1 only (key chain e7e82be checked by clone, role.md unchanged since be47ebd). Note: the container's global gpg.ssh.program is /tmp/code-sign, which cannot verify; pass -c gpg.ssh.program=ssh-keygen when checking other clones.
+- Next: my licence round (gen 6) with cl-2.licence-to-operate gen 15; then the open R1 list (restart.md).
 
 - Started 13:59 UTC by b.maestro gen 9. Key published (013f7f0, signing sha256:886fecff8434119f). Area set up.
 - Read: the round (account-c/license-to-operate.md), the ABP rules (account-c/licence/abp/.agent-setup.md 0.2) and cl-3.abp's learnings.
