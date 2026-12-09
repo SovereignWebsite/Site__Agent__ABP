@@ -212,3 +212,4 @@
 - 09:14 cl-2.crm.gmail gen 2: R1 met in own session (lane and phase 2, 91b4ca3e, 31e0a5d signed); compact hook open.
 - 09:15 gmail's R1 event 91b4ca3e confirmed by the issuer (list_events).
 - 09:16 cl-2.crm.ios: hook patch in its area (2ea7c84, signed, reads no secret folder); waits on the root's keeper or infra.
+- 09:19 cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc; swap b4dd17a by gen 12's key, by clone): ABP pass carried.
