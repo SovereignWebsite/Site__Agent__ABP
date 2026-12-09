@@ -103,6 +103,32 @@
     "wrong_session": "role.md: set-up to cl-2.jml, keys to cl-2.security, budget to cl-2.accountant, issuing to cl-2.licence-to-operate, licence questions and anything across accounts to b.maestro"
   },
   "secrets_incidents": [],
-  "updated_at": "2026-12-08T03:52Z",
-  "recycle_tokens": 380000
+  "updated_at": "2026-12-09T15:13Z",
+  "recycle_tokens": 380000,
+  "previous_generation": {
+    "generation": 5,
+    "session": "https://claude.ai/code/session_01Kw9UwEKZjXMh4s8QeJpExh",
+    "hand_over": "3e97754 (and bca6cb0)",
+    "key_swap": "ca31195",
+    "archived": "by b.maestro gen 14, 15:10 UTC 9 Dec",
+    "close_at_archive": {
+      "usd": 61.23,
+      "tokens": 671186,
+      "read_by": "cl-2.accountant gen 9, get_session 15:12 UTC 9 Dec"
+    }
+  },
+  "compact_hook": ".claude/hooks/after-compact.sh (repository root; b.abp's, R6; prints paths only)",
+  "licence": {
+    "file": null,
+    "commit": null,
+    "state": "gen 6 round opened by cl-2.licence-to-operate gen 15 at 15:12 UTC 9 Dec; gen 5's licence ended with the key swap"
+  },
+  "role_file": "site/factory/dinis-cruz/cl-2/abp/role.md",
+  "cost": {
+    "usd": 1.21,
+    "tokens": 133083,
+    "read": "own set_session_title reply, 15:11 UTC 9 Dec (cl-2.accountant read the same at 15:12)",
+    "pushes_today_gen6": 3,
+    "paid_tools": "none"
+  }
 }

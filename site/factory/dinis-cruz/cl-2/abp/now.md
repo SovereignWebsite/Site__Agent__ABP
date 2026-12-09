@@ -1,11 +1,13 @@
-# cl-2.abp@dinis: now (updated 2026-12-09T15:12Z)
+# cl-2.abp@dinis: now (updated 2026-12-09T15:13Z)
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:08 UTC 9 Dec 2026 by b.maestro gen 14
 - 15:09 key made (signing sha256:510697881c21f80c); public JSON sent to gen 5. Title 🟣 until the key was in place.
 - 15:10 key swap ca31195 by gen 5, checked by clone (only the two key files; Good signature with gen 5's key, signing sha256:1178186a88750a24). b.maestro told to check it and archive gen 5. My message to b.maestro said 15:11; date -u read 15:10 (a minute ahead, corrected here).
-- get_session refused by the ABP hook (R4), not worked round. Context: unknown (set_session_title reports 0). Cost: no paid tools.
+- get_session refused by the ABP hook (R4), not worked round. Gen 5 closed at archive at 61.23 USD and 671,186 tokens (cl-2.accountant's get_session read, 15:12 UTC).
+- Cost: 1.21 USD and 133,083 tokens (my set_session_title reply, 15:11 UTC; cl-2.accountant read the same at 15:12); pushes today (gen 6): 3 with this one; paid tools: none.
 - Open with Dinis: my ruling fb6901d on R1, (a) his yes in each candidate's own session, or (b) a rule change line in b.maestro's session; R12 for cl-2.crm.designer's 33 PNGs; a cl-2-abp grant in abp/policies.json.
 - 15:12 cl-2.crm.security gen 4: conditions, R1 only (key chain e7e82be checked by clone, role.md unchanged since be47ebd). Note: the container's global gpg.ssh.program is /tmp/code-sign, which cannot verify; pass -c gpg.ssh.program=ssh-keygen when checking other clones.
+- 15:13 licence round (gen 6), opened by the issuer at 15:12 (b.maestro as ABP stand-in): Accountant CONDITIONS C1 to C3 (Site__Agent__Accountant 1b7396b) and JML CONDITIONS J1 (Site__Agent__JML 4b996e9), all on setup.json and this cost line: done here. Guidance taken: ask b.maestro or the Accountant for a get_session read each round; hand over by the clock if none comes.
 - Next: my licence round (gen 6) with cl-2.licence-to-operate gen 15; then the open R1 list (restart.md).
 
 - Started 13:59 UTC by b.maestro gen 9. Key published (013f7f0, signing sha256:886fecff8434119f). Area set up.
