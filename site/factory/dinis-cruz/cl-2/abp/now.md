@@ -202,3 +202,4 @@
 - 23:03 b.maestro gen 14 took the guidance (a1f72f5, signed by its key).
 - 00:07 9 Dec: cl-2.licence-to-operate gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD; swap 0f22327 by gen 11's key, by clone): ABP pass carried.
 - 00:08 cl-2.crm.gmail gen 2 (swap bc07592 by gen 1's key, by clone): ABP conditions R1 (lane, and plan approval for phase 2: G0 and G1 built locally on relayed words read by the conductor; nothing pushed, no connector) and compact hook.
+- 00:09 cl-2.crm.conductor gen 8 (swap 1e3c49f by gen 7's key, by clone): ABP conditions R1 only; guidance: recycles past 380k, key swap alone, gmail phase 2 basis.

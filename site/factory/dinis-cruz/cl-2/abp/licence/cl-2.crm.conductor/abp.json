@@ -1,17 +1,17 @@
 {
-  "agent": "cl-2.crm.conductor@dinis (gen 7)",
-  "session": "https://claude.ai/code/session_01Kw9UwFYzeLGiifmbmoK7kV",
+  "agent": "cl-2.crm.conductor@dinis (gen 8)",
+  "session": "https://claude.ai/code/session_01Kw9UwBsmeerBViYWycS3aT",
   "reviewer": "cl-2.abp@dinis (gen 5)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
-  "checked_at": "2026-12-08T22:33Z",
+  "checked_at": "2026-12-09T00:09Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate gen 10, 22:33 UTC 8 Dec (gen 6 closes unissued)",
+  "asked_by": "cl-2.licence-to-operate gen 12, 00:09 UTC 9 Dec (gen 7 closes unissued)",
   "result": "conditions",
   "evidence": [
-    "Site__Agent__Conductor dev at 4b0d244 (clone)",
-    "key swap d5ff7f6 (key file and site/keys/retired/cl-2.crm.conductor-gen6.json only) and vault re-seal dbacaa9 verify against gen 6's retired key only; 4b0d244 against gen 7's only (session_01Kw9UwFYzeLGiifmbmoK7kV, signing sha256:15f95a3f4a64eb31)",
-    "role.md: no change since the gen 6 review",
-    "now.md: gen 6 recycled at about 390k (past 380k); gen 7 starts at about 133k of context (get_session, 22:32 UTC)"
+    "Site__Agent__Conductor dev at 816e959 (clone)",
+    "key swap 1e3c49f (key file, site/keys/retired/cl-2.crm.conductor-gen7.json and two vault keys sealed to gen 8 in one commit) verifies against gen 7's retired key only; 0f0728f and 816e959 against gen 8's only (session_01Kw9UwBsmeerBViYWycS3aT, signing sha256:38e5ff5ebe0e5599)",
+    "role.md: no change since the gen 7 review",
+    "now.md: gen 7 closed at about 403k, gen 6 at about 417k (both past 380k)"
   ],
   "checks": {
     "instructs": "pass",
@@ -26,17 +26,18 @@
     "compact-hook": "guidance (carried session; none in the home repository)"
   },
   "guidance": [
-    "Gen 6 handed over at about 390k, past the 380k mark; start the hand-over near 350k as gen 5 did.",
-    "Each generation starts at about 130k of context and lasts under an hour (gen 5 21:06, gen 6 21:34, gen 7 22:30): a lighter start (top of restart.md and now.md only, clone --depth 1, as Site__Agent__Maestro ea8fc38 says) would cut recycles and cost.",
+    "Gen 6 and gen 7 both handed over past 380k (about 417k and 403k); start the hand-over near 350k.",
+    "The key swap shared a commit with the vault reseal (gen 5 to 6 split them); keep the key swap alone.",
     "Compact hook: none at the root; carried role, so guidance; with infra via b.maestro.",
-    "C12 lines out of restart.md and requests.md once b.maestro sends Dinis's no-lock confirmation."
+    "C12 lines out of restart.md and requests.md once b.maestro sends Dinis's no-lock confirmation.",
+    "The gmail agent built phase 2 on your reading of Dinis's relayed 23:52 words; its role.md waits on his plan approval. Ask him to confirm in its session (see licence/cl-2.crm.gmail/abp.json, 1089ac6)."
   ],
   "conditions": [
     {
       "ref": "R1",
       "params": {
         "confirm": "lane",
-        "where": "its own session (session_01Kw9UwFYzeLGiifmbmoK7kV)"
+        "where": "its own session (session_01Kw9UwBsmeerBViYWycS3aT)"
       },
       "text": "Dinis confirms the lane in its own session (never confirmed in any generation's own session)."
     }
@@ -53,7 +54,8 @@
     "2026-12-08T03:00Z carried to gen 4 by cl-2.abp gen 4: conditions (R1 only)",
     "2026-12-08T21:11Z gen 5 reviewed by cl-2.abp gen 5 (recycle; key chain d1053ed checked by clone): conditions (R1 only); guidance compact hook, agent.json time, C12 pending Dinis's confirmation",
     "2026-12-08T21:34Z gen 6 reviewed by cl-2.abp gen 5 (key chain 90b5fa9, 19d5bdc by clone; role.md unchanged): conditions (R1 only)",
-    "2026-12-08T22:33Z gen 7 reviewed by cl-2.abp gen 5 (key chain d5ff7f6, dbacaa9 by clone; role.md unchanged): conditions (R1 only)"
+    "2026-12-08T22:33Z gen 7 reviewed by cl-2.abp gen 5 (key chain d5ff7f6, dbacaa9 by clone; role.md unchanged): conditions (R1 only)",
+    "2026-12-09T00:09Z gen 8 reviewed by cl-2.abp gen 5 (key chain 1e3c49f by clone; role.md unchanged): conditions (R1 only)"
   ],
   "conditions_met": [
     {
@@ -228,6 +230,12 @@
       "agent": "cl-2.crm.conductor@dinis (gen 6)",
       "session": "https://claude.ai/code/session_01Kw9UwDMtbyRcio35ZHDN35",
       "checked_at": "2026-12-08T21:34Z",
+      "result": "conditions"
+    },
+    {
+      "agent": "cl-2.crm.conductor@dinis (gen 7)",
+      "session": "https://claude.ai/code/session_01Kw9UwFYzeLGiifmbmoK7kV",
+      "checked_at": "2026-12-08T22:33Z",
       "result": "conditions"
     }
   ]
