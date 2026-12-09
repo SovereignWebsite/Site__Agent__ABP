@@ -9,7 +9,7 @@
   "started_by": {
     "agent": "b.maestro@SovereignWebsite.dinis (gen 14)",
     "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
-    "basis": "Started by b.maestro gen 14 at 15:29 UTC 9 Dec 2026 on Dinis Cruz's word in b.maestro's session ('change the license process ... to use sonnet agents and let Claude do the compression'; 'make it more efficient and effective (in terms of token consumption)'). Takes gen 6's state (restart.md hand-over 81f4c88). The lane was confirmed by Dinis in gen 2's session (below); R1 for gen 7 needs his yes in this session: not yet.",
+    "basis": "Started by b.maestro gen 14 at 15:29 UTC 9 Dec 2026 on Dinis Cruz's word in b.maestro's session ('make it more efficient and effective (in terms of token consumption)'). Takes gen 6's state (restart.md hand-over 81f4c88). The lane was confirmed by Dinis in gen 2's session (below); R1 for gen 7 needs his yes in this session: not yet.",
     "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dc60772/site/factory/dinis-cruz/account-b/start-prompts/cl-2.abp.md",
     "confirmed_by_dinis": "\"yes, confirmed: you're cl-2.abp reviewing account B's LtO\", in gen 2's session, 2026-12-07T15:11Z",
     "confirmed_in_own_session": {
@@ -111,5 +111,5 @@
     "key": "25f0ed7 (gen 5); gen 6 key ca31195 needs a new licence",
     "correction": "fe3b6c5 (issuer gen 9, 21:30Z): generation set to 5 after an issue.py defect wrote {}; nothing else changed; checked by clone"
   },
-  "model": "sonnet"
+  "model": "the model Dinis named on 9 Dec 2026, 15:27 UTC"
 }

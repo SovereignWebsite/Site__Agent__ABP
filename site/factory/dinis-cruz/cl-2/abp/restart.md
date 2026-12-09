@@ -1,6 +1,6 @@
 # cl-2.abp@dinis: restart
 
-## Gen 7 (session_01Kw9UwBMuHWqGetEFDKi29a, started 15:29 UTC 9 Dec 2026 by b.maestro gen 14; model sonnet; NO RECYCLING)
+## Gen 7 (session_01Kw9UwBMuHWqGetEFDKi29a, started 15:29 UTC 9 Dec 2026 by b.maestro gen 14; the model Dinis named on 9 Dec 15:27 UTC; NO RECYCLING)
 After any compaction reload: CLAUDE.md, this top block, top of now.md, setup.json; note the compaction (time, tokens before and after) in now.md. Be token-lean: read by section, clone --depth 1.
 - Key swap 7ed35e0 (signed by gen 6; key sha256:70d2067c265778cd, signing sha256:6674e0289a5acb82). b.maestro asked to check and archive gen 6 (15:33).
 - Not issued: R1 (Dinis's lane yes must be typed in this session). Licence round for gen 7 with the issuer (gen 16); reviews of me by Accountant gen 11, JML gen 13, Security gen 13; b.maestro stands in for my ABP review.
