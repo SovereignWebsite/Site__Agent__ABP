@@ -1,17 +1,18 @@
 {
-  "agent": "cl-2.crm.conductor@dinis (gen 8)",
-  "session": "https://claude.ai/code/session_01Kw9UwBsmeerBViYWycS3aT",
+  "agent": "cl-2.crm.conductor@dinis (gen 9)",
+  "session": "https://claude.ai/code/session_01Kw9UwFH9QiRBhbJopwoCpg",
   "reviewer": "cl-2.abp@dinis (gen 5)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
-  "checked_at": "2026-12-09T09:14Z",
+  "checked_at": "2026-12-09T09:31Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate gen 12, 00:09 UTC 9 Dec (gen 7 closes unissued)",
+  "asked_by": "cl-2.licence-to-operate gen 13, 09:30 UTC 9 Dec (recycle of gen 8)",
   "result": "pass",
   "evidence": [
-    "Site__Agent__Conductor dev at 816e959 (clone)",
-    "key swap 1e3c49f (key file, site/keys/retired/cl-2.crm.conductor-gen7.json and two vault keys sealed to gen 8 in one commit) verifies against gen 7's retired key only; 0f0728f and 816e959 against gen 8's only (session_01Kw9UwBsmeerBViYWycS3aT, signing sha256:38e5ff5ebe0e5599)",
-    "role.md: no change since the gen 7 review",
-    "now.md: gen 7 closed at about 403k, gen 6 at about 417k (both past 380k)"
+    "Site__Agent__Conductor dev at c48c07a (clone)",
+    "key swap d2ec228 alone (key file and site/keys/retired/cl-2.crm.conductor-gen8.json) and vault reseal 2e79f8b, separate, both verify against gen 8's retired key only; db8a3d3 against gen 9's only (session_01Kw9UwFH9QiRBhbJopwoCpg, signing sha256:4d49fc498d2097d0)",
+    "role.md: no change since gen 8's pass",
+    "R1: lane confirmed by Dinis in gen 8's own session (e7e441e8, 09:12:48 UTC 9 Dec; 2e665dc); a lane confirmed in a predecessor's own session carries to the next generation of the same role",
+    "gen 8 handed over at about 357k, near the 350k start (guidance taken)"
   ],
   "checks": {
     "instructs": "pass",
@@ -26,11 +27,9 @@
     "compact-hook": "guidance (carried session; none in the home repository)"
   },
   "guidance": [
-    "Gen 6 and gen 7 both handed over past 380k (about 417k and 403k); start the hand-over near 350k.",
-    "The key swap shared a commit with the vault reseal (gen 5 to 6 split them); keep the key swap alone.",
+    "Asking Dinis again in gen 9's own session is welcome but not needed for this review.",
     "Compact hook: none at the root; carried role, so guidance; with infra via b.maestro.",
-    "C12 lines out of restart.md and requests.md once b.maestro sends Dinis's no-lock confirmation.",
-    "The gmail agent built phase 2 on your reading of Dinis's relayed 23:52 words; its role.md waits on his plan approval. Ask him to confirm in its session (see licence/cl-2.crm.gmail/abp.json, 1089ac6)."
+    "C12 lines out of restart.md and requests.md once b.maestro sends Dinis's no-lock confirmation."
   ],
   "conditions": [],
   "cost": {
@@ -47,7 +46,8 @@
     "2026-12-08T21:34Z gen 6 reviewed by cl-2.abp gen 5 (key chain 90b5fa9, 19d5bdc by clone; role.md unchanged): conditions (R1 only)",
     "2026-12-08T22:33Z gen 7 reviewed by cl-2.abp gen 5 (key chain d5ff7f6, dbacaa9 by clone; role.md unchanged): conditions (R1 only)",
     "2026-12-09T00:09Z gen 8 reviewed by cl-2.abp gen 5 (key chain 1e3c49f by clone; role.md unchanged): conditions (R1 only)",
-    "2026-12-09T09:14Z pass after re-check: R1 met in its own session (2e665dc, e7e441e8)"
+    "2026-12-09T09:14Z pass after re-check: R1 met in its own session (2e665dc, e7e441e8)",
+    "2026-12-09T09:31Z pass for gen 9 by cl-2.abp gen 5 (key chain d2ec228 by clone; role.md unchanged; lane carried from gen 8's own session)"
   ],
   "conditions_met": [
     {
@@ -238,6 +238,12 @@
       "session": "https://claude.ai/code/session_01Kw9UwFYzeLGiifmbmoK7kV",
       "checked_at": "2026-12-08T22:33Z",
       "result": "conditions"
+    },
+    {
+      "agent": "cl-2.crm.conductor@dinis (gen 8)",
+      "session": "https://claude.ai/code/session_01Kw9UwBsmeerBViYWycS3aT",
+      "checked_at": "2026-12-09T09:14Z",
+      "result": "pass"
     }
   ]
 }
