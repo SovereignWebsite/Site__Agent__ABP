@@ -1,8 +1,8 @@
 # cl-4.abp: now
 
-**Title:** 🟡 🙋 📘 cl-4.abp@dinis (needs Dinis: two decision requests, the JML section in every ABP and a cl-4-abp role).
+**Title:** 🟡 🙋 📘 cl-4.abp@dinis (needs Dinis: two decision requests, the JML section in every ABP and a cl-4-abp role; three questions on the R17 draft).
 
-Updated 5 Dec 2026, 15:26 UTC (`date -u`).
+Updated 10 Dec 2026, 23:49 UTC (`date -u`).
 
 **Doing:** the agent JML standard (joiner, mover, leaver), at Dinis's word as relayed by cl-4.maestro.
 
@@ -26,3 +26,4 @@ Updated 5 Dec 2026, 15:26 UTC (`date -u`).
 - Left to Dinis (already put to him by cl-8.decisions as incident-team-key and incident-successor-keys, relayed): whether a failed `team-key` blocks releases, and how a successor takes over a team entry. If he prefers the check not to be required yet, it is one line in verify.mjs (CORE) to make it optional.
 - 5 Dec, 15:25 UTC: cl-4.maestro (material) said account 4 had not followed the session-title protocol (Site__Agent__Maestro CLAUDE.md, "Session titles", Dinis Cruz 3 Dec; I read it at source). Title set with set_session_title, which the hook allowed: 🟡 🙋 📘 cl-4.abp@dinis. I keep it current when my state changes and first whenever Dinis writes.
 - Its suggestion taken: agent.jml/1 version 1.2 adds a required `identity/title` check (matches the protocol where one applies, `n/a` where none; leaver ⚫). Checklists before today fail it as absent until re-run.
+- 10 Dec, 23:49 UTC: cl-4.maestro gen 5 (session_015gaHdctE7VWXTN63e44Kx8, material) relayed a new rule from Dinis, his words verbatim: "And then should never attach master Claude inside agents. That should be an agent behavior policy. Can you make sure that's included there, right? No agent is allowed to attach to those repos." Drafted as R17 (the next free id after R16 in abp/policies.json) in [policy-drafts/2026-12-10__R17-no-maestro-repos.json](policy-drafts/2026-12-10__R17-no-maestro-repos.json): the rule text, a hook line for git clone, fetch and pull (tested on five commands), the session-tool block, the maestro exemption, and three questions for Dinis ("master Claude" read as Maestro Claude; whether reading one public file counts; whether conductors are exempt). A draft: the policy is b.abp's to change. Meanwhile I read no file of those repositories, even by public URL.

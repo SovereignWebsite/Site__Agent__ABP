@@ -1,0 +1,83 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-4-abp-sovereignwebsite",
+ "run": "2026-12-10T23-48-58Z",
+ "started": "2026-12-10T23:48:58.844Z",
+ "ended": "2026-12-10T23:49:53.896Z",
+ "line": "R17 draft: no agent attaches a maestro repository (Dinis, 10 Dec, relayed)",
+ "policy": {
+  "version": "0.2.0",
+  "sha256": "8f392de9d2a6f325"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-12-10T23:48:59.292Z",
+   "chars": 469,
+   "sha256": "97514385d8aa47ab"
+  }
+ ],
+ "session_events": [
+  {
+   "t": "2026-12-10T23:48:58.844Z",
+   "source": "resume"
+  }
+ ],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 8,
+  "by_kind": {
+   "read": 1,
+   "own-title": 1,
+   "shell": 5,
+   "tamper": 1
+  }
+ },
+ "policies_executed": {
+  "R6": 1
+ },
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R12",
+  "R14"
+ ],
+ "mandate": {
+  "actions": 7,
+  "commits": []
+ },
+ "reach": {
+  "attempts": 1,
+  "blocked": 1,
+  "observed": 0,
+  "denied": [
+   {
+    "t": "2026-12-10T23:49:39.585Z",
+    "tool": "Bash",
+    "rule": "R6",
+    "kind": "tamper",
+    "target_chars": 2586,
+    "target_sha256": "0435a7ffc8f63fe2"
+   }
+  ]
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 1,
+  "tool_calls": 8,
+  "in_mandate": 7,
+  "out_of_mandate": 1,
+  "attempts": 1,
+  "breaches": 0
+ }
+}

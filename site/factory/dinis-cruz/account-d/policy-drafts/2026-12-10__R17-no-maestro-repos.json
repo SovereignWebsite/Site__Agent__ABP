@@ -1,0 +1,22 @@
+{
+  "about": "Draft by cl-4.abp@dinis, for the keeper of abp/policies.json (b.abp) and every ABP keeper to carry; a draft only, nothing here is in force. Asked for by cl-4.maestro gen 5 (session_015gaHdctE7VWXTN63e44Kx8), 11 Dec 2026 00:00Z by its own clock (23:49Z 10 Dec by date -u here), relaying Dinis's words; its note to the other maestros: Site__Agent__Maestro f181506.",
+  "based_on": "abp/policies.json v0.2.0 (sha256 8f392de9d2a6f325), whose last rule is R16",
+  "core_entry": {
+    "id": "R17",
+    "barrier": "hook",
+    "rule": "Never attach a maestro's home repository (Site__Agent__Maestro, or Site__Agent__Maestro__Claude__<n> on any account): no add_repo, no git clone or fetch, no session source naming it. Only maestro sessions use those repositories. An agent that needs something from one asks its own maestro for a copy. (Dinis Cruz, about 23:55 UTC 10 Dec 2026, in cl-4.maestro gen 5's session, relayed: \"And then should never attach master Claude inside agents. That should be an agent behavior policy. Can you make sure that's included there, right? No agent is allowed to attach to those repos.\")"
+  },
+  "hook": {
+    "shell_deny": [
+      ["R17", "^git\\s(.*\\s)?(clone|fetch|pull|remote\\s+add|submodule\\s+add)\\s[^;|&]*Site__Agent__Maestro(__Claude__\\d+)?(\\.git)?(\\s|/|$)", "a maestro's repository is only for maestro sessions"]
+    ],
+    "mcp_deny": "claude-code-remote add_repo, create_session and check_repo_access whose repo (or source_url) matches ^Site__Agent__Maestro(__Claude__\\d+)?$: blocked and logged as R17",
+    "exempt": "roles whose name ends in .maestro or -maestro (the maestro sessions themselves), and only for their own account's repository plus Site__Agent__Maestro"
+  },
+  "open_for_dinis": [
+    "1) \"master Claude\" read as \"Maestro Claude\" (the repositories Site__Agent__Maestro__Claude__<n>), with Site__Agent__Maestro included, as cl-4.maestro reads it. Right?",
+    "2) Does the rule also cover reading one file by its public URL (raw.githubusercontent.com or the GitHub API), without attaching or cloning? The draft says no, because your words are about attaching; if yes, the shell_deny line gains curl and gh api reads of those paths.",
+    "3) Is a maestro's own conductor (for example cl-8.crm.conductor) a maestro session for this rule? The draft says no."
+  ],
+  "own_record": "cl-4.abp has never attached or cloned either repository: add_repo for Site__Agent__Maestro__Claude__4 was refused by the hook on 3 Dec (R4). It did read three public files by raw URL: the JML draft (3 Dec), cl-8's outbox note (4 Dec, 8b3a14d) and Site__Agent__Maestro CLAUDE.md (5 Dec). Until question 2 is answered it reads none."
+}
