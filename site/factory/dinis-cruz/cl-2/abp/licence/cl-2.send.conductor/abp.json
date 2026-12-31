@@ -3,7 +3,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2026-12-31T19:44Z",
+  "checked_at": "2026-12-31T19:50Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
   "asked_by": "cl-2.licence-to-operate gen 16, 19:43 UTC 31 Dec",
   "licence_text": {
@@ -21,7 +21,8 @@
   "result": "conditions",
   "evidence": [
     "licence hash checked; the page he said yes to gives this job, its Issues__Send writing for all seventeen, and the release under security's and his yes: R1 and R7 met",
-    "key in Site__Agent__Conductor (signing sha256:4cfaf44bab5554fe) names the licence's session; recent area commits verify against it; root compact hook present"
+    "key in Site__Agent__Conductor (signing sha256:4cfaf44bab5554fe) names the licence's session; recent area commits verify against it; root compact hook present",
+    "re-check at Site__Agent__Conductor 802daa5f and 84082f0d (both verify against the agent's key): lane word for word, QA seat marked ended, instructs, secrets_incidents [], quote_rule, credentials_used; licence text on dev still hashes to f66bc5fa...; the files now also show an hourly router wake (faster until 3 January, then every two hours) and three public vaults it writes with the account's access token, neither named in the licence"
   ],
   "checks": {
     "lane": "pass (R1); files conditions",
@@ -35,6 +36,26 @@
   },
   "conditions": [
     {
+      "ref": "R4",
+      "params": {},
+      "text": "setup.json wake has cl-2.router waking it; the licence says no schedule unless tokens and USD per wake and per day are stated and Dinis says yes first. The licence text names the wake with Dinis's words and price (events quoted, read by the issuer), or the wake is stopped."
+    },
+    {
+      "ref": "R2",
+      "params": {},
+      "text": "It writes three public vaults with account B's access token (Dinis, 16 December, event fe38cd10, and 23 December); the licence's scope does not name vaults or that access, and says credentials the scope does not need are not used. Name the vaults and the use in the scope with his words, or stop writing them."
+    }
+  ],
+  "guidance": [],
+  "cost": {
+    "tokens": "about 8k for this review (estimate)"
+  },
+  "history": [
+    "2026-12-31T19:44Z first review by cl-2.abp gen 7: conditions",
+    "2026-12-31T19:50Z re-check at 802daa5f: files met; conditions: the router wake and the vault writes are outside the licence"
+  ],
+  "conditions_met": [
+    {
       "ref": "lane-files",
       "params": {},
       "text": "role.md and setup.json still carry the seat of 21 December (Send QA: no building, never merge or push to the app repositories), which contradicts the licence (leads the Send agents and may release). Rewrite both to the licence's lane sentence word for word, with what it may and never does, and mark the QA seat as ended."
@@ -44,12 +65,5 @@
       "params": {},
       "text": "setup.json adds secrets_incidents [] (only if true), budget.quote_rule and credentials_used (names only)."
     }
-  ],
-  "guidance": [],
-  "cost": {
-    "tokens": "about 8k for this review (estimate)"
-  },
-  "history": [
-    "2026-12-31T19:44Z first review by cl-2.abp gen 7: conditions"
   ]
 }
