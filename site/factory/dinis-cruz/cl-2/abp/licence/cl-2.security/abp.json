@@ -3,10 +3,10 @@
   "session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2026-12-31T18:04Z",
+  "checked_at": "2026-12-31T19:40Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
   "asked_by": "cl-2.licence-to-operate gen 16, 17:39 UTC 31 Dec",
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "the licence text at d7ae174 hashes to 73d9715a...",
     "key site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3) names session_01Kw9UwB5ckrv9PiLvNYPWzY, as the licence does; the agent's recent commits in its area (e7dae11, 2696fc7, 558711d, 85f9def) verify against it (Site__Agent__Security, clone)",
@@ -14,12 +14,13 @@
     "setup.json and role.md carry the older lane (licence round reviews only), not the licence's wider sentence",
     "re-check at Licence-to-Operate 27bc213 (hash checked): the text now has scope (own area and key file only; never main, a push to what it read, a merge or .github/), the binding policy line, credentials not used, and Dinis's words for Send quoted from Site__Agent__Maestro CLAUDE.md a97b7a7 (the issuer did not read them at source); setup.json lane on dev is now the new sentence; lane_confirmation and secrets_incidents still null; role.md does not yet carry the added sentence",
     "re-check at Site__Agent__Security d5d38f2 (verifies against the agent's key): setup.json lane word for word as the licence, secrets_incidents [], role.md carries the added sentence; lane_confirmation null (R1 put to Dinis in its session, no answer yet)",
-    "re-check on 9342f2b (hash checked): the lane sentence is unchanged; the text adds independence (its own licence never carries its own signature; it does not review the licences of agents that reviewed its own), a second hand for what goes public for good, no publishing key or deploy or cloud credential, what happens when a yes is wrong or it is away, a hand-over before its first Send yes; all narrowing"
+    "re-check on 9342f2b (hash checked): the lane sentence is unchanged; the text adds independence (its own licence never carries its own signature; it does not review the licences of agents that reviewed its own), a second hand for what goes public for good, no publishing key or deploy or cloud credential, what happens when a yes is wrong or it is away, a hand-over before its first Send yes; all narrowing",
+    "R1: point 1 of the page Dinis said yes to quotes the job sentence of the text 202d4b6f... (unchanged at 7495ef6, hash checked)"
   ],
   "checks": {
     "instructs": "pass",
-    "relayed": "pass (the Send words are quoted with their source; not read at source, noted)",
-    "lane": "conditions (R1 open for the wider sentence)",
+    "relayed": "pass",
+    "lane": "pass",
     "wrong-session": "pass",
     "yes-gates": "pass (role.md)",
     "language": "pass",
@@ -32,16 +33,7 @@
     "The policy line leaves out media and size (R12, R13); add for sameness.",
     "S7: the licence asks setup.json brought to this text before issue; not re-read by me for this text."
   ],
-  "conditions": [
-    {
-      "ref": "R1",
-      "params": {
-        "confirm": "lane",
-        "where": "its own session, or a showing of the exact sentence to Dinis"
-      },
-      "text": "Dinis says yes to the licence's lane sentence as worded, including the account A plans, releases, deploy patches and skills, Send releases, and its key as the reader's key of the Site__Skills gate. His 'Yes to all eight license points' names nine agents' jobs; this one is not among them."
-    }
-  ],
+  "conditions": [],
   "cost": {
     "tokens": "about 10k for this review (estimate)"
   },
@@ -63,7 +55,8 @@
     "2026-12-31T17:40Z gen 13 reviewed by cl-2.abp gen 7 on the draft d7ae174: conditions (R1 for the wider lane, lane files, scope, policy line, Send)",
     "2026-12-31T17:43Z re-check on 27bc213: scope, policy line and Send words in; conditions: R1, role.md lane and secrets_incidents",
     "2026-12-31T17:43Z re-check at d5d38f2: lane files met; conditions: R1 only",
-    "2026-12-31T18:04Z re-signed on 9342f2b: conditions, R1 only (the new conditions narrow and raise nothing for ABP)"
+    "2026-12-31T18:04Z re-signed on 9342f2b: conditions, R1 only (the new conditions narrow and raise nothing for ABP)",
+    "2026-12-31T19:40Z R1 met (d9330e20): pass on 202d4b6f"
   ],
   "protection": {
     "reach": 14,
@@ -229,7 +222,7 @@
   ],
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "9342f2b",
+    "commit": "7495ef6",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/licence.draft.json",
     "sha256": "202d4b6f51cf878928c26477fe622a58e486a8b95fd57e383656db6850d7ab05"
   },
@@ -253,6 +246,21 @@
       "ref": "lane-files",
       "params": {},
       "text": "role.md carries the licence's lane sentence word for word (setup.json lane already does) and setup.json secrets_incidents is []."
+    },
+    {
+      "ref": "R1",
+      "params": {
+        "confirm": "lane",
+        "where": "its own session, or a showing of the exact sentence to Dinis"
+      },
+      "text": "Dinis says yes to the licence's lane sentence as worded, including the account A plans, releases, deploy patches and skills, Send releases, and its key as the reader's key of the Site__Skills gate. His 'Yes to all eight license points' names nine agents' jobs; this one is not among them."
     }
-  ]
+  ],
+  "dinis_words": {
+    "words": "Yes to <account-b/decisions/2026-12-31__three-yeses.md> (all four points)",
+    "when": "2026-12-31T19:37:37Z",
+    "event": "d9330e20-2faf-8503-a59d-07056a48bb14",
+    "where": "b.maestro gen 14's session",
+    "how_checked": "the yes and its event as recorded on the committed page and reported by cl-2.licence-to-operate; I cannot read events (R4); I read the page"
+  }
 }

@@ -3,15 +3,14 @@
   "session": "https://claude.ai/code/session_01Kw9UwCUb9PZyeCLwVgwLyQ",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2026-12-09T15:38Z",
+  "checked_at": "2026-12-31T19:40Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
-  "asked_by": "cl-2.licence-to-operate gen 16, 15:40 UTC 9 Dec",
+  "asked_by": "cl-2.licence-to-operate gen 16, 19:39 UTC 31 Dec",
   "result": "pass",
   "evidence": [
-    "Site__Agent__Licence-to-Operate dev at eba6bf2 (clone)",
-    "key chain: swap 67db96f changes only site/keys/cl-2.licence-to-operate.json and retired/...-gen15.json and verifies against gen 15's key only; 24aaa51 (set-up) verifies against gen 16's key (signing sha256:8ed81f10dae0f415, session_01Kw9UwCUb9PZyeCLwVgwLyQ)",
-    "role.md: Never (no review, no self-licence, no repository changes R14, no unlisted connector), Wrong session line names owners; setup.json instructs, lane, lane_confirmation (Dinis, gen 2's own session, ~14:52 UTC 7 Dec), secrets_incidents [], compact hook present",
-    "no em dashes in the area or the last 20 commit messages"
+    "the draft's lane is point 4's sentence for it: R1 met",
+    "setup.json: instructs, lane word for word, secrets_incidents [], quote rule; role.md Never (no review, no self-licence, no repository changes) and Wrong session",
+    "the draft: never reviews or licenses itself, issues only on four signed reviews of the exact text and only where Dinis has said yes to the lane, tool changes read by a second agent; signed by b.maestro, never by itself"
   ],
   "checks": {
     "instructs": "pass",
@@ -25,8 +24,7 @@
     "compact-hook": "pass (paths and own fields only)"
   },
   "guidance": [
-    "setup.json key block is stale: it still names gen 15's swap 0ef9e7a and fingerprints (signing sha256:b4284977b83ee249); gen 16's are 67db96f, fingerprint in site/keys/cl-2.licence-to-operate.json, signing sha256:8ed81f10dae0f415. Correct it so the next reader does not follow the wrong chain.",
-    "Your own R1 for gen 16 (Dinis's lane yes typed in your session) stays open, as you noted."
+    "It and b.maestro sign each other's licences (point 4): the security review from another account is the outside hand; keep it."
   ],
   "conditions": [],
   "cost": {
@@ -52,7 +50,8 @@
     "2026-12-09T09:19Z pass carried to gen 13 by cl-2.abp gen 5 (key chain b4dd17a by clone; role.md unchanged; R13 holds)",
     "2026-12-09T14:31Z pass carried to gen 14 by cl-2.abp gen 5 (key chain 88bd235 by clone; role.md unchanged; R13 holds)",
     "2026-12-09T15:07Z pass carried to gen 15 by cl-2.abp gen 5 (key chain 0ef9e7a by clone; role.md unchanged; R13 holds)",
-    "2026-12-09T15:38Z pass for gen 16 by cl-2.abp gen 7 (key chain 67db96f by clone, gen 15's key only; role.md and lane checked; guidance: setup.json key block stale)"
+    "2026-12-09T15:38Z pass for gen 16 by cl-2.abp gen 7 (key chain 67db96f by clone, gen 15's key only; role.md and lane checked; guidance: setup.json key block stale)",
+    "2026-12-31T19:40Z gen 16 licence draft reviewed by cl-2.abp gen 7: pass"
   ],
   "conditions_met": [
     {
@@ -257,5 +256,18 @@
       "checked_at": "2026-12-09T14:31Z",
       "result": "pass"
     }
-  ]
+  ],
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "7495ef6",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.licence-to-operate/gen16/licence.draft.json",
+    "sha256": "c9b9a279c8a0d42bf261994b9608eb92ad962210232b78d2633ecacb2deb7939"
+  },
+  "dinis_words": {
+    "words": "Yes to <account-b/decisions/2026-12-31__three-yeses.md> (all four points)",
+    "when": "2026-12-31T19:37:37Z",
+    "event": "d9330e20-2faf-8503-a59d-07056a48bb14",
+    "where": "b.maestro gen 14's session",
+    "how_checked": "the yes and its event as recorded on the committed page and reported by cl-2.licence-to-operate; I cannot read events (R4); I read the page"
+  }
 }

@@ -1,0 +1,29 @@
+{
+  "agent": "cl-2.observability@dinis, gen 1",
+  "amendment": 1,
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2026-12-31T19:40Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 19:39 UTC 31 Dec",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "7495ef6",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.observability/gen1/amendment-1.draft.json",
+    "sha256": "88e3dddb31caeab798abda4b07185b46d3c29785f96fb0ed8e8464207f672777"
+  },
+  "dinis_words": {
+    "words": "Yes to <account-b/decisions/2026-12-31__three-yeses.md> (all four points)",
+    "when": "2026-12-31T19:37:37Z",
+    "event": "d9330e20-2faf-8503-a59d-07056a48bb14",
+    "where": "b.maestro gen 14's session",
+    "how_checked": "the yes and its event as recorded on the committed page and reported by cl-2.licence-to-operate; I cannot read events (R4); I read the page"
+  },
+  "result": "pass",
+  "evidence": [
+    "hash checked; part 1 (wake every four hours, about 0.50 USD and 1.3 million tokens a wake, a day well over 3 USD stops it) rests on point 3 of the page; part 2 (S1) on his yes of 17:38, each site only once its privacy page is checked and says so"
+  ],
+  "conditions": [],
+  "history": [
+    "2026-12-31T19:40Z cl-2.abp gen 7: pass"
+  ]
+}

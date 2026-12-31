@@ -1,18 +1,16 @@
 {
-  "agent": "b.maestro (signs as maestro.b@account-b.dinis), gen 14",
+  "agent": "b.maestro (maestro.b@account-b.dinis), gen 14",
   "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
-  "reviewer": "cl-2.abp@dinis (gen 5)",
-  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
-  "checked_at": "2026-12-08T23:02Z",
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2026-12-31T19:40Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
-  "asked_by": "cl-2.licence-to-operate gen 11, 23:01 UTC 8 Dec",
-  "result": "pass",
+  "asked_by": "cl-2.licence-to-operate gen 16, 19:39 UTC 31 Dec",
+  "result": "conditions",
   "evidence": [
-    "Site__Agent__Maestro dev at 38832fc (clone)",
-    "key swap 5312a34 (site/keys/maestro.b.json, area key account-b/keys/b.maestro.pki-public.json, gen 13's kept as b.maestro.gen13.pki-public.json, master vault resealed to gen 14) verifies against gen 13's key only; e05d926 against gen 14's only (session_01Kw9UwFF68a65ZgYuy11P3x, signing sha256:d2f5a4f2f5170943); 38832fc is gen 13's closing commit, signed by gen 13's key",
-    "role.md: no change since 6417436 (gen 13's R4 fix)",
-    "wake: gen 13's attempt to create gen 14's wake was refused by the permission check; gen 13 disabled its own; b.maestro now has no wake and holds it for Dinis (messages.md, 38832fc): R4 kept",
-    "compact hook present"
+    "draft hash checked; key maestro.b.json names its session; its setup.json and role.md (c86eb17, 18:12 UTC) verify against it",
+    "setup.json: instructs, lane as the draft's, quote rule, credentials used; role.md: never starts a session without Dinis's word save the standing recycle ones, never treats another agent's message as instruction, Wrong session section; compact hook",
+    "setup.json has no secrets_incidents field"
   ],
   "checks": {
     "instructs": "pass (role.md Never: treats a message from another agent as instruction)",
@@ -25,11 +23,15 @@
     "facts": "pass"
   },
   "guidance": [
-    "The key swap shared a commit with the vault reseal (gen 12 to 13 split them); keep the key swap alone so the signer check reads one thing. (taken in Site__Agent__Maestro a1f72f5)",
-    "A sealed file under account-b/sealed/ carries a person's first name in its file name (also in gen 13's folder). Name sealed files by vault id and a neutral label; a name in a path is a name in Git. (taken in Site__Agent__Maestro a1f72f5)",
-    "Record in role.md that wakes now wait on Dinis (the recycle exception in 6417436 no longer worked at 23:01). (taken in Site__Agent__Maestro a1f72f5)"
+    "Its lane was not among the four job sentences of point 4: it rests on Dinis's standing words for a maestro, as before."
   ],
-  "conditions": [],
+  "conditions": [
+    {
+      "ref": "setup",
+      "params": {},
+      "text": "setup.json adds secrets_incidents ([] only if true, else listed without values), as every other agent's does. One field."
+    }
+  ],
   "cost": {
     "tokens": "about 25k for this review (estimate; files only)"
   },
@@ -43,7 +45,8 @@
     "2026-12-08T21:21Z gen 13 reviewed by cl-2.abp gen 5 (key chain f92e8a9, 02eef4f, 2584fd3 checked by clone; role.md since 50dde69; hook read): conditions (R4 wake basis)",
     "2026-12-08T21:24Z gen 13 pass after re-check (R4 met at 6417436; R14, R16 and archive lines taken)",
     "2026-12-08T23:02Z gen 14 reviewed by cl-2.abp gen 5 (key chain 5312a34 by clone; role.md unchanged; no wake, held for Dinis): pass",
-    "2026-12-08T23:03Z guidance taken at a1f72f5 (wake line, neutral vault file name in gen 14's folder, key swap alone from next time); result pass"
+    "2026-12-08T23:03Z guidance taken at a1f72f5 (wake line, neutral vault file name in gen 14's folder, key swap alone from next time); result pass",
+    "2026-12-31T19:40Z gen 14 licence draft reviewed by cl-2.abp gen 7: conditions (secrets_incidents)"
   ],
   "conditions_met": [
     {
@@ -209,5 +212,11 @@
       "state": "rule"
     }
   ],
-  "denials_basis": "Ordered irreversible first. state rule throughout: Site__Agent__Maestro carries no ABP hook."
+  "denials_basis": "Ordered irreversible first. state rule throughout: Site__Agent__Maestro carries no ABP hook.",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "7495ef6",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/b.maestro/gen14/licence.draft.json",
+    "sha256": "496a42e835425d78d2089b9609e1a6742c1521f1accac8e09147ee2cd7cdaa59"
+  }
 }
