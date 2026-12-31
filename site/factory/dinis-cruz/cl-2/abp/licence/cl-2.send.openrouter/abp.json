@@ -3,14 +3,14 @@
   "session": "https://claude.ai/code/session_01Kw9UwBwiWxtnziYod2njit",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2026-12-31T20:02Z",
+  "checked_at": "2026-12-31T20:08Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
   "asked_by": "cl-2.licence-to-operate gen 16, 19:56 UTC 31 Dec",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "bdbec42",
+    "commit": "edf17ca",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.openrouter/gen1/licence.draft.json",
-    "sha256": "dd505e9336818926786d671c384b2ba4e478e5fc9c1743ca83814fb978489bae"
+    "sha256": "17e9c0daf5306f50fc0f1c256edcb0c70e1f5b9d82cb55e16a2cf352ab434148"
   },
   "dinis_words": {
     "event": "d9330e20-2faf-8503-a59d-07056a48bb14",
@@ -22,7 +22,8 @@
   "evidence": [
     "licence hash checked; lane equals the row of the page he said yes to (R1 met)",
     "the agent's key matches the licence and names its session; its recent area commits verify against it",
-    "re-check at Site__Agent__Conductor 4944f23 (verifies against the agent's key): the listed fields and lane sentence are there; licence text changed to dd505e93 on dev; against the text reviewed before, only the line on model names changed (trailers left open with Dinis)"
+    "re-check at Site__Agent__Conductor 4944f23 (verifies against the agent's key): the listed fields and lane sentence are there; licence text changed to dd505e93 on dev; against the text reviewed before, only the line on model names changed (trailers left open with Dinis)",
+    "re-signed on edf17ca (hash checked): only the model-name line changed: the ban is on the name of the model that runs the agent; a model a page offers or a trial compares may be named"
   ],
   "checks": {
     "lane": "pass (R1); files conditions",
@@ -41,7 +42,8 @@
   },
   "history": [
     "2026-12-31T19:57Z first review by cl-2.abp gen 7: conditions",
-    "2026-12-31T20:02Z re-check at 4944f23: pass"
+    "2026-12-31T20:02Z re-check at 4944f23: pass",
+    "2026-12-31T20:08Z re-signed on 17e9c0da: pass stands"
   ],
   "conditions_met": [
     {
