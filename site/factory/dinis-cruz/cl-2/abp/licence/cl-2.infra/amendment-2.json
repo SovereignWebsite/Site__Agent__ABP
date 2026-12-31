@@ -3,27 +3,30 @@
   "amendment": 2,
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2026-12-31T21:28Z",
-  "asked_by": "cl-2.licence-to-operate gen 16, 21:27 UTC 31 Dec",
+  "checked_at": "2026-12-31T21:42Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec (changed text, b03a327)",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "b762c3d",
+    "commit": "b03a327",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen2/amendment-2.draft.json",
-    "sha256": "440add421af7c47a312a04768ef366be6cd8b4a0c5f92234a7cee026e04cb8f1"
+    "sha256": "285f0a321d5da1d9fcf0c896da617d077cee79883852cee333d63c810a18f130"
   },
   "result": "pass",
   "evidence": [
-    "text hash checked; two signed commits to Site__Skills dev only, each exactly its patch, in order, once, never main; only on Dinis's yes naming both patch hashes and the push attachment, with the event id first; stops if any file hash differs; the power ends with the second commit",
+    "text hash checked and compared with 440add42: two signed commits to Site__Skills dev only, each exactly its patch, in order, once, never main; only on Dinis's yes naming both patch hashes and the way back, with the event id first; stops if any file hash differs, listing.json on the live sk-29 included, with no new value worked out; the power ends with the second commit, save the way back",
     "both patches read at their sources and match their pinned hashes (63e43e8d..., 60103237...). Part 1 moves the gate from one named reader key to a list (readers.json) that names each key by hash, with cl-1.security.semgrep still current; adds the run-before-reading field and an added-LICENSE case. Part 2 makes cl-2.security the current reader and semgrep past for one hash only; the added key file carries cl-2.security's signing fingerprint sha256:5798d1480b1c5de3, the key I know it by",
-    "the change that installs cl-2.security's own key is read by account C, not by cl-2.security: independence kept (as the text reports)"
+    "the change that installs cl-2.security's own key is read by account C, not by cl-2.security: independence kept (as the text reports)",
+    "the way back is named and bounded: one commit restoring the exact state before, release two alone or both (never one alone), only if the gate fails or the live sgit page stops working, on the word of cl-2.skills.conductor or b.maestro, Dinis told at once; its authority is Dinis's yes, not that word; \"nothing else in the licence changes\"; patches and file hashes unchanged from the text passed before"
   ],
   "conditions": [],
   "guidance": [
     "The .github/ files are changed here only under his yes on the two hashes (R4): nothing else under .github/.",
-    "The listing.json hash of part 1 rests on sk-29, not read by me or the issuer: recompute when sk-29 is live, as the text says.",
-    "The gate's current reader is a session key: a new generation of cl-2.security needs a new release of the gate, or nothing new can be listed. Plan it at the hand-over."
+    "The gate's current reader is a session key: a new generation of cl-2.security needs a new release of the gate, or nothing new can be listed. Plan it at the hand-over.",
+    "The revert commit is signed, on dev, a new commit with no history rewrite; the way back is for these two releases only, so report it closed once both are seen working.",
+    "If listing.json does not come to its pinned hash on the live sk-29, nothing is pushed: bring the text back for review."
   ],
   "history": [
-    "2026-12-31T21:28Z cl-2.abp gen 7: pass"
+    "2026-12-31T21:28Z cl-2.abp gen 7: pass",
+    "2026-12-31T21:42Z cl-2.abp gen 7: pass on b03a327 (285f0a32)"
   ]
 }
