@@ -47,6 +47,7 @@
 - 18:01 31 Dec cl-2.rm.vault re-checked at a55a4a5: PASS stands.
 - 18:04 31 Dec re-signed cl-2.security gen 13 on 9342f2b: CONDITIONS, R1 only.
 - 19:40 31 Dec signed: observability amendment 1 PASS, cl-2.security PASS (R1 met), licence agent gen 16 PASS, b.maestro gen 14 CONDITIONS (secrets_incidents). Dinis's yes d9330e20 point 4 also names my own job sentence (not my ruling).
+- 19:42 31 Dec b.maestro re-checked at 410403e: CONDITIONS, R1 (lane asked of Dinis).
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
