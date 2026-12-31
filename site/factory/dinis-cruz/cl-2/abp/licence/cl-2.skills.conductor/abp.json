@@ -1,0 +1,55 @@
+{
+  "agent": "cl-2.skills.conductor@dinis, gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g",
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2026-12-31T17:48Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
+  "asked_by": "cl-2.licence-to-operate gen 16, 17:47 UTC 31 Dec",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "7194a2d",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.skills.conductor/gen1/licence.draft.json",
+    "sha256": "a4437b4d144271fc92385a7097ed13a868f0a060857a25b3312c6c9b222e7636"
+  },
+  "dinis_words": {
+    "words": "Yes to all eight license points",
+    "event": "057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
+    "how_checked": "as read at source by the issuer; I cannot read events (R4); the points file's job sentence equals the licence's lane, checked by me"
+  },
+  "result": "conditions",
+  "evidence": [
+    "licence text hash checked; its lane equals the job sentence on the points page (point 2): R1 met",
+    "key in Site__Agent__Conductor (signing sha256:35a604706cb5b938) names the licence's session; the agent's recent area commits verify against it; root compact hook present",
+    "setup.json has instructs, basis, quote_rule and credentials_used; role.md has Never and Wrong session"
+  ],
+  "checks": {
+    "lane": "pass (R1); files conditions",
+    "instructs": "see conditions",
+    "relayed": "pass",
+    "wrong-session": "see conditions",
+    "yes-gates": "see conditions",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass"
+  },
+  "conditions": [
+    {
+      "ref": "setup",
+      "params": {},
+      "text": "setup.json: lane is the licence's sentence word for word (it now carries an extra 'In force when...' clause), secrets_incidents []; role.md carries the sentence."
+    },
+    {
+      "ref": "wake",
+      "params": {},
+      "text": "setup.json wake says the router wakes it hourly until 3 January and then every two hours; the licence text grants no wake to this agent and Dinis's point 8 is about cl-2.rm.conductor only: no timed wake until its cost is stated and he says yes to it for this agent."
+    }
+  ],
+  "guidance": [],
+  "cost": {
+    "tokens": "about 8k for this review (estimate)"
+  },
+  "history": [
+    "2026-12-31T17:48Z first review by cl-2.abp gen 7: conditions"
+  ]
+}

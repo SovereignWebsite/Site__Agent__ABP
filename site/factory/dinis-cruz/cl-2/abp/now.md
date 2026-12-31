@@ -33,6 +33,7 @@
 - 17:43 31 Dec re-signed cl-2.security gen 13 and cl-2.infra on LtO 27bc213: both CONDITIONS.
 - 17:43 31 Dec cl-2.security gen 13: CONDITIONS, R1 only (records d5d38f2). cl-2.infra: asked it for role.md and setup.json text.
 - 17:45 31 Dec cl-2.infra gen 2 PASS on LtO 6c9057f; after issue compare its published files (role.md 996044f4, setup.json ac16ac74).
+- 17:48 31 Dec signed cl-2.rm.site, skills.conductor, observatory gen 1 on LtO 7194a2d: all CONDITIONS on their own files (skills also: no timed wake granted).
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
