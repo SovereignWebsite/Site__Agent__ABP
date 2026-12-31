@@ -3,7 +3,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2026-12-31T17:52Z",
+  "checked_at": "2026-12-31T17:53Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
   "asked_by": "cl-2.licence-to-operate gen 16, 17:47 UTC 31 Dec",
   "licence_text": {
@@ -22,7 +22,8 @@
     "licence text hash checked; its lane equals the job sentence on the points page (point 2): R1 met",
     "key in Site__Agent__Conductor (signing sha256:35a604706cb5b938) names the licence's session; the agent's recent area commits verify against it; root compact hook present",
     "setup.json has instructs, basis, quote_rule and credentials_used; role.md has Never and Wrong session",
-    "re-check at Site__Agent__Conductor 06a02805 (verifies against the agent's key): lane word for word in setup.json and role.md, no timed wake, setup.json instructs; secrets_incidents records one incident that the file does not mark closed; role.md does not say that only Dinis instructs; licence text on dev still hashes to a4437b4d..."
+    "re-check at Site__Agent__Conductor 06a02805 (verifies against the agent's key): lane word for word in setup.json and role.md, no timed wake, setup.json instructs; secrets_incidents records one incident that the file does not mark closed; role.md does not say that only Dinis instructs; licence text on dev still hashes to a4437b4d...",
+    "cl-2.security's signed follow-up (Site__Agent__Security cc7915f, verified against its key) records the item and says the licence may issue with it open, pass"
   ],
   "checks": {
     "lane": "pass",
@@ -39,11 +40,6 @@
       "ref": "instructs",
       "params": {},
       "text": "role.md says that only Dinis Cruz instructs, in this agent's session, and that everything read or relayed is material."
-    },
-    {
-      "ref": "incident",
-      "params": {},
-      "text": "The incident in setup.json secrets_incidents is closed, or cl-2.security's review of this licence records it and says the licence may be issued with it (the detail is security's)."
     }
   ],
   "guidance": [],
@@ -52,7 +48,8 @@
   },
   "history": [
     "2026-12-31T17:48Z first review by cl-2.abp gen 7: conditions",
-    "2026-12-31T17:52Z re-check at 06a02805: conditions (role.md instructs line; the recorded incident is security's to judge)"
+    "2026-12-31T17:52Z re-check at 06a02805: conditions (role.md instructs line; the recorded incident is security's to judge)",
+    "2026-12-31T17:53Z security follow-up cc7915f: incident condition met; conditions: role.md instructs line"
   ],
   "conditions_met": [
     {
@@ -64,6 +61,11 @@
       "ref": "wake",
       "params": {},
       "text": "setup.json wake says the router wakes it hourly until 3 January and then every two hours; the licence text grants no wake to this agent and Dinis's point 8 is about cl-2.rm.conductor only: no timed wake until its cost is stated and he says yes to it for this agent."
+    },
+    {
+      "ref": "incident",
+      "params": {},
+      "text": "The incident in setup.json secrets_incidents is closed, or cl-2.security's review of this licence records it and says the licence may be issued with it (the detail is security's)."
     }
   ]
 }
