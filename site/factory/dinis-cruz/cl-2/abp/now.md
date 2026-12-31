@@ -42,6 +42,7 @@
 - 17:54 31 Dec cl-2.skills.conductor b9ae09b restores an hourly wake on words that do not name it: CONDITIONS (instructs line; R4 wake).
 - 17:56 31 Dec cl-2.skills.conductor re-checked at 7273f698: PASS.
 - 17:58 31 Dec signed cl-2.rm.vault, rm.evidence, rm.picture gen 1 on LtO 72de85d: all CONDITIONS on their own files.
+- 17:59 31 Dec cl-2.rm.picture and rm.vault re-checked: PASS; rm.evidence still conditions.
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
