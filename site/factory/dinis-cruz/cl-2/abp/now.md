@@ -37,6 +37,7 @@
 - 17:50 31 Dec cl-2.observatory re-checked at 5f9fa83: PASS.
 - 17:51 31 Dec cl-2.rm.site re-checked at 2b48d8c: PASS. skills.conductor a420ad8: wake fixed, lane and secrets_incidents still to come.
 - 17:51 31 Dec cl-2.rm.site: early attach (17:39) noted, result stays PASS.
+- 17:52 31 Dec cl-2.skills.conductor at 06a02805: CONDITIONS (role.md instructs; recorded incident for security).
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
