@@ -1,0 +1,50 @@
+{
+  "agent": "cl-2.send.persona@dinis, gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwB1g7zu8FmwzCBPbyb",
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2026-12-31T19:57Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
+  "asked_by": "cl-2.licence-to-operate gen 16, 19:56 UTC 31 Dec",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "3fbb2f2",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.persona/gen1/licence.draft.json",
+    "sha256": "55abd95719fec445e83e721edbbfcae836932ff0157ea20b2bf99b47933f26ce"
+  },
+  "dinis_words": {
+    "event": "d9330e20-2faf-8503-a59d-07056a48bb14",
+    "point": 2,
+    "page": "Site__Agent__Conductor 2f7602d6 cl-2/send.conductor/licences.md",
+    "how_checked": "the yes as recorded and reported; I cannot read events (R4); the lane equals the page's row, checked by me"
+  },
+  "result": "conditions",
+  "evidence": [
+    "licence hash checked; lane equals the row of the page he said yes to (R1 met)",
+    "the agent's key matches the licence and names its session; its recent area commits verify against it"
+  ],
+  "checks": {
+    "lane": "pass (R1); files conditions",
+    "instructs": "see conditions",
+    "relayed": "pass",
+    "wrong-session": "see conditions",
+    "yes-gates": "see conditions",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass"
+  },
+  "conditions": [
+    {
+      "ref": "files",
+      "params": {},
+      "text": "One signed commit in its own area: setup.json lane is the licence's sentence word for word, and role.md carries the same sentence; setup.json adds secrets_incidents ([] only if true, else listed without values); setup.json adds credentials_used (names only); role.md adds a 'Wrong session' line naming the owners."
+    }
+  ],
+  "guidance": [],
+  "cost": {
+    "tokens": "about 3k for this review (estimate; a script over 13 agents)"
+  },
+  "history": [
+    "2026-12-31T19:57Z first review by cl-2.abp gen 7: conditions"
+  ]
+}

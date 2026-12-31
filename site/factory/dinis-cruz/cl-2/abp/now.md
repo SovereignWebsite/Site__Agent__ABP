@@ -53,6 +53,7 @@
 - 19:51 31 Dec cl-2.send.dev re-checked at e66ef58: PASS.
 - 19:51 31 Dec cl-2.send.conductor on 208e7fba: CONDITIONS (hourly pace not granted); cost about 128 USD a day unanswered.
 - 19:52 31 Dec cl-2.send.conductor re-signed on e6419580: PASS.
+- 19:57 31 Dec signed the thirteen other Send agents on LtO 3fbb2f2: all CONDITIONS on their own files (crm also two vaults outside its scope).
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
