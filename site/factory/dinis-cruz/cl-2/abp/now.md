@@ -19,6 +19,7 @@
 - 16:32 cl-2.crm.conductor gen 12 CONDITIONS (R1), key chain 43cb1e9 by clone.
 - 12 Dec 22:45 cl-2.aws.sign gen 1 re-check at AWS 0279023: R1 met (da4a265), PASS; the issuer reads the event.
 - 31 Dec 13:48 read the issuer's two drafts (cl-2.rm.conductor, cl-2.skills.conductor gen 1, LtO 060023c) and sent comments by message: not a review, nothing issued, hold not lifted.
+- 31 Dec 13:53 read seven more drafts (cl-2.rm.site, rm.picture, rm.vault, rm.evidence, infra, observatory, observability; LtO c95e4d9) and sent points by message: not a review.
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
