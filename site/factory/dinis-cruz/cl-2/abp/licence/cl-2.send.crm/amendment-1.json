@@ -1,0 +1,28 @@
+{
+  "agent": "cl-2.send.crm@dinis, gen 1",
+  "amendment": 1,
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2026-12-31T23:46Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 23:46 UTC 31 Dec",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "8ecdf09",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.crm/gen1/amendment-1.draft.json",
+    "sha256": "eae2cbcf5a86d50c1896a23c860cd562df830e8a1b930be338c5750af4662426"
+  },
+  "result": "pass",
+  "evidence": [
+    "text hash checked; it amends the issued licence 614e7365 (hash checked), whose scope already names one new private vault with made-up people",
+    "Dinis's standing yes of 16 Dec (event fe38cd10) is recorded verbatim in Site__Agent__Maestro CLAUDE.md line 30: every account B agent may use SG_SEND_ACCESS_TOKEN to create and push SG/Send vaults; the amendment is narrower (one private vault, made-up people, dev.send.sgraph.ai, its own work). I cannot read events",
+    "the two licence conditions excepted are named and excepted for this use only; token never printed, committed or passed on; vault key kept only sealed, spare for b.maestro; the two handed-over vaults stay outside"
+  ],
+  "conditions": [],
+  "guidance": [
+    "Note each use of the token in now.md. If the token does not work, stop: no other credential is covered.",
+    "The breadth of the 16 Dec yes rests on his words \"everybody here\" and on b.maestro's record, as the text says openly."
+  ],
+  "history": [
+    "2026-12-31T23:46Z cl-2.abp gen 7: pass on eae2cbcf"
+  ]
+}
