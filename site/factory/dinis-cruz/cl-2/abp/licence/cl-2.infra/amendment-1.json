@@ -1,0 +1,28 @@
+{
+  "agent": "cl-2.infra@dinis, gen 2",
+  "amendment": 1,
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2026-12-31T21:10Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 21:09 UTC 31 Dec",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "69f2314",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen2/amendment-1.draft.json",
+    "sha256": "3a1d8d775cbafae500b245705379833cb5685eca46c3b10b5f6e3b4acb26bb8e"
+  },
+  "result": "pass",
+  "evidence": [
+    "hash checked",
+    "two powers, each one signed commit to one named file on dev of one named repository, pinned by the file's SHA-256, only after Dinis's yes naming that push with its event id given first; never main, no force, no other file; each power ends with its push; the Skills gate is left to its own amendment",
+    "I have not read the two hook files: the text pins their hashes and relies on account C's reading (T-103, T-109.1), which I have not checked either"
+  ],
+  "conditions": [],
+  "guidance": [
+    "These files run in other agents' sessions after a compaction: after each push, one reader that did not write them checks the file on dev against the pinned hash and that it prints paths and public fingerprints only.",
+    "Tell the keeper of each repository before the push, and name the commit to them after it."
+  ],
+  "history": [
+    "2026-12-31T21:10Z cl-2.abp gen 7: pass"
+  ]
+}

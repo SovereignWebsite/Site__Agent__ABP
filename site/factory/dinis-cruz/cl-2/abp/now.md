@@ -63,6 +63,7 @@
 - 20:02 31 Dec cl-2.send.openrouter PASS. Left: send.design.
 - 20:03 31 Dec cl-2.send.design PASS: all seventeen Send agents reviewed pass.
 - 20:08 31 Dec cl-2.send.openrouter re-signed on 17e9c0da: PASS.
+- 21:10 31 Dec signed cl-2.infra amendment 1 (3a1d8d77): PASS on the text.
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
