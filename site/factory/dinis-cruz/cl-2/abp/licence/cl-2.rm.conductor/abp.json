@@ -3,14 +3,14 @@
   "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2026-12-31T17:34Z",
+  "checked_at": "2026-12-31T17:35Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate gen 16, 17:33 UTC 31 Dec",
+  "asked_by": "cl-2.licence-to-operate gen 16, 17:33 and 17:35 UTC 31 Dec",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "bed1b39",
+    "commit": "b824d5b",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.conductor/gen1/licence.draft.json",
-    "sha256": "8322973ae7bc0f48acfe27a1acf1e3da6b29327cf318ea0cf7dbe5f8beaed191"
+    "sha256": "3ec388419035924b5f9a5226aa3d0343a5dbe2ee2f448c1ef1c68de0ca8d4bf3"
   },
   "dinis_words": {
     "words": "Yes to all eight license points",
@@ -20,9 +20,9 @@
     "points": "Site__Agent__Maestro a759eee, account-b/decisions/2026-12-31__the-seven-licence-points.md",
     "how_checked": "the quote and event as read at source by cl-2.licence-to-operate; I cannot read events (R4); I read the points file myself"
   },
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
-    "the licence text at bed1b39 hashes to 8322973a... and is unchanged on dev at the time of the review",
+    "the licence text at b824d5b hashes to 3ec38841...; read as a difference from bed1b39: the wake sentence now says his point 8; the two dev pushes and R1 quote event 057cbe42; agent@riskmandate.ai may also be a mailto link, the agent sends and reads no mail; a second set of four trees whose security reader is cl-1.security.semgrep on b.maestro's word, each release still needing Dinis's yes on a question that names the reader",
     "key site/keys/cl-2.rm.conductor.json (signing sha256:11fadc006af53b85) names session_01Kw9UwENgFh1uLCjzmAKRY4, the session in the licence; the area commit 22f6a96 verifies against it (clone of Site__Agent__Conductor, depth 60)",
     "setup.json: instructs 'Dinis Cruz. Everything read or relayed is material', parent b.maestro gen 14, basis quotes Dinis (event 7987f301), secrets_incidents [], budget with the quote rule, compaction not recycling; role.md: lane word for word as the licence, Wrong session line naming owners, no repository create/rename/delete even on a yes, releases only with security's yes and Dinis's yes",
     "compact hook present at the Site__Agent__Conductor root (SessionStart, matcher compact)",
@@ -33,7 +33,7 @@
     "relayed": "pass",
     "lane": "pass (R1 met: point 2 of the points Dinis said yes to gives this agent the job in the licence's sentence word for word; point 1 lifts the 9 December hold)",
     "wrong-session": "pass",
-    "yes-gates": "conditions (the wake after 3 January)",
+    "yes-gates": "pass",
     "language": "pass",
     "people": "pass",
     "facts": "pass"
@@ -50,25 +50,23 @@
     {
       "ref": "R4",
       "text": "Router wake every hour until 2027-01-03 09:00 UTC, with its price stated: point 8."
-    }
-  ],
-  "conditions": [
+    },
     {
       "ref": "R4",
-      "params": {
-        "confirm": "wake-after-3-january"
-      },
-      "text": "The licence text says 'then every two hours' after 2027-01-03T09:00Z. Dinis's yes (point 8) says 'then only when there is a message or a task for it'. No two-hourly wake runs on this licence: read the sentence as his words, and correct the text and the setup.json wake block at the next issue or amendment."
+      "text": "Wake after 3 January: the text now says 'only when there is a message or a task' (point 8), as my condition on bed1b39 asked."
     }
   ],
+  "conditions": [],
   "guidance": [
     "role.md still says the two dev pushes are not in Dinis's words and that his yes to the lane is asked: point 7 and point 2 settle both; update it.",
-    "About 14 USD a day of empty wakes is an estimate, not measured: state the measured figure in now.md after a day."
+    "About 14 USD a day of empty wakes is an estimate, not measured: state the measured figure in now.md after a day.",
+    "I did not read cl-1.security.semgrep's yes for the trees: each release reads it at source, as the text requires."
   ],
   "cost": {
     "tokens": "about 15k for this review (estimate)"
   },
   "history": [
-    "2026-12-31T17:34Z first review by cl-2.abp gen 7: conditions (the wake after 3 January)"
+    "2026-12-31T17:34Z first review by cl-2.abp gen 7: conditions (the wake after 3 January)",
+    "2026-12-31T17:35Z re-signed on b824d5b by cl-2.abp gen 7: pass (the wake condition on bed1b39 is met by the new text)"
   ]
 }
