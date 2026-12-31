@@ -3,14 +3,14 @@
   "session": "https://claude.ai/code/session_01Kw9UwE6eMWCPHSusJUXLtu",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2026-12-31T19:58Z",
+  "checked_at": "2026-12-31T20:00Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
   "asked_by": "cl-2.licence-to-operate gen 16, 19:57 UTC 31 Dec",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "4145b60",
+    "commit": "bdbec42",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.pm/gen1/licence.draft.json",
-    "sha256": "d2e4f5fc039aa88ba5a906924b10e25b55d4408e0367bd31c91c4b80aa2cb3aa"
+    "sha256": "2c160b06d46f6768464c3f2d78db9f7d6f232f3188fabe91631e3845b21d685b"
   },
   "dinis_words": {
     "event": "d9330e20-2faf-8503-a59d-07056a48bb14",
@@ -18,10 +18,11 @@
     "page": "Site__Agent__Conductor 2f7602d6 cl-2/send.conductor/licences.md",
     "how_checked": "the yes as recorded and reported; I cannot read events (R4)"
   },
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "licence hash checked; lane is the page's row (for the ambassador 'You send them' is written 'Dinis sends them'): R1 met",
-    "key in Site__Agent__Programme-Manager matches the licence and session; recent area commits verify against it; the daily pass at about 06:13 UTC is the 'one pass a day' of the job he said yes to"
+    "key in Site__Agent__Programme-Manager matches the licence and session; recent area commits verify against it; the daily pass at about 06:13 UTC is the 'one pass a day' of the job he said yes to",
+    "re-check at Site__Agent__Programme-Manager 705109c (verifies against the agent's key): the listed fields and lane sentence are there; licence text changed to 2c160b06 on dev; against the text reviewed before, only the line on model names changed (trailers left open with Dinis)"
   ],
   "checks": {
     "lane": "pass (R1); files conditions",
@@ -31,18 +32,20 @@
     "people": "pass",
     "facts": "pass"
   },
-  "conditions": [
-    {
-      "ref": "files",
-      "params": {},
-      "text": "One signed commit in its own area: setup.json lane is the licence's sentence word for word and role.md carries it; setup.json adds secrets_incidents ([] only if true) and budget.quote_rule; role.md adds a 'Wrong session' line naming the owners."
-    }
-  ],
+  "conditions": [],
   "guidance": [],
   "cost": {
     "tokens": "about 4k (estimate)"
   },
   "history": [
-    "2026-12-31T19:58Z first review by cl-2.abp gen 7: conditions"
+    "2026-12-31T19:58Z first review by cl-2.abp gen 7: conditions",
+    "2026-12-31T20:00Z re-check at 705109c: pass"
+  ],
+  "conditions_met": [
+    {
+      "ref": "files",
+      "params": {},
+      "text": "One signed commit in its own area: setup.json lane is the licence's sentence word for word and role.md carries it; setup.json adds secrets_incidents ([] only if true) and budget.quote_rule; role.md adds a 'Wrong session' line naming the owners."
+    }
   ]
 }
