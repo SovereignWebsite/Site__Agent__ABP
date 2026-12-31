@@ -24,6 +24,7 @@
 - 31 Dec 15:16 asked to sign cl-2.rm.conductor gen 1 (LtO 6d4894b): NOT signed, the account B stop holds rounds (lift not in Dinis's words for it); findings sent to the issuer, would be CONDITIONS.
 - 31 Dec 15:16 told the issuer (informal): ready to sign cl-2.rm.conductor hash 9725c717 as CONDITIONS once the stop is lifted for it; lane matches setup.json and role.md. Nothing signed.
 - 31 Dec 15:17 informal: ready to sign cl-2.rm.conductor hash 09222847 (LtO 5303144) as CONDITIONS (R1, seventh point, router schedule R4). Nothing signed.
+- 17:34 31 Dec signed cl-2.rm.conductor gen 1 on LtO bed1b39 (8322973a): CONDITIONS (no two-hourly wake after 3 Jan); Dinis's yes 057cbe42 lifts the hold.
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
