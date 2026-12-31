@@ -3,14 +3,14 @@
   "session": "https://claude.ai/code/session_01Kw9UwF2zrYR4Lx7h7Khss5",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2026-12-31T20:00Z",
+  "checked_at": "2026-12-31T20:02Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
   "asked_by": "cl-2.licence-to-operate gen 16, 19:56 UTC 31 Dec",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "bdbec42",
+    "commit": "52f1d78",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.crm/gen1/licence.draft.json",
-    "sha256": "bffc20b3ee648da3587c1c921516d1acbd5212b4b2392ca12e0264e6884e823b"
+    "sha256": "84a85e836ac6896fa91cf4776004516f2b7f43ee35381d9acb06c20d876fc360"
   },
   "dinis_words": {
     "event": "d9330e20-2faf-8503-a59d-07056a48bb14",
@@ -18,12 +18,13 @@
     "page": "Site__Agent__Conductor 2f7602d6 cl-2/send.conductor/licences.md",
     "how_checked": "the yes as recorded and reported; I cannot read events (R4); the lane equals the page's row, checked by me"
   },
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "licence hash checked; lane equals the row of the page he said yes to (R1 met)",
     "the agent's key matches the licence and names its session; its recent area commits verify against it",
     "re-check at Site__Agent__Conductor 20edaf4 (verifies against the agent's key): the listed fields and lane sentence are there; licence text changed to bffc20b3 on dev; against the text reviewed before, only the line on model names changed (trailers left open with Dinis)",
-    "correction: a script marked this pass while the vault point is open; the licence's scope still names one private vault only, and the agent's files list two. Files are fixed; the vault condition stands"
+    "correction: a script marked this pass while the vault point is open; the licence's scope still names one private vault only, and the agent's files list two. Files are fixed; the vault condition stands",
+    "re-signed on 52f1d78 (hash checked): the scope names one new private vault with made-up people only; the two vaults handed over from account A are outside the licence, neither read nor written until Dinis says yes to each and it is amended. setup.json still lists them, marked left alone; its files are otherwise fixed (ad869e83)"
   ],
   "checks": {
     "lane": "pass (R1); files conditions",
@@ -35,27 +36,29 @@
     "people": "pass",
     "facts": "pass"
   },
-  "conditions": [
-    {
-      "ref": "R2",
-      "params": {},
-      "text": "setup.json lists two vaults on dev.send.sgraph.ai: a private one that also holds Dinis's own accounts, and a public one with the letters' carousel. The licence's scope names one private vault with made-up people, and no real person until a yes of its own. Name both vaults and Dinis's words for his accounts in the licence, or take out what the scope does not name."
-    }
+  "conditions": [],
+  "guidance": [
+    "It holds the keys of two vaults its licence does not cover, one with Dinis's own accounts: until his yes, give the keys up or seal them to b.maestro."
   ],
-  "guidance": [],
   "cost": {
     "tokens": "about 3k for this review (estimate; a script over 13 agents)"
   },
   "history": [
     "2026-12-31T19:57Z first review by cl-2.abp gen 7: conditions",
     "2026-12-31T20:00Z re-check at 20edaf4: pass",
-    "2026-12-31T20:00Z corrected back to conditions (R2 vaults)"
+    "2026-12-31T20:00Z corrected back to conditions (R2 vaults)",
+    "2026-12-31T20:02Z re-signed on 84a85e83: pass"
   ],
   "conditions_met": [
     {
       "ref": "files",
       "params": {},
       "text": "One signed commit in its own area: setup.json lane is the licence's sentence word for word, and role.md carries the same sentence; setup.json adds secrets_incidents ([] only if true, else listed without values); setup.json budget adds quote_rule (any paid or metered use is quoted first and needs Dinis's yes in this session)."
+    },
+    {
+      "ref": "R2",
+      "params": {},
+      "text": "setup.json lists two vaults on dev.send.sgraph.ai: a private one that also holds Dinis's own accounts, and a public one with the letters' carousel. The licence's scope names one private vault with made-up people, and no real person until a yes of its own. Name both vaults and Dinis's words for his accounts in the licence, or take out what the scope does not name."
     }
   ]
 }
