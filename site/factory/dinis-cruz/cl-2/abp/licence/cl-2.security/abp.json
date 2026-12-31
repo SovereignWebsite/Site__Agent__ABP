@@ -3,7 +3,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2026-12-31T17:43Z",
+  "checked_at": "2026-12-31T18:04Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
   "asked_by": "cl-2.licence-to-operate gen 16, 17:39 UTC 31 Dec",
   "result": "conditions",
@@ -13,7 +13,8 @@
     "role.md: Dinis instructs in its session only; a Never list with yes-gates and R16; a Wrong session section; compact hook at the root; setup.json lane_confirmation null",
     "setup.json and role.md carry the older lane (licence round reviews only), not the licence's wider sentence",
     "re-check at Licence-to-Operate 27bc213 (hash checked): the text now has scope (own area and key file only; never main, a push to what it read, a merge or .github/), the binding policy line, credentials not used, and Dinis's words for Send quoted from Site__Agent__Maestro CLAUDE.md a97b7a7 (the issuer did not read them at source); setup.json lane on dev is now the new sentence; lane_confirmation and secrets_incidents still null; role.md does not yet carry the added sentence",
-    "re-check at Site__Agent__Security d5d38f2 (verifies against the agent's key): setup.json lane word for word as the licence, secrets_incidents [], role.md carries the added sentence; lane_confirmation null (R1 put to Dinis in its session, no answer yet)"
+    "re-check at Site__Agent__Security d5d38f2 (verifies against the agent's key): setup.json lane word for word as the licence, secrets_incidents [], role.md carries the added sentence; lane_confirmation null (R1 put to Dinis in its session, no answer yet)",
+    "re-check on 9342f2b (hash checked): the lane sentence is unchanged; the text adds independence (its own licence never carries its own signature; it does not review the licences of agents that reviewed its own), a second hand for what goes public for good, no publishing key or deploy or cloud credential, what happens when a yes is wrong or it is away, a hand-over before its first Send yes; all narrowing"
   ],
   "checks": {
     "instructs": "pass",
@@ -28,7 +29,8 @@
   "guidance": [
     "It reads releases and plans of agents whose licences it also reviews: say in the licence who the second reader is when that is so.",
     "Who reviews this licence on security grounds is open in the text: name them.",
-    "The policy line leaves out media and size (R12, R13); add for sameness."
+    "The policy line leaves out media and size (R12, R13); add for sameness.",
+    "S7: the licence asks setup.json brought to this text before issue; not re-read by me for this text."
   ],
   "conditions": [
     {
@@ -60,7 +62,8 @@
     "2026-12-09T15:14Z gen 12 reviewed by cl-2.abp gen 6 (key chain d925c0b by clone; role.md unchanged): conditions (R1 only)",
     "2026-12-31T17:40Z gen 13 reviewed by cl-2.abp gen 7 on the draft d7ae174: conditions (R1 for the wider lane, lane files, scope, policy line, Send)",
     "2026-12-31T17:43Z re-check on 27bc213: scope, policy line and Send words in; conditions: R1, role.md lane and secrets_incidents",
-    "2026-12-31T17:43Z re-check at d5d38f2: lane files met; conditions: R1 only"
+    "2026-12-31T17:43Z re-check at d5d38f2: lane files met; conditions: R1 only",
+    "2026-12-31T18:04Z re-signed on 9342f2b: conditions, R1 only (the new conditions narrow and raise nothing for ABP)"
   ],
   "protection": {
     "reach": 14,
@@ -226,9 +229,9 @@
   ],
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "27bc213",
+    "commit": "9342f2b",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/licence.draft.json",
-    "sha256": "fa55c32ce0ec9986bc69e0bf36cf8667a89fc5d0801800386724a4758112af54"
+    "sha256": "202d4b6f51cf878928c26477fe622a58e486a8b95fd57e383656db6850d7ab05"
   },
   "conditions_met": [
     {
