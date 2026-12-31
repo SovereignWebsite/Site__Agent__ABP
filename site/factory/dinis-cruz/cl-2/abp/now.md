@@ -44,6 +44,7 @@
 - 17:58 31 Dec signed cl-2.rm.vault, rm.evidence, rm.picture gen 1 on LtO 72de85d: all CONDITIONS on their own files.
 - 17:59 31 Dec cl-2.rm.picture and rm.vault re-checked: PASS; rm.evidence still conditions.
 - 18:00 31 Dec cl-2.rm.evidence re-checked at db06ae7: PASS. All nine agents on the points page now pass; cl-2.security stays CONDITIONS (R1).
+- 18:01 31 Dec cl-2.rm.vault re-checked at a55a4a5: PASS stands.
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
