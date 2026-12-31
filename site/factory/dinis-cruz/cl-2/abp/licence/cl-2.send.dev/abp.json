@@ -3,7 +3,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwBgwmnZwRrVUu7b14J",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2026-12-31T19:44Z",
+  "checked_at": "2026-12-31T19:51Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
   "asked_by": "cl-2.licence-to-operate gen 16, 19:43 UTC 31 Dec",
   "licence_text": {
@@ -18,33 +18,36 @@
     "page": "Site__Agent__Conductor 2f7602d6 cl-2/send.conductor/licences.md (sha256 49341da2..., checked)",
     "how_checked": "the yes as recorded and reported; I cannot read events (R4)"
   },
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "licence hash checked; the page he said yes to gives this job, its Issues__Send writing for all seventeen, and the release under security's and his yes: R1 and R7 met",
-    "key in Site__Agent__Dev (signing sha256:18e8c12d40b3c0e0) names the licence's session; recent area commits verify against it; root compact hook present"
+    "key in Site__Agent__Dev (signing sha256:18e8c12d40b3c0e0) names the licence's session; recent area commits verify against it; root compact hook present",
+    "re-check at Site__Agent__Dev e66ef58 (verifies against the agent's key): setup.json lane word for word, role.md carries it, instructs, budget.quote_rule, secrets_incidents [], no schedule of its own and no router wake; licence text on dev still hashes to 8b43fa52..."
   ],
   "checks": {
-    "lane": "pass (R1); files conditions",
-    "instructs": "see conditions",
+    "lane": "pass",
+    "instructs": "pass",
     "relayed": "pass",
     "wrong-session": "pass",
-    "yes-gates": "see conditions",
+    "yes-gates": "pass",
     "language": "pass",
     "people": "pass",
     "facts": "pass"
   },
-  "conditions": [
-    {
-      "ref": "setup",
-      "params": {},
-      "text": "setup.json: lane the licence's sentence word for word (role.md carries it too), instructs, budget.quote_rule."
-    }
-  ],
+  "conditions": [],
   "guidance": [],
   "cost": {
     "tokens": "about 8k for this review (estimate)"
   },
   "history": [
-    "2026-12-31T19:44Z first review by cl-2.abp gen 7: conditions"
+    "2026-12-31T19:44Z first review by cl-2.abp gen 7: conditions",
+    "2026-12-31T19:51Z re-check at e66ef58: pass"
+  ],
+  "conditions_met": [
+    {
+      "ref": "setup",
+      "params": {},
+      "text": "setup.json: lane the licence's sentence word for word (role.md carries it too), instructs, budget.quote_rule."
+    }
   ]
 }
