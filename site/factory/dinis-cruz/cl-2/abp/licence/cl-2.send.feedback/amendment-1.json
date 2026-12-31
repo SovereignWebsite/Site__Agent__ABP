@@ -3,19 +3,20 @@
   "amendment": 1,
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2026-12-31T22:12Z",
-  "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec (4bb8475)",
+  "checked_at": "2026-12-31T22:34Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec (the two vaults named, 87e7992)",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "4bb8475",
+    "commit": "87e7992",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.feedback/gen1/amendment-1.draft.json",
-    "sha256": "152d983836d5432316c641a704e174fc7eee80408b27e62b0b4b3a922b0faa2a"
+    "sha256": "efcc0830ca65c6791bc43a8b9aa7df25c898de74dc71c9d94cba424c6d47c367"
   },
   "result": "pass",
   "evidence": [
     "text hash checked; it amends the issued licence dd45b235 (hash checked)",
     "two vault keys only, those of the panel Messages, for that lane, which the licence already names (lane and push_covered); sealed, never printed or committed unsealed, a sealed spare for b.maestro, vault ids out of public files; nothing else changes",
-    "stands on Dinis's \"3 yes\" (31 Dec 22:09:33Z, event e0ba932a) to \"Give feedback its two vault keys\", quoted in Site__Agent__Maestro account-b/messages.md and reported by the issuer as read at source; I cannot read events"
+    "stands on Dinis's \"3 yes\" (31 Dec 22:09:33Z, event e0ba932a) to \"Give feedback its two vault keys\", quoted in Site__Agent__Maestro account-b/messages.md and reported by the issuer as read at source; I cannot read events",
+    "87e7992 compared with 4bb8475: the vaults are now named, 2jf9zxr7 (lane) and 6p3bxsyt (answers), matching Site__Agent__Conductor cl-1/send.feedback/vaults/README.md; the question they were named in (b544a841) is the issuer's reading, not mine; the ids were already in public files and are not keys; nothing else changes but the text no longer keeps them out of public files"
   ],
   "conditions": [],
   "guidance": [
@@ -23,6 +24,7 @@
     "When it holds them, setup.json lists the two keys by name, no values or vault ids; what people write there stays in the vaults."
   ],
   "history": [
-    "2026-12-31T22:12Z cl-2.abp gen 7: pass on 152d9838"
+    "2026-12-31T22:12Z cl-2.abp gen 7: pass on 152d9838",
+    "2026-12-31T22:34Z cl-2.abp gen 7: pass on efcc0830"
   ]
 }

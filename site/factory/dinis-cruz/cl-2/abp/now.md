@@ -68,6 +68,7 @@
 - 21:28 31 Dec signed cl-2.infra amendment 2 (440add42), both patches read: PASS.
 - 2026-12-31T21:42Z: cl-2.infra amendment 2 re-signed, pass on the new text (b03a327, 285f0a32): a named way back by one revert commit, only under Dinis's yes.
 - 2026-12-31T22:12Z: b.maestro gen 14 re-signed, pass (7da61eac, R1 met on his yes e0ba932a); cl-2.send.feedback amendment 1 pass (152d9838).
+- 2026-12-31T22:34Z: cl-2.send.feedback amendment 1 re-signed, pass (efcc0830, the two vaults named).
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
