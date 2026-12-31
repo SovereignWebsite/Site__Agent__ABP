@@ -3,7 +3,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwCBTGBiShnUKB8uyok",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2026-12-31T19:57Z",
+  "checked_at": "2026-12-31T19:59Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
   "asked_by": "cl-2.licence-to-operate gen 16, 19:56 UTC 31 Dec",
   "licence_text": {
@@ -18,10 +18,11 @@
     "page": "Site__Agent__Conductor 2f7602d6 cl-2/send.conductor/licences.md",
     "how_checked": "the yes as recorded and reported; I cannot read events (R4); the lane equals the page's row, checked by me"
   },
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "licence hash checked; lane equals the row of the page he said yes to (R1 met)",
-    "the agent's key matches the licence and names its session; its recent area commits verify against it"
+    "the agent's key matches the licence and names its session; its recent area commits verify against it",
+    "re-check at Site__Agent__Conductor 39348c6 (verifies against the agent's key): the listed fields and lane sentence are there; licence text unchanged on dev"
   ],
   "checks": {
     "lane": "pass (R1); files conditions",
@@ -33,18 +34,20 @@
     "people": "pass",
     "facts": "pass"
   },
-  "conditions": [
-    {
-      "ref": "files",
-      "params": {},
-      "text": "One signed commit in its own area: setup.json lane is the licence's sentence word for word, and role.md carries the same sentence; setup.json adds secrets_incidents ([] only if true, else listed without values); role.md adds a 'Wrong session' line naming the owners."
-    }
-  ],
+  "conditions": [],
   "guidance": [],
   "cost": {
     "tokens": "about 3k for this review (estimate; a script over 13 agents)"
   },
   "history": [
-    "2026-12-31T19:57Z first review by cl-2.abp gen 7: conditions"
+    "2026-12-31T19:57Z first review by cl-2.abp gen 7: conditions",
+    "2026-12-31T19:59Z re-check at 39348c6: pass"
+  ],
+  "conditions_met": [
+    {
+      "ref": "files",
+      "params": {},
+      "text": "One signed commit in its own area: setup.json lane is the licence's sentence word for word, and role.md carries the same sentence; setup.json adds secrets_incidents ([] only if true, else listed without values); role.md adds a 'Wrong session' line naming the owners."
+    }
   ]
 }

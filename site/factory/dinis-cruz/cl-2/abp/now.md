@@ -56,6 +56,7 @@
 - 19:57 31 Dec signed the thirteen other Send agents on LtO 3fbb2f2: all CONDITIONS on their own files (crm also two vaults outside its scope).
 - 19:58 31 Dec signed cl-2.send.pm and send.ambassador on LtO 4145b60: CONDITIONS on files.
 - 19:59 31 Dec re-signed cl-2.send.dev-ops, feedback, skill, tools: PASS.
+- 19:59 31 Dec re-signed cl-2.send.billing, llm, persona: PASS. Model names in trailers: the licence line holds; use co-author 'Claude' only.
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
