@@ -22,7 +22,8 @@
     "licence text hash checked; its lane equals the job sentence on the points page (point 2): R1 met",
     "key in Site__Agent__Dev (signing sha256:33cec321f523bad1) names the licence's session; the agent's recent area commits verify against it; root compact hook present",
     "setup.json has basis, credentials_used and wake; role.md has Instructs, Never and Wrong session",
-    "re-check at Site__Agent__Dev 2b48d8c (and 1263137; both verify against the agent's key): setup.json lane word for word, instructs, secrets_incidents [], budget.quote_rule, no schedule of its own and none wakes it; role.md carries the lane; licence text on dev still hashes to 1a084174..."
+    "re-check at Site__Agent__Dev 2b48d8c (and 1263137; both verify against the agent's key): setup.json lane word for word, instructs, secrets_incidents [], budget.quote_rule, no schedule of its own and none wakes it; role.md carries the lane; licence text on dev still hashes to 1a084174...",
+    "told by the issuer: the agent attached Site__Tool__RiskMandate-Try with push at 17:39 UTC, before any licence, at b.maestro's request to try; nothing pushed; b.maestro says the attach may stay. Dinis's words (event 1d22b373) allow the attach; 'only after issue' is the draft's own line, not yet in force then. Result unchanged; not checked by me."
   ],
   "checks": {
     "lane": "pass",
@@ -36,14 +37,16 @@
   },
   "conditions": [],
   "guidance": [
-    "Em dashes stand in work/ patches and programs of site text: keep them out of its own prose and commit messages."
+    "Em dashes stand in work/ patches and programs of site text: keep them out of its own prose and commit messages.",
+    "The licence entry records the early attach; nothing is pushed to the two sites until the licence is issued and 'taken over' stands."
   ],
   "cost": {
     "tokens": "about 8k for this review (estimate)"
   },
   "history": [
     "2026-12-31T17:48Z first review by cl-2.abp gen 7: conditions",
-    "2026-12-31T17:51Z re-check at 2b48d8c: pass"
+    "2026-12-31T17:51Z re-check at 2b48d8c: pass",
+    "2026-12-31T17:51Z early attach noted (issuer): result stays pass"
   ],
   "conditions_met": [
     {
