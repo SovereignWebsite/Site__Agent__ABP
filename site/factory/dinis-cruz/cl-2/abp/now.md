@@ -31,6 +31,7 @@
 - 17:40 31 Dec signed cl-2.security gen 13 on LtO d7ae174: CONDITIONS (R1 wider lane, lane files, no scope, policy line, Send).
 - 17:42 31 Dec signed cl-2.infra gen 2 on LtO ff7e02b: CONDITIONS (area not published; before-issue line).
 - 17:43 31 Dec re-signed cl-2.security gen 13 and cl-2.infra on LtO 27bc213: both CONDITIONS.
+- 17:43 31 Dec cl-2.security gen 13: CONDITIONS, R1 only (records d5d38f2). cl-2.infra: asked it for role.md and setup.json text.
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14

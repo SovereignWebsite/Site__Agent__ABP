@@ -12,7 +12,8 @@
     "key site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3) names session_01Kw9UwB5ckrv9PiLvNYPWzY, as the licence does; the agent's recent commits in its area (e7dae11, 2696fc7, 558711d, 85f9def) verify against it (Site__Agent__Security, clone)",
     "role.md: Dinis instructs in its session only; a Never list with yes-gates and R16; a Wrong session section; compact hook at the root; setup.json lane_confirmation null",
     "setup.json and role.md carry the older lane (licence round reviews only), not the licence's wider sentence",
-    "re-check at Licence-to-Operate 27bc213 (hash checked): the text now has scope (own area and key file only; never main, a push to what it read, a merge or .github/), the binding policy line, credentials not used, and Dinis's words for Send quoted from Site__Agent__Maestro CLAUDE.md a97b7a7 (the issuer did not read them at source); setup.json lane on dev is now the new sentence; lane_confirmation and secrets_incidents still null; role.md does not yet carry the added sentence"
+    "re-check at Licence-to-Operate 27bc213 (hash checked): the text now has scope (own area and key file only; never main, a push to what it read, a merge or .github/), the binding policy line, credentials not used, and Dinis's words for Send quoted from Site__Agent__Maestro CLAUDE.md a97b7a7 (the issuer did not read them at source); setup.json lane on dev is now the new sentence; lane_confirmation and secrets_incidents still null; role.md does not yet carry the added sentence",
+    "re-check at Site__Agent__Security d5d38f2 (verifies against the agent's key): setup.json lane word for word as the licence, secrets_incidents [], role.md carries the added sentence; lane_confirmation null (R1 put to Dinis in its session, no answer yet)"
   ],
   "checks": {
     "instructs": "pass",
@@ -37,11 +38,6 @@
         "where": "its own session, or a showing of the exact sentence to Dinis"
       },
       "text": "Dinis says yes to the licence's lane sentence as worded, including the account A plans, releases, deploy patches and skills, Send releases, and its key as the reader's key of the Site__Skills gate. His 'Yes to all eight license points' names nine agents' jobs; this one is not among them."
-    },
-    {
-      "ref": "lane-files",
-      "params": {},
-      "text": "role.md carries the licence's lane sentence word for word (setup.json lane already does) and setup.json secrets_incidents is []."
     }
   ],
   "cost": {
@@ -63,7 +59,8 @@
     "2026-12-09T14:24Z gen 11 reviewed by cl-2.abp gen 5 (key chain 7c56c1c by clone; role.md unchanged; carry claim not supported): conditions (R1 only)",
     "2026-12-09T15:14Z gen 12 reviewed by cl-2.abp gen 6 (key chain d925c0b by clone; role.md unchanged): conditions (R1 only)",
     "2026-12-31T17:40Z gen 13 reviewed by cl-2.abp gen 7 on the draft d7ae174: conditions (R1 for the wider lane, lane files, scope, policy line, Send)",
-    "2026-12-31T17:43Z re-check on 27bc213: scope, policy line and Send words in; conditions: R1, role.md lane and secrets_incidents"
+    "2026-12-31T17:43Z re-check on 27bc213: scope, policy line and Send words in; conditions: R1, role.md lane and secrets_incidents",
+    "2026-12-31T17:43Z re-check at d5d38f2: lane files met; conditions: R1 only"
   ],
   "protection": {
     "reach": 14,
@@ -248,6 +245,11 @@
       "ref": "send",
       "params": {},
       "text": "The lane reads the releases of Send while his words of 13:41:37 and the grant keep Send with cl-1: quote the words that put Send's releases with this reader, or cut them."
+    },
+    {
+      "ref": "lane-files",
+      "params": {},
+      "text": "role.md carries the licence's lane sentence word for word (setup.json lane already does) and setup.json secrets_incidents is []."
     }
   ]
 }
