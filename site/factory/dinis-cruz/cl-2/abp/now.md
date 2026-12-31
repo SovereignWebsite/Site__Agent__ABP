@@ -40,6 +40,7 @@
 - 17:52 31 Dec cl-2.skills.conductor at 06a02805: CONDITIONS (role.md instructs; recorded incident for security).
 - 17:53 31 Dec cl-2.skills.conductor: security follow-up cc7915f; left: the role.md instructs line.
 - 17:54 31 Dec cl-2.skills.conductor b9ae09b restores an hourly wake on words that do not name it: CONDITIONS (instructs line; R4 wake).
+- 17:56 31 Dec cl-2.skills.conductor re-checked at 7273f698: PASS.
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
