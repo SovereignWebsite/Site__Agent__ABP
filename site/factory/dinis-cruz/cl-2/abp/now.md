@@ -57,6 +57,7 @@
 - 19:58 31 Dec signed cl-2.send.pm and send.ambassador on LtO 4145b60: CONDITIONS on files.
 - 19:59 31 Dec re-signed cl-2.send.dev-ops, feedback, skill, tools: PASS.
 - 19:59 31 Dec re-signed cl-2.send.billing, llm, persona: PASS. Model names in trailers: the licence line holds; use co-author 'Claude' only.
+- 20:00 31 Dec Send drafts re-signed after the trailer line changed; ambassador, drive, issues PASS; crm stays CONDITIONS (vaults); a script had marked it pass, corrected before commit.
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14

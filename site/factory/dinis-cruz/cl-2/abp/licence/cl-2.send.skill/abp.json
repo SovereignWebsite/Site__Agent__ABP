@@ -3,14 +3,14 @@
   "session": "https://claude.ai/code/session_01Kw9UwDPSd11WwyWoxaXDRr",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2026-12-31T19:58Z",
+  "checked_at": "2026-12-31T20:00Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
   "asked_by": "cl-2.licence-to-operate gen 16, 19:56 UTC 31 Dec",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "3fbb2f2",
+    "commit": "bdbec42",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.skill/gen1/licence.draft.json",
-    "sha256": "f44dd5e02a3bbf6073ad85fd285e5e596b398cdd0771a4d0f8bbbe0b2993afa2"
+    "sha256": "796ac966b9e5e087f9f60cb463c7d0772b1131e50dbcbffe38e19efa7210c35d"
   },
   "dinis_words": {
     "event": "d9330e20-2faf-8503-a59d-07056a48bb14",
@@ -22,7 +22,8 @@
   "evidence": [
     "licence hash checked; lane equals the row of the page he said yes to (R1 met)",
     "the agent's key matches the licence and names its session; its recent area commits verify against it",
-    "re-check at Site__Agent__Dev 49b11af (verifies against the agent's key): the listed fields and lane sentence are there; licence text unchanged on dev"
+    "re-check at Site__Agent__Dev 49b11af (verifies against the agent's key): the listed fields and lane sentence are there; licence text unchanged on dev",
+    "re-signed on the new text: only the line on model names changed (trailers left open with Dinis, no condition meanwhile)"
   ],
   "checks": {
     "lane": "pass (R1); files conditions",
@@ -41,7 +42,8 @@
   },
   "history": [
     "2026-12-31T19:57Z first review by cl-2.abp gen 7: conditions",
-    "2026-12-31T19:58Z re-check at 49b11af: pass"
+    "2026-12-31T19:58Z re-check at 49b11af: pass",
+    "2026-12-31T20:00Z re-signed on 796ac966: pass stands"
   ],
   "conditions_met": [
     {

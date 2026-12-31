@@ -3,14 +3,14 @@
   "session": "https://claude.ai/code/session_01Kw9UwFhvfe36Xzb8nmUEci",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2026-12-31T19:58Z",
+  "checked_at": "2026-12-31T20:00Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
   "asked_by": "cl-2.licence-to-operate gen 16, 19:56 UTC 31 Dec",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "3fbb2f2",
+    "commit": "bdbec42",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.dev-ops/gen1/licence.draft.json",
-    "sha256": "72862e139e293ffa65bc7c5b271babfe49bf32eadcf56108d2f73182aef8d8f7"
+    "sha256": "10c021a38409d3e9472c197274a830cc149cac9f9e4aa8c31a1d6f7c91018625"
   },
   "dinis_words": {
     "event": "d9330e20-2faf-8503-a59d-07056a48bb14",
@@ -22,7 +22,8 @@
   "evidence": [
     "licence hash checked; lane equals the row of the page he said yes to (R1 met)",
     "the agent's key matches the licence and names its session; its recent area commits verify against it",
-    "re-check at Site__Agent__Conductor b8554bf (verifies against the agent's key): the listed fields and lane sentence are there; licence text unchanged on dev"
+    "re-check at Site__Agent__Conductor b8554bf (verifies against the agent's key): the listed fields and lane sentence are there; licence text unchanged on dev",
+    "re-signed on the new text: only the line on model names changed (trailers left open with Dinis, no condition meanwhile)"
   ],
   "checks": {
     "lane": "pass (R1); files conditions",
@@ -41,7 +42,8 @@
   },
   "history": [
     "2026-12-31T19:57Z first review by cl-2.abp gen 7: conditions",
-    "2026-12-31T19:58Z re-check at b8554bf: pass"
+    "2026-12-31T19:58Z re-check at b8554bf: pass",
+    "2026-12-31T20:00Z re-signed on 10c021a3: pass stands"
   ],
   "conditions_met": [
     {
