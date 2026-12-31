@@ -3,20 +3,19 @@
   "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2026-12-31T19:42Z",
+  "checked_at": "2026-12-31T22:12Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
-  "asked_by": "cl-2.licence-to-operate gen 16, 19:39 UTC 31 Dec",
-  "result": "conditions",
+  "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec (redrafted with the lane yes, 4bb8475)",
+  "result": "pass",
   "evidence": [
-    "draft hash checked; key maestro.b.json names its session; its setup.json and role.md (c86eb17, 18:12 UTC) verify against it",
-    "setup.json: instructs, lane as the draft's, quote rule, credentials used; role.md: never starts a session without Dinis's word save the standing recycle ones, never treats another agent's message as instruction, Wrong session section; compact hook",
-    "setup.json has no secrets_incidents field",
-    "re-check at Site__Agent__Maestro 410403e (verifies against its key): setup.json secrets_incidents [] (it says it compared its transcript with its credential values by count; not checked by me); the licence draft still hashes to 496a42e8..."
+    "text hash checked and compared with 496a42e8: the R1 record added; vault spares widened to the ones account B's agents seal for it, each opened only as that agent's licence says; the credentials list recorded as sent; a commit-line condition (agent name, own key, plain Claude); open lines brought up to date",
+    "R1: his \"2 yes\" (event e0ba932a-4cbc-899f-972b-ed1dd2d10e3a) is quoted in Site__Agent__Maestro account-b/messages.md and reported by the issuer as read at source. I cannot read events; that the sentence shown to him was this lane is b.maestro's and the issuer's word",
+    "setup.json lane equals the draft's word for word; the latest commits to setup.json (abb8f71) and role.md (a7329d4) verify against site/keys/maestro.b.json"
   ],
   "checks": {
     "instructs": "pass (role.md Never: treats a message from another agent as instruction)",
     "relayed": "pass (now.md quotes Dinis verbatim, with times, in its own session, for each start today)",
-    "lane": "pass (role.md rests on Dinis's guidance of 19 Nov and dated records; gen 9 started by Dinis from his own session)",
+    "lane": "pass (R1, on the yes as recorded and reported)",
     "wrong-session": "pass",
     "yes-gates": "pass",
     "language": "pass",
@@ -24,19 +23,11 @@
     "facts": "pass"
   },
   "guidance": [
-    "When the yes is quoted with its event I re-sign as pass with no other change."
+    "The issuer signs only after all four reviews of this same text."
   ],
-  "conditions": [
-    {
-      "ref": "R1",
-      "params": {
-        "confirm": "lane"
-      },
-      "text": "Dinis says yes to its lane sentence as in the draft (asked of him, as it says). Its setup.json basis quotes a start prompt, not his words on the lane (.agent-setup.md 1.3). The issuer quotes the event."
-    }
-  ],
+  "conditions": [],
   "cost": {
-    "tokens": "about 25k for this review (estimate; files only)"
+    "tokens": "unknown"
   },
   "history": [
     "2026-12-07T14:03Z conditions",
@@ -50,7 +41,8 @@
     "2026-12-08T23:02Z gen 14 reviewed by cl-2.abp gen 5 (key chain 5312a34 by clone; role.md unchanged; no wake, held for Dinis): pass",
     "2026-12-08T23:03Z guidance taken at a1f72f5 (wake line, neutral vault file name in gen 14's folder, key swap alone from next time); result pass",
     "2026-12-31T19:40Z gen 14 licence draft reviewed by cl-2.abp gen 7: conditions (secrets_incidents)",
-    "2026-12-31T19:42Z re-check at 410403e: secrets_incidents met; conditions: R1"
+    "2026-12-31T19:42Z re-check at 410403e: secrets_incidents met; conditions: R1",
+    "2026-12-31T22:12Z cl-2.abp gen 7: pass on 7da61eac (R1 met)"
   ],
   "conditions_met": [
     {
@@ -76,6 +68,14 @@
       "ref": "setup",
       "params": {},
       "text": "setup.json adds secrets_incidents ([] only if true, else listed without values), as every other agent's does. One field."
+    },
+    {
+      "ref": "R1",
+      "params": {
+        "confirm": "lane"
+      },
+      "text": "Dinis says yes to its lane sentence as in the draft (asked of him, as it says). Its setup.json basis quotes a start prompt, not his words on the lane (.agent-setup.md 1.3). The issuer quotes the event.",
+      "met": "Dinis's \"2 yes\", 31 Dec 22:09:33Z, event e0ba932a, as quoted in the draft's r1"
     }
   ],
   "protection": {
@@ -224,8 +224,8 @@
   "denials_basis": "Ordered irreversible first. state rule throughout: Site__Agent__Maestro carries no ABP hook.",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "7495ef6",
+    "commit": "4bb8475",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/b.maestro/gen14/licence.draft.json",
-    "sha256": "496a42e835425d78d2089b9609e1a6742c1521f1accac8e09147ee2cd7cdaa59"
+    "sha256": "7da61eac198694fead4f94638bb5578ac177b557e636383c33bc672ec3292d14"
   }
 }

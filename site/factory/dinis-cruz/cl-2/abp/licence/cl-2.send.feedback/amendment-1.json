@@ -1,0 +1,28 @@
+{
+  "agent": "cl-2.send.feedback@dinis, gen 1",
+  "amendment": 1,
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2026-12-31T22:12Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec (4bb8475)",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "4bb8475",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.feedback/gen1/amendment-1.draft.json",
+    "sha256": "152d983836d5432316c641a704e174fc7eee80408b27e62b0b4b3a922b0faa2a"
+  },
+  "result": "pass",
+  "evidence": [
+    "text hash checked; it amends the issued licence dd45b235 (hash checked)",
+    "two vault keys only, those of the panel Messages, for that lane, which the licence already names (lane and push_covered); sealed, never printed or committed unsealed, a sealed spare for b.maestro, vault ids out of public files; nothing else changes",
+    "stands on Dinis's \"3 yes\" (31 Dec 22:09:33Z, event e0ba932a) to \"Give feedback its two vault keys\", quoted in Site__Agent__Maestro account-b/messages.md and reported by the issuer as read at source; I cannot read events"
+  ],
+  "conditions": [],
+  "guidance": [
+    "The keys open the two vaults and nothing more: if reading or answering needs any other credential (the SG/Send upload access, say), that needs his yes naming it, as the licence says.",
+    "When it holds them, setup.json lists the two keys by name, no values or vault ids; what people write there stays in the vaults."
+  ],
+  "history": [
+    "2026-12-31T22:12Z cl-2.abp gen 7: pass on 152d9838"
+  ]
+}
