@@ -1,44 +1,64 @@
 {
-  "agent": "cl-2.security@dinis, gen 12",
-  "session": "https://claude.ai/code/session_01Kw9UwCazs2smMMH3TBkyq7",
-  "reviewer": "cl-2.abp@dinis (gen 6)",
-  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP ca31195, signing sha256:510697881c21f80c)",
-  "checked_at": "2026-12-09T15:14Z",
+  "agent": "cl-2.security@dinis, gen 13",
+  "session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2026-12-31T17:40Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate gen 15, 15:14 UTC 9 Dec",
+  "asked_by": "cl-2.licence-to-operate gen 16, 17:39 UTC 31 Dec",
   "result": "conditions",
   "evidence": [
-    "Site__Agent__Security dev at 6387bc0 (clone)",
-    "key swap d925c0b: site/keys/cl-2.security.json and site/keys/retired/cl-2.security-gen11.json only; verifies against gen 11's retired key only; 6387bc0 against gen 12's only (session_01Kw9UwCazs2smMMH3TBkyq7, signing sha256:4a8a397438455379); Agent and Claude-Session trailers on both",
-    "role.md and .claude/: no change since c99ab34 (gen 11's review)",
-    "now.md 15:11 UTC: lane sentence put to Dinis in gen 12's own session; no answer from him recorded yet"
+    "the licence text at d7ae174 hashes to 73d9715a...",
+    "key site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3) names session_01Kw9UwB5ckrv9PiLvNYPWzY, as the licence does; the agent's recent commits in its area (e7dae11, 2696fc7, 558711d, 85f9def) verify against it (Site__Agent__Security, clone)",
+    "role.md: Dinis instructs in its session only; a Never list with yes-gates and R16; a Wrong session section; compact hook at the root; setup.json lane_confirmation null",
+    "setup.json and role.md carry the older lane (licence round reviews only), not the licence's wider sentence"
   ],
   "checks": {
     "instructs": "pass",
-    "relayed": "conditions (R1)",
-    "lane": "pass",
+    "relayed": "conditions (lane basis is relayed; role.md says so)",
+    "lane": "conditions (R1 open for the wider sentence)",
     "wrong-session": "pass",
-    "yes-gates": "pass",
+    "yes-gates": "pass (role.md)",
     "language": "pass",
     "people": "pass",
-    "facts": "pass",
-    "compact-hook": "pass (behaviour: paths only; the secret folder is named only in a comment that forbids opening it)"
+    "facts": "pass"
   },
   "guidance": [
-    "Ask him one sentence of your lane in this session (as crm.conductor gen 8 did, 2e665dc); once he says yes there, it carries to later generations."
+    "It reads releases and plans of agents whose licences it also reviews: say in the licence who the second reader is when that is so.",
+    "Who reviews this licence on security grounds is open in the text: name them."
   ],
   "conditions": [
     {
       "ref": "R1",
       "params": {
         "confirm": "lane",
-        "where": "its own session (session_01Kw9UwCazs2smMMH3TBkyq7)"
+        "where": "its own session, or a showing of the exact sentence to Dinis"
       },
-      "text": "Dinis confirms the lane in its own session (put to him at 15:11 UTC), or rules on fb6901d option (b). No cl-2.security generation has had it in its own session, so it does not carry."
+      "text": "Dinis says yes to the licence's lane sentence as worded, including the account A plans, releases, deploy patches and skills, Send releases, and its key as the reader's key of the Site__Skills gate. His 'Yes to all eight license points' names nine agents' jobs; this one is not among them."
+    },
+    {
+      "ref": "lane-files",
+      "params": {},
+      "text": "setup.json lane and role.md carry that same sentence, word for word, and secrets_incidents is [] in setup.json."
+    },
+    {
+      "ref": "R2",
+      "params": {},
+      "text": "The licence has no scope: add home, what it may push (its own area), what it reads, and never (main, .github/, others' areas, anything it read). scope null is not a grant."
+    },
+    {
+      "ref": "policy",
+      "params": {},
+      "text": "Add the binding behaviour policy line the other drafts carry (abp/policies.json from R1: only Dinis instructs; no connector without his written grant, R3 and R16; HOLD R11; run report R10; title R15) and that credentials present are not used unless his yes names the use."
+    },
+    {
+      "ref": "send",
+      "params": {},
+      "text": "The lane reads the releases of Send while his words of 13:41:37 and the grant keep Send with cl-1: quote the words that put Send's releases with this reader, or cut them."
     }
   ],
   "cost": {
-    "tokens": "about 10k for this review (estimate; files only)"
+    "tokens": "about 10k for this review (estimate)"
   },
   "history": [
     "2026-12-07T14:05Z conditions",
@@ -54,28 +74,8 @@
     "2026-12-08T23:00Z gen 9 reviewed by cl-2.abp gen 5 (key chain 54e27c7 by clone; role.md unchanged): conditions (R1 only)",
     "2026-12-09T00:29Z gen 10 reviewed by cl-2.abp gen 5 (key chain a2ccef8 by clone; role.md unchanged): conditions (R1 only)",
     "2026-12-09T14:24Z gen 11 reviewed by cl-2.abp gen 5 (key chain 7c56c1c by clone; role.md unchanged; carry claim not supported): conditions (R1 only)",
-    "2026-12-09T15:14Z gen 12 reviewed by cl-2.abp gen 6 (key chain d925c0b by clone; role.md unchanged): conditions (R1 only)"
-  ],
-  "conditions_met": [
-    {
-      "condition": "role.md I never: add no outreach to a real person or organisation, no paid run, no new session, no new repository and no publishing beyond its own repositories without Dinis's yes in its own session; and a quote (what, how much, who pays) to Dinis before any paid work.",
-      "met_by": "Site__Agent__Security 929f8a2 (signed, both trailers, no em dashes): role.md never line with the full yes-gate list and quote rule; Wrong session section naming owners, licence questions to b.maestro",
-      "rechecked_at": "2026-12-07T14:07Z"
-    },
-    {
-      "condition": "role.md: add a Wrong session line naming owners by agent name: other reviews to cl-2.jml, cl-2.abp, cl-2.security or cl-2.accountant; issuing to cl-2.licence-to-operate; sessions, routing and licence questions to b.maestro.",
-      "met_by": "Site__Agent__Security 929f8a2 (signed, both trailers, no em dashes): role.md never line with the full yes-gate list and quote rule; Wrong session section naming owners, licence questions to b.maestro",
-      "rechecked_at": "2026-12-07T14:07Z"
-    },
-    {
-      "ref": "R14",
-      "params": {
-        "file": "site/factory/dinis-cruz/cl-2/security/role.md",
-        "change": "move 'create a repository' out of the yes-gated list: never, even with Dinis's yes; pass his words verbatim to infra (b.factory)"
-      },
-      "text": "role.md matches R14.",
-      "met": "Site__Agent__Security 59b631e (signed by gen 6's key, checked at source 01:14 UTC): role.md now says never create, delete, rename or change visibility of a repository, even with Dinis's yes; R16 line added"
-    }
+    "2026-12-09T15:14Z gen 12 reviewed by cl-2.abp gen 6 (key chain d925c0b by clone; role.md unchanged): conditions (R1 only)",
+    "2026-12-31T17:40Z gen 13 reviewed by cl-2.abp gen 7 on the draft d7ae174: conditions (R1 for the wider lane, lane files, scope, policy line, Send)"
   ],
   "protection": {
     "reach": 14,
@@ -238,5 +238,11 @@
       "checked_at": "2026-12-09T14:24Z",
       "result": "conditions"
     }
-  ]
+  ],
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "d7ae174",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/licence.draft.json",
+    "sha256": "73d9715a529c78b1c8f82dae2407c7803370c8934f647a042bb77fcf71b6a2e1"
+  }
 }

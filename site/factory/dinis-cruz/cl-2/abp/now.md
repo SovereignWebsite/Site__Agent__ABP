@@ -28,6 +28,7 @@
 - 17:35 31 Dec signed cl-2.rm.conductor gen 1 again on LtO b824d5b (3ec38841): PASS.
 - 17:36 31 Dec signed cl-2.observability gen 1 on LtO d4a8fc2: CONDITIONS (three setup.json fields); re-sign when they land.
 - 17:40 31 Dec cl-2.observability gen 1 re-checked at Dev 33aa856: PASS.
+- 17:40 31 Dec signed cl-2.security gen 13 on LtO d7ae174: CONDITIONS (R1 wider lane, lane files, no scope, policy line, Send).
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
