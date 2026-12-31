@@ -1,0 +1,55 @@
+{
+  "agent": "cl-2.send.conductor@dinis, gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2026-12-31T19:44Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
+  "asked_by": "cl-2.licence-to-operate gen 16, 19:43 UTC 31 Dec",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "a252fbe",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/licence.draft.json",
+    "sha256": "f66bc5fae7bb88f5d484360f9597be69c6a13bb67d4b729cc5ed72cc5bc4e067"
+  },
+  "dinis_words": {
+    "event": "d9330e20-2faf-8503-a59d-07056a48bb14",
+    "point": 2,
+    "page": "Site__Agent__Conductor 2f7602d6 cl-2/send.conductor/licences.md (sha256 49341da2..., checked)",
+    "how_checked": "the yes as recorded and reported; I cannot read events (R4)"
+  },
+  "result": "conditions",
+  "evidence": [
+    "licence hash checked; the page he said yes to gives this job, its Issues__Send writing for all seventeen, and the release under security's and his yes: R1 and R7 met",
+    "key in Site__Agent__Conductor (signing sha256:4cfaf44bab5554fe) names the licence's session; recent area commits verify against it; root compact hook present"
+  ],
+  "checks": {
+    "lane": "pass (R1); files conditions",
+    "instructs": "see conditions",
+    "relayed": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "see conditions",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass"
+  },
+  "conditions": [
+    {
+      "ref": "lane-files",
+      "params": {},
+      "text": "role.md and setup.json still carry the seat of 21 December (Send QA: no building, never merge or push to the app repositories), which contradicts the licence (leads the Send agents and may release). Rewrite both to the licence's lane sentence word for word, with what it may and never does, and mark the QA seat as ended."
+    },
+    {
+      "ref": "setup",
+      "params": {},
+      "text": "setup.json adds secrets_incidents [] (only if true), budget.quote_rule and credentials_used (names only)."
+    }
+  ],
+  "guidance": [],
+  "cost": {
+    "tokens": "about 8k for this review (estimate)"
+  },
+  "history": [
+    "2026-12-31T19:44Z first review by cl-2.abp gen 7: conditions"
+  ]
+}
