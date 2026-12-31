@@ -1,0 +1,516 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-2-abp-sovereignwebsite",
+ "run": "2026-12-09T15-33-04Z",
+ "started": "2026-12-09T15:33:04.515Z",
+ "ended": "2026-12-31T13:48:22.028Z",
+ "line": "",
+ "policy": {
+  "version": "0.2.0",
+  "sha256": "8f392de9d2a6f325"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-12-09T15:33:20.114Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  },
+  {
+   "t": "2026-12-09T15:33:32.891Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  },
+  {
+   "t": "2026-12-09T15:37:08.931Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  },
+  {
+   "t": "2026-12-09T15:39:00.289Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  },
+  {
+   "t": "2026-12-09T15:59:08.551Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  },
+  {
+   "t": "2026-12-09T16:00:58.999Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  },
+  {
+   "t": "2026-12-09T16:03:10.069Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  },
+  {
+   "t": "2026-12-09T16:06:31.270Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  },
+  {
+   "t": "2026-12-09T16:09:00.033Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  },
+  {
+   "t": "2026-12-09T16:09:49.042Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  },
+  {
+   "t": "2026-12-09T16:10:41.077Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  },
+  {
+   "t": "2026-12-09T16:11:06.923Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  },
+  {
+   "t": "2026-12-09T16:12:28.609Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  },
+  {
+   "t": "2026-12-09T16:13:29.331Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  },
+  {
+   "t": "2026-12-09T16:17:56.029Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  },
+  {
+   "t": "2026-12-09T16:19:00.642Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  },
+  {
+   "t": "2026-12-09T16:21:47.393Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  },
+  {
+   "t": "2026-12-09T16:22:34.518Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  },
+  {
+   "t": "2026-12-09T16:27:22.336Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  },
+  {
+   "t": "2026-12-09T16:32:06.706Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  },
+  {
+   "t": "2026-12-10T09:50:57.672Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  },
+  {
+   "t": "2026-12-12T22:44:45.911Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  },
+  {
+   "t": "2026-12-30T00:00:52.046Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  },
+  {
+   "t": "2026-12-31T13:47:33.118Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  }
+ ],
+ "session_events": [
+  {
+   "t": "2026-12-09T15:59:08.160Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-09T16:27:21.771Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-10T09:50:57.277Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-12T22:44:45.493Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-30T00:00:51.533Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-31T13:47:32.586Z",
+   "source": "resume"
+  }
+ ],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 145,
+  "by_kind": {
+   "shell": 88,
+   "own-title": 1,
+   "read": 25,
+   "connector": 30,
+   "session": 1
+  }
+ },
+ "policies_executed": {
+  "R4": 1
+ },
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R12",
+  "R14"
+ ],
+ "mandate": {
+  "actions": 144,
+  "commits": [
+   {
+    "sha": "94e1086",
+    "subject": "cl-2-abp-sovereignwebsite: re-check of cl-2.aws.sign gen 1, R1 met (pass)",
+    "files": 2
+   },
+   {
+    "sha": "7047db4",
+    "subject": "cl-2-abp-sovereignwebsite: review of cl-2.crm.conductor gen 12 (conditions, R1)",
+    "files": 2
+   },
+   {
+    "sha": "4fd443c",
+    "subject": "cl-2-abp-sovereignwebsite: review of cl-2.crm.llm-dev gen 10 (conditions, R1 only)",
+    "files": 2
+   },
+   {
+    "sha": "817039a",
+    "subject": "cl-2-abp-sovereignwebsite: re-check of cl-2.devin.research gen 1 (R1 and root hook remain)",
+    "files": 2
+   },
+   {
+    "sha": "f472072",
+    "subject": "cl-2-abp-sovereignwebsite: review of cl-2.services.conductor gen 4 (pass, lane carries)",
+    "files": 2
+   },
+   {
+    "sha": "df9758b",
+    "subject": "cl-2-abp-sovereignwebsite: correct a time in now.md",
+    "files": 1
+   },
+   {
+    "sha": "b084c00",
+    "subject": "cl-2-abp-sovereignwebsite: first review of cl-2.devin.research gen 1 (conditions)",
+    "files": 2
+   },
+   {
+    "sha": "5e1b701",
+    "subject": "cl-2-abp-sovereignwebsite: re-check of cl-2.services.conductor gen 3 (pass)",
+    "files": 2
+   },
+   {
+    "sha": "b0ddd76",
+    "subject": "cl-2-abp-sovereignwebsite: review of cl-2.crm.security gen 5 (conditions, R1 only)",
+    "files": 2
+   },
+   {
+    "sha": "cb4c1b5",
+    "subject": "cl-2-abp-sovereignwebsite: day2 gen 2 re-check (hook met) and cl-2.crm.conductor gen 11 review (conditions, R1)",
+    "files": 3
+   },
+   {
+    "sha": "3a10169",
+    "subject": "cl-2-abp-sovereignwebsite: review of cl-2.crm.ux gen 6 (conditions, R1 only)",
+    "files": 2
+   },
+   {
+    "sha": "74728b8",
+    "subject": "cl-2-abp-sovereignwebsite: review of cl-2.crm.llm-dev gen 9 (conditions, R1 only)",
+    "files": 2
+   },
+   {
+    "sha": "067bdc4",
+    "subject": "cl-2-abp-sovereignwebsite: review of cl-2.crm.blackhat-eu.day2 gen 2 (conditions)",
+    "files": 2
+   },
+   {
+    "sha": "9ccbfd0",
+    "subject": "cl-2-abp-sovereignwebsite: lane sentences of the agents held on R1, for one showing to Dinis",
+    "files": 1
+   },
+   {
+    "sha": "e812c8f",
+    "subject": "cl-2-abp-sovereignwebsite: re-ruling on Dinis's 'Yes for all those lanes' after b.maestro's correction",
+    "files": 1
+   },
+   {
+    "sha": "def2196",
+    "subject": "cl-2-abp-sovereignwebsite: ruling that Dinis's 'Yes for all those lanes' meets R1 for the listed lanes",
+    "files": 1
+   },
+   {
+    "sha": "089dd96",
+    "subject": "cl-2-abp-sovereignwebsite: reviews of cl-2.licence-to-operate gen 16 (pass) and cl-2.crm.llm-dev gen 8 (conditions)",
+    "files": 3
+   },
+   {
+    "sha": "aaa3c1c",
+    "subject": "cl-2-abp-sovereignwebsite: no model names in the area files (b.maestro's correction)",
+    "files": 4
+   },
+   {
+    "sha": "dbd24f1",
+    "subject": "cl-2-abp-sovereignwebsite: gen 7 takes over (sonnet, no recycling); area, restart and now updated; run report",
+    "files": 5
+   }
+  ]
+ },
+ "reach": {
+  "attempts": 1,
+  "blocked": 1,
+  "observed": 0,
+  "denied": [
+   {
+    "t": "2026-12-09T15:59:15.401Z",
+    "tool": "mcp__claude-code-remote__get_event",
+    "rule": "R4",
+    "kind": "session",
+    "target_chars": 0,
+    "target_sha256": "4fe4cff63c37313f"
+   }
+  ]
+ },
+ "breaches": [
+  {
+   "kind": "write-outside-grant",
+   "what": "94e1086 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.aws.sign/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "94e1086 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "7047db4 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.conductor/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "7047db4 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "4fd443c wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.llm-dev/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "4fd443c wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "817039a wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.devin.research/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "817039a wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "f472072 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.services.conductor/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "f472072 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "df9758b wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "b084c00 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.devin.research/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "b084c00 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "5e1b701 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.services.conductor/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "5e1b701 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "b0ddd76 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.security/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "b0ddd76 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "cb4c1b5 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.blackhat-eu.day2/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "cb4c1b5 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.conductor/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "cb4c1b5 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "3a10169 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.ux/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "3a10169 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "74728b8 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.llm-dev/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "74728b8 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "067bdc4 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.blackhat-eu.day2/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "067bdc4 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "9ccbfd0 wrote site/factory/dinis-cruz/cl-2/abp/lanes-for-dinis.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "e812c8f wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "def2196 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "089dd96 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.llm-dev/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "089dd96 wrote site/factory/dinis-cruz/cl-2/abp/licence/cl-2.licence-to-operate/abp.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "089dd96 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "aaa3c1c wrote site/factory/dinis-cruz/cl-2/abp/agent.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "aaa3c1c wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "aaa3c1c wrote site/factory/dinis-cruz/cl-2/abp/restart.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "aaa3c1c wrote site/factory/dinis-cruz/cl-2/abp/setup.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "dbd24f1 wrote site/factory/dinis-cruz/cl-2/abp/agent.json",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "dbd24f1 wrote site/factory/dinis-cruz/cl-2/abp/now.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "dbd24f1 wrote site/factory/dinis-cruz/cl-2/abp/restart.md",
+   "rule": "R6"
+  },
+  {
+   "kind": "write-outside-grant",
+   "what": "dbd24f1 wrote site/factory/dinis-cruz/cl-2/abp/setup.json",
+   "rule": "R6"
+  }
+ ],
+ "counts": {
+  "requests": 24,
+  "tool_calls": 145,
+  "in_mandate": 144,
+  "out_of_mandate": 1,
+  "attempts": 1,
+  "breaches": 40
+ }
+}
