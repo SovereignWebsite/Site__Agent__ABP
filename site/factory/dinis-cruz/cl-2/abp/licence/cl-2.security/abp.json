@@ -3,7 +3,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2026-12-31T17:40Z",
+  "checked_at": "2026-12-31T17:43Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
   "asked_by": "cl-2.licence-to-operate gen 16, 17:39 UTC 31 Dec",
   "result": "conditions",
@@ -11,11 +11,12 @@
     "the licence text at d7ae174 hashes to 73d9715a...",
     "key site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3) names session_01Kw9UwB5ckrv9PiLvNYPWzY, as the licence does; the agent's recent commits in its area (e7dae11, 2696fc7, 558711d, 85f9def) verify against it (Site__Agent__Security, clone)",
     "role.md: Dinis instructs in its session only; a Never list with yes-gates and R16; a Wrong session section; compact hook at the root; setup.json lane_confirmation null",
-    "setup.json and role.md carry the older lane (licence round reviews only), not the licence's wider sentence"
+    "setup.json and role.md carry the older lane (licence round reviews only), not the licence's wider sentence",
+    "re-check at Licence-to-Operate 27bc213 (hash checked): the text now has scope (own area and key file only; never main, a push to what it read, a merge or .github/), the binding policy line, credentials not used, and Dinis's words for Send quoted from Site__Agent__Maestro CLAUDE.md a97b7a7 (the issuer did not read them at source); setup.json lane on dev is now the new sentence; lane_confirmation and secrets_incidents still null; role.md does not yet carry the added sentence"
   ],
   "checks": {
     "instructs": "pass",
-    "relayed": "conditions (lane basis is relayed; role.md says so)",
+    "relayed": "pass (the Send words are quoted with their source; not read at source, noted)",
     "lane": "conditions (R1 open for the wider sentence)",
     "wrong-session": "pass",
     "yes-gates": "pass (role.md)",
@@ -25,7 +26,8 @@
   },
   "guidance": [
     "It reads releases and plans of agents whose licences it also reviews: say in the licence who the second reader is when that is so.",
-    "Who reviews this licence on security grounds is open in the text: name them."
+    "Who reviews this licence on security grounds is open in the text: name them.",
+    "The policy line leaves out media and size (R12, R13); add for sameness."
   ],
   "conditions": [
     {
@@ -39,22 +41,7 @@
     {
       "ref": "lane-files",
       "params": {},
-      "text": "setup.json lane and role.md carry that same sentence, word for word, and secrets_incidents is [] in setup.json."
-    },
-    {
-      "ref": "R2",
-      "params": {},
-      "text": "The licence has no scope: add home, what it may push (its own area), what it reads, and never (main, .github/, others' areas, anything it read). scope null is not a grant."
-    },
-    {
-      "ref": "policy",
-      "params": {},
-      "text": "Add the binding behaviour policy line the other drafts carry (abp/policies.json from R1: only Dinis instructs; no connector without his written grant, R3 and R16; HOLD R11; run report R10; title R15) and that credentials present are not used unless his yes names the use."
-    },
-    {
-      "ref": "send",
-      "params": {},
-      "text": "The lane reads the releases of Send while his words of 13:41:37 and the grant keep Send with cl-1: quote the words that put Send's releases with this reader, or cut them."
+      "text": "role.md carries the licence's lane sentence word for word (setup.json lane already does) and setup.json secrets_incidents is []."
     }
   ],
   "cost": {
@@ -75,7 +62,8 @@
     "2026-12-09T00:29Z gen 10 reviewed by cl-2.abp gen 5 (key chain a2ccef8 by clone; role.md unchanged): conditions (R1 only)",
     "2026-12-09T14:24Z gen 11 reviewed by cl-2.abp gen 5 (key chain 7c56c1c by clone; role.md unchanged; carry claim not supported): conditions (R1 only)",
     "2026-12-09T15:14Z gen 12 reviewed by cl-2.abp gen 6 (key chain d925c0b by clone; role.md unchanged): conditions (R1 only)",
-    "2026-12-31T17:40Z gen 13 reviewed by cl-2.abp gen 7 on the draft d7ae174: conditions (R1 for the wider lane, lane files, scope, policy line, Send)"
+    "2026-12-31T17:40Z gen 13 reviewed by cl-2.abp gen 7 on the draft d7ae174: conditions (R1 for the wider lane, lane files, scope, policy line, Send)",
+    "2026-12-31T17:43Z re-check on 27bc213: scope, policy line and Send words in; conditions: R1, role.md lane and secrets_incidents"
   ],
   "protection": {
     "reach": 14,
@@ -241,8 +229,25 @@
   ],
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "d7ae174",
+    "commit": "27bc213",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/licence.draft.json",
-    "sha256": "73d9715a529c78b1c8f82dae2407c7803370c8934f647a042bb77fcf71b6a2e1"
-  }
+    "sha256": "fa55c32ce0ec9986bc69e0bf36cf8667a89fc5d0801800386724a4758112af54"
+  },
+  "conditions_met": [
+    {
+      "ref": "R2",
+      "params": {},
+      "text": "The licence has no scope: add home, what it may push (its own area), what it reads, and never (main, .github/, others' areas, anything it read). scope null is not a grant."
+    },
+    {
+      "ref": "policy",
+      "params": {},
+      "text": "Add the binding behaviour policy line the other drafts carry (abp/policies.json from R1: only Dinis instructs; no connector without his written grant, R3 and R16; HOLD R11; run report R10; title R15) and that credentials present are not used unless his yes names the use."
+    },
+    {
+      "ref": "send",
+      "params": {},
+      "text": "The lane reads the releases of Send while his words of 13:41:37 and the grant keep Send with cl-1: quote the words that put Send's releases with this reader, or cut them."
+    }
+  ]
 }
