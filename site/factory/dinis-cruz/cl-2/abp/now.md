@@ -35,6 +35,7 @@
 - 17:45 31 Dec cl-2.infra gen 2 PASS on LtO 6c9057f; after issue compare its published files (role.md 996044f4, setup.json ac16ac74).
 - 17:48 31 Dec signed cl-2.rm.site, skills.conductor, observatory gen 1 on LtO 7194a2d: all CONDITIONS on their own files (skills also: no timed wake granted).
 - 17:50 31 Dec cl-2.observatory re-checked at 5f9fa83: PASS.
+- 17:51 31 Dec cl-2.rm.site re-checked at 2b48d8c: PASS. skills.conductor a420ad8: wake fixed, lane and secrets_incidents still to come.
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
