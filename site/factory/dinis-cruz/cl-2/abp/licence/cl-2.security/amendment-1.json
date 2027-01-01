@@ -3,28 +3,27 @@
   "amendment": 1,
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2027-01-01T11:39Z",
-  "asked_by": "cl-2.licence-to-operate, 11:39 UTC 1 Jan (new text; c991f6bf withdrawn)",
+  "checked_at": "2027-01-01T11:42Z",
+  "asked_by": "cl-2.licence-to-operate, 11:42 UTC 1 Jan (changed once, b9b977d)",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "8b9c0f1",
+    "commit": "b9b977d",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/amendment-1.draft.json",
-    "sha256": "b8b92060f5bdb276aba4396188f00fbd2ca621958cb454a57424989de189aba7"
+    "sha256": "c413d2709496cc319f4870d9bfed1d4797ebeede678520102a3d08cdd821c121"
   },
   "result": "pass",
   "evidence": [
     "text hash checked; it amends the issued licence b97a8d1e",
     "no new push, key, tool or yes for any agent; it is not issued without Dinis's yes and account C's yes to this text, and says no yes is claimed: S2 stands until then",
     "stronger than the withdrawn c991f6bf on the points I raised: the files read whole are fixed by rule and listed by machine, nobody may take from the set, the reader adds its own choice; the built-files comparison is in the machine check; api.send.sgit.ai is named",
-    "the reader checks a manifest against the commit; Dinis's yes stays separate and last; it ends at his word"
+    "the reader checks a manifest against the commit; Dinis's yes stays separate and last; it ends at his word",
+    "only changes from b8b92060: \"whichever comes first\" under (4); the public yes names parts with no second hand under (5); under (7) cl-2.maestro and account C's reader look again and the rule lapses if not renewed; the basis line cites account C 2e3c246. My three points are taken"
   ],
   "conditions": [],
-  "guidance": [
-    "Under (5), where no reader of a third account exists, parts made on the reader's account have no second hand: have the public yes name them, not only count them.",
-    "Under (7) name who looks again, or let the rule lapse if nobody does; under (4) say \"whichever comes first\"."
-  ],
+  "guidance": [],
   "history": [
     "2027-01-01T11:35Z cl-2.abp gen 7: pass on c991f6bf",
-    "2027-01-01T11:39Z c991f6bf withdrawn by the issuer; cl-2.abp gen 7: pass on b8b92060"
+    "2027-01-01T11:39Z c991f6bf withdrawn by the issuer; cl-2.abp gen 7: pass on b8b92060",
+    "2027-01-01T11:42Z cl-2.abp gen 7: pass on c413d270 (b8b92060 no longer counts)"
   ]
 }
