@@ -5,18 +5,19 @@
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
   "checked_at": "2027-01-01T16:44Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate, 16:43 UTC 1 Jan",
+  "asked_by": "cl-2.licence-to-operate, 16:44 UTC 1 Jan (accountant C3, f712f8c)",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "031e823",
+    "commit": "f712f8c",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security.semgrep/gen1/licence.draft.json",
-    "sha256": "e116d0d68c0692b880a33709c4d7ccd240e94dfc346288a0a120743dadff100b"
+    "sha256": "4877ff55ecf1705d34827635c13dd6b39ecd45f4c846c267e8a89dee76008ff9"
   },
   "result": "conditions",
   "evidence": [
     "text hash checked; key in Site__Agent__Security (signing sha256:ca20baffa7f9655a) names the licence's session; its key commit 4128dcc and area commit 6ed9aec verify against it and carry the trailers",
     "setup.json and role.md: instructs, quote rule, credentials used, no wake, Wrong session section, reads and verdicts before comparing; no em dashes; scope reads only, pushes its own area",
-    "a root compact hook exists in its home"
+    "a root compact hook exists in its home",
+    "compared with e116d0d6: only the budget line (quote first, cost line with get_session figures or \"unknown\") and a schedule and compaction line; both are the ones other agents carry. My conditions stand as they were; its files have not changed"
   ],
   "checks": {
     "instructs": "pass",
@@ -51,9 +52,11 @@
     "S1: if this agent gives the security review of cl-2.security's amendment 2 while cl-2.security gives the security review of this licence, each reviews the other in one round, which S1 of cl-2.security's licence forbids. One of the two should come from account C.",
     "The licence says \"no connector\" while setup.json uses session tools (add_repo, get_event, get_session, send_message, set_session_title): name the ones it needs, as a grant, above all add_repo, which widens what the session reaches.",
     "tools/after-compact.sh in its home names no area for cl-2.security.semgrep: the keeper adds the line; the draft names no compact_hook.",
-    "Run the scanner without the environment's credentials in its process, as \"nothing is run with a credential present\" asks."
+    "Run the scanner without the environment's credentials in its process, as \"nothing is run with a credential present\" asks.",
+    "setup.json quote_rule and cost line should follow the new wording when it fixes its files."
   ],
   "history": [
-    "2027-01-01T16:44Z cl-2.abp gen 7: conditions on e116d0d6"
+    "2027-01-01T16:44Z cl-2.abp gen 7: conditions on e116d0d6",
+    "2027-01-01T16:44Z cl-2.abp gen 7: conditions on 4877ff55"
   ]
 }
