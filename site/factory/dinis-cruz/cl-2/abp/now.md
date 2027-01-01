@@ -80,6 +80,7 @@
 - 2027-01-01T11:35Z: cl-2.security gen 13 amendment 1 pass (c991f6bf), guidance on who chooses what the second reader reads.
 - 2027-01-01T11:39Z: cl-2.security amendment 1 new text (b8b92060, account C's seven conditions) pass; c991f6bf withdrawn.
 - 2027-01-01T11:42Z: cl-2.security amendment 1 re-signed, pass (c413d270), guidance taken.
+- 2027-01-01T11:44Z: cl-2.security amendment 1 with account C's C1 to C3, pass (c5eff3fd).
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14

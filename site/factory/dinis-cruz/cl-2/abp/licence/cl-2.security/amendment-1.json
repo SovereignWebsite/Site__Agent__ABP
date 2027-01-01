@@ -3,13 +3,13 @@
   "amendment": 1,
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2027-01-01T11:42Z",
-  "asked_by": "cl-2.licence-to-operate, 11:42 UTC 1 Jan (changed once, b9b977d)",
+  "checked_at": "2027-01-01T11:44Z",
+  "asked_by": "cl-2.licence-to-operate, 11:44 UTC 1 Jan (account C's C1 to C3, G1 to G3, 240fa73)",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "b9b977d",
+    "commit": "240fa73",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/amendment-1.draft.json",
-    "sha256": "c413d2709496cc319f4870d9bfed1d4797ebeede678520102a3d08cdd821c121"
+    "sha256": "c5eff3fddfbc6558b38df659a5d22f4f6537344a78d62f419f7e667477194e3b"
   },
   "result": "pass",
   "evidence": [
@@ -17,13 +17,17 @@
     "no new push, key, tool or yes for any agent; it is not issued without Dinis's yes and account C's yes to this text, and says no yes is claimed: S2 stands until then",
     "stronger than the withdrawn c991f6bf on the points I raised: the files read whole are fixed by rule and listed by machine, nobody may take from the set, the reader adds its own choice; the built-files comparison is in the machine check; api.send.sgit.ai is named",
     "the reader checks a manifest against the commit; Dinis's yes stays separate and last; it ends at his word",
-    "only changes from b8b92060: \"whichever comes first\" under (4); the public yes names parts with no second hand under (5); under (7) cl-2.maestro and account C's reader look again and the rule lapses if not renewed; the basis line cites account C 2e3c246. My three points are taken"
+    "only changes from b8b92060: \"whichever comes first\" under (4); the public yes names parts with no second hand under (5); under (7) cl-2.maestro and account C's reader look again and the rule lapses if not renewed; the basis line cites account C 2e3c246. My three points are taken",
+    "compared with c413d270: every changed source file is now in the set unless a named kind leaves it out, deleted files, links, workflows, tools, secrets and skills always in; a partial reading does not move the start; no answer means the release does not go; the rule lapses 31 January or after ten releases unless Dinis renews it in writing. No new grant; stronger throughout. The script it cites (c92c96da) I did not run or read"
   ],
   "conditions": [],
-  "guidance": [],
+  "guidance": [
+    "tests/ is left out of the fixed set, and \"all tests green\" is one of the gates: a weakened test would pass unseen until a whole reading. Consider putting changed tests in the set, or have the manifest count assertions removed."
+  ],
   "history": [
     "2027-01-01T11:35Z cl-2.abp gen 7: pass on c991f6bf",
     "2027-01-01T11:39Z c991f6bf withdrawn by the issuer; cl-2.abp gen 7: pass on b8b92060",
-    "2027-01-01T11:42Z cl-2.abp gen 7: pass on c413d270 (b8b92060 no longer counts)"
+    "2027-01-01T11:42Z cl-2.abp gen 7: pass on c413d270 (b8b92060 no longer counts)",
+    "2027-01-01T11:44Z cl-2.abp gen 7: pass on c5eff3fd (c413d270 no longer counts)"
   ]
 }
