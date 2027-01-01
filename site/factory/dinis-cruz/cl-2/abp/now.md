@@ -86,6 +86,7 @@
 - 2027-01-01T16:44Z: cl-2.security.semgrep gen 1 draft (e116d0d6): conditions (R1 lane yes, lane word for word, secrets_incidents); sent to it and the issuer.
 - 2027-01-01T16:44Z: cl-2.security.semgrep draft changed (4877ff55): same conditions.
 - 2027-01-01T16:55Z: cl-2.security.semgrep files checked at Site__Agent__Security 73a8576 (signed by its key): lane word for word, secrets_incidents [], both met; open: R1. It reports runs of Send code with credentials in the environment before 16:53: recorded by it, incident ruling is security's. Sign on the next draft (issuer asked me to hold).
+- 2027-01-01T16:55Z: cl-2.security.semgrep draft 85482fc9: conditions, R1 only.
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14

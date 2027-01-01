@@ -3,26 +3,28 @@
   "session": "https://claude.ai/code/session_01Kw9UwFU2jyRSzEdEpPXf2J",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2027-01-01T16:44Z",
+  "checked_at": "2027-01-01T16:55Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate, 16:44 UTC 1 Jan (accountant C3, f712f8c)",
+  "asked_by": "cl-2.licence-to-operate, 16:55 UTC 1 Jan (session tools and compact_hook, 5ceebfe)",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "f712f8c",
+    "commit": "5ceebfe",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security.semgrep/gen1/licence.draft.json",
-    "sha256": "4877ff55ecf1705d34827635c13dd6b39ecd45f4c846c267e8a89dee76008ff9"
+    "sha256": "85482fc98307353fa3eadde14137da2a1bed47a40c882dae43ae90d04e4f7f38"
   },
   "result": "conditions",
   "evidence": [
     "text hash checked; key in Site__Agent__Security (signing sha256:ca20baffa7f9655a) names the licence's session; its key commit 4128dcc and area commit 6ed9aec verify against it and carry the trailers",
     "setup.json and role.md: instructs, quote rule, credentials used, no wake, Wrong session section, reads and verdicts before comparing; no em dashes; scope reads only, pushes its own area",
     "a root compact hook exists in its home",
-    "compared with e116d0d6: only the budget line (quote first, cost line with get_session figures or \"unknown\") and a schedule and compaction line; both are the ones other agents carry. My conditions stand as they were; its files have not changed"
+    "compared with e116d0d6: only the budget line (quote first, cost line with get_session figures or \"unknown\") and a schedule and compaction line; both are the ones other agents carry. My conditions stand as they were; its files have not changed",
+    "compared with 4877ff55: says its yes is not the second hand until a change of cl-2.security's S2 is issued; session tools named; its own index line added to its pushes; compact_hook named, not issued before the script has its line. 73a8576 (signed by its key) meets lane word for word and secrets_incidents []",
+    "it reports (setup.json runs_of_read_code) that before 16:53 UTC it ran Send v0.2.85's tests, build and scan with credentials in the environment; no value known to be printed or committed, so I do not require it under secrets_incidents; the ruling on an incident is security's"
   ],
   "checks": {
     "instructs": "pass",
     "relayed": "pass (start words quoted with event, which I cannot read)",
-    "lane": "conditions: R1 and files",
+    "lane": "conditions: R1 only; files met at Site__Agent__Security 73a8576",
     "wrong-session": "pass",
     "yes-gates": "pass",
     "language": "pass",
@@ -36,7 +38,17 @@
         "confirm": "lane"
       },
       "text": "Dinis says yes to the lane sentence by name (the draft says it is asked and not given). The issuer quotes the event."
-    },
+    }
+  ],
+  "guidance": [
+    "Drop list_sessions unless a use is named: a reader needs no list of the account's sessions, and with get_event it can reach the other reader's verdict, against its independence."
+  ],
+  "history": [
+    "2027-01-01T16:44Z cl-2.abp gen 7: conditions on e116d0d6",
+    "2027-01-01T16:44Z cl-2.abp gen 7: conditions on 4877ff55",
+    "2027-01-01T16:55Z cl-2.abp gen 7: conditions (R1 only) on 85482fc9"
+  ],
+  "conditions_met": [
     {
       "ref": "lane-files",
       "params": {},
@@ -47,16 +59,5 @@
       "params": {},
       "text": "setup.json adds secrets_incidents ([] only if true, else listed without values)."
     }
-  ],
-  "guidance": [
-    "S1: if this agent gives the security review of cl-2.security's amendment 2 while cl-2.security gives the security review of this licence, each reviews the other in one round, which S1 of cl-2.security's licence forbids. One of the two should come from account C.",
-    "The licence says \"no connector\" while setup.json uses session tools (add_repo, get_event, get_session, send_message, set_session_title): name the ones it needs, as a grant, above all add_repo, which widens what the session reaches.",
-    "tools/after-compact.sh in its home names no area for cl-2.security.semgrep: the keeper adds the line; the draft names no compact_hook.",
-    "Run the scanner without the environment's credentials in its process, as \"nothing is run with a credential present\" asks.",
-    "setup.json quote_rule and cost line should follow the new wording when it fixes its files."
-  ],
-  "history": [
-    "2027-01-01T16:44Z cl-2.abp gen 7: conditions on e116d0d6",
-    "2027-01-01T16:44Z cl-2.abp gen 7: conditions on 4877ff55"
   ]
 }
