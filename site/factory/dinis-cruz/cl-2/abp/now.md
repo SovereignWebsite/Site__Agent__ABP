@@ -90,6 +90,7 @@
 - 2027-01-01T16:57Z: cl-2.security amendment 2 (ec56ab6b) pass; cl-2.send.conductor amendment 2 (7e212af9) conditions: one wrong line ("from v0.2.85" must be v0.2.89).
 - 2027-01-01T16:58Z: cl-2.send.conductor amendment 2 pass (f27049ab), condition met.
 - 2027-01-01T16:59Z: cl-2.send.conductor amendment 2 narrowed, pass (4e9129e6).
+- 2027-01-01T18:17Z: cl-2.security.semgrep gen 1 licence text f756175d: pass (R1 met, d87fa384).
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14

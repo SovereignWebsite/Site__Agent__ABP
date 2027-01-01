@@ -3,50 +3,46 @@
   "session": "https://claude.ai/code/session_01Kw9UwFU2jyRSzEdEpPXf2J",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2027-01-01T16:55Z",
+  "checked_at": "2027-01-01T18:17Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate, 16:55 UTC 1 Jan (session tools and compact_hook, 5ceebfe)",
+  "asked_by": "cl-2.licence-to-operate, 18:16 UTC 1 Jan (final text, 4d47f8f)",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "5ceebfe",
+    "commit": "4d47f8f",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security.semgrep/gen1/licence.draft.json",
-    "sha256": "85482fc98307353fa3eadde14137da2a1bed47a40c882dae43ae90d04e4f7f38"
+    "sha256": "f756175d637c08ba7f5926bf97916d77e5b052d0f628ebc367f4ced720125520"
   },
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "text hash checked; key in Site__Agent__Security (signing sha256:ca20baffa7f9655a) names the licence's session; its key commit 4128dcc and area commit 6ed9aec verify against it and carry the trailers",
     "setup.json and role.md: instructs, quote rule, credentials used, no wake, Wrong session section, reads and verdicts before comparing; no em dashes; scope reads only, pushes its own area",
     "a root compact hook exists in its home",
     "compared with e116d0d6: only the budget line (quote first, cost line with get_session figures or \"unknown\") and a schedule and compaction line; both are the ones other agents carry. My conditions stand as they were; its files have not changed",
     "compared with 4877ff55: says its yes is not the second hand until a change of cl-2.security's S2 is issued; session tools named; its own index line added to its pushes; compact_hook named, not issued before the script has its line. 73a8576 (signed by its key) meets lane word for word and secrets_incidents []",
-    "it reports (setup.json runs_of_read_code) that before 16:53 UTC it ran Send v0.2.85's tests, build and scan with credentials in the environment; no value known to be printed or committed, so I do not require it under secrets_incidents; the ruling on an incident is security's"
+    "it reports (setup.json runs_of_read_code) that before 16:53 UTC it ran Send v0.2.85's tests, build and scan with credentials in the environment; no value known to be printed or committed, so I do not require it under secrets_incidents; the ruling on an incident is security's",
+    "compared with 85482fc9: status and r1 (his \"Yes, confirm both\", 18:15:10Z, event d87fa384), list_sessions out, hook note. The question and yes are quoted in Site__Agent__Maestro account-b/messages.md, which I read; that the sentence shown in b.maestro's 16:57 message is this lane is the issuer's reading; I cannot read events",
+    "secrets_incidents now has one entry, ruled by cl-2.security, with the remedy in force: present and answered"
   ],
   "checks": {
     "instructs": "pass",
     "relayed": "pass (start words quoted with event, which I cannot read)",
-    "lane": "conditions: R1 only; files met at Site__Agent__Security 73a8576",
+    "lane": "pass: R1 on the yes as recorded; lane word for word in setup.json and role.md",
     "wrong-session": "pass",
     "yes-gates": "pass",
     "language": "pass",
     "people": "pass",
     "facts": "pass"
   },
-  "conditions": [
-    {
-      "ref": "R1",
-      "params": {
-        "confirm": "lane"
-      },
-      "text": "Dinis says yes to the lane sentence by name (the draft says it is asked and not given). The issuer quotes the event."
-    }
-  ],
+  "conditions": [],
   "guidance": [
-    "Drop list_sessions unless a use is named: a reader needs no list of the account's sessions, and with get_event it can reach the other reader's verdict, against its independence."
+    "4febfcc (signed by its key) added its own line to tools/after-compact.sh: outside the pushes this licence covers (own area, key file, index line), and the hook is shared with the first reader. One line and harmless, but it should not edit tools/ again.",
+    "Its setup.json still lists list_sessions in session_tools: take it out to match the licence."
   ],
   "history": [
     "2027-01-01T16:44Z cl-2.abp gen 7: conditions on e116d0d6",
     "2027-01-01T16:44Z cl-2.abp gen 7: conditions on 4877ff55",
-    "2027-01-01T16:55Z cl-2.abp gen 7: conditions (R1 only) on 85482fc9"
+    "2027-01-01T16:55Z cl-2.abp gen 7: conditions (R1 only) on 85482fc9",
+    "2027-01-01T18:17Z cl-2.abp gen 7: pass on f756175d"
   ],
   "conditions_met": [
     {
@@ -58,6 +54,13 @@
       "ref": "setup",
       "params": {},
       "text": "setup.json adds secrets_incidents ([] only if true, else listed without values)."
+    },
+    {
+      "ref": "R1",
+      "params": {
+        "confirm": "lane"
+      },
+      "text": "Dinis says yes to the lane sentence by name (the draft says it is asked and not given). The issuer quotes the event."
     }
   ]
 }
