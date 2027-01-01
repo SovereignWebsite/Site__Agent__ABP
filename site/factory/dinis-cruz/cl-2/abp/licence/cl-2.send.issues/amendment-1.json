@@ -4,26 +4,26 @@
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
   "checked_at": "2027-01-01T10:39Z",
-  "asked_by": "cl-2.licence-to-operate gen 16, 10:38 UTC 1 Jan",
+  "asked_by": "cl-2.licence-to-operate gen 16, 10:39 UTC 1 Jan (narrowed, bb34e7f)",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "cd53fd7",
+    "commit": "bb34e7f",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.issues/gen1/amendment-1.draft.json",
-    "sha256": "b5223c3fed2d6928f6405a59d47f91376222ce352435178702076f5819696af9"
+    "sha256": "1b0f0e53185a503dbc0f3a3515b3571eeb7adcba62af8e29bfb99587de9fc021"
   },
   "result": "pass",
   "evidence": [
     "text hash checked; it amends the issued licence 1befa440 (hash checked)",
     "the question is on the programme manager's page (pass-2027-01-01.md): \"May an Admin page go live on green tests, with no yes each time?\"; his answer is quoted by the issuer as read at source (event fd2ec486); I cannot read events",
     "it was said in cl-2.send.conductor's session, and it passes here where cl-2.send.dev's did not: this answers a question about a standing rule for a site, not one release addressed to another agent",
-    "narrower than the question: pages that take a key, store or send data, load outside code or change who sees what still need security's yes; .github and money still need Dinis's; never main; ends on his no or anything red"
+    "narrower than the text passed before: security's yes to the exact commit and green tests stay for every new version; only Dinis's yes each time goes; the first publication of the site, .github and money still take his yes; never main; ends on his no or anything red"
   ],
   "conditions": [],
   "guidance": [
-    "Add a line saying which conditions it answers (anything that goes live, the admin release rule, yes in this session), as the conductor's amendment does.",
-    "The agent judges for itself which pages need security: if in doubt, ask security. Dropping the security reading for plain pages is for the security reviewer to rule on."
+    "Add a line saying which conditions it answers (anything that goes live, the admin release rule, yes in this session), for versions of the admin site only, as the conductor's amendment does."
   ],
   "history": [
-    "2027-01-01T10:39Z cl-2.abp gen 7: pass on b5223c3f"
+    "2027-01-01T10:39Z cl-2.abp gen 7: pass on b5223c3f",
+    "2027-01-01T10:39Z cl-2.abp gen 7: pass on 1b0f0e53"
   ]
 }
