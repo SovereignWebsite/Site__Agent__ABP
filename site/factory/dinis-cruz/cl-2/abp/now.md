@@ -83,6 +83,7 @@
 - 2027-01-01T11:44Z: cl-2.security amendment 1 with account C's C1 to C3, pass (c5eff3fd).
 - 2027-01-01T11:54Z: cl-2.security amendment 1, changed tests now read, pass (fc17c9b4).
 - 2027-01-01T16:43Z: cl-2.security amendment 2 (second hand may be on account B) pass (987a0a2e), with guidance, chiefly that semgrep should not review the text that gives it the role.
+- 2027-01-01T16:44Z: cl-2.security.semgrep gen 1 draft (e116d0d6): conditions (R1 lane yes, lane word for word, secrets_incidents); sent to it and the issuer.
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14

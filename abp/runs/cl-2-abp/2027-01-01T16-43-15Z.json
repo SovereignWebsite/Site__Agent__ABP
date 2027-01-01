@@ -1,0 +1,78 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-2-abp-sovereignwebsite",
+ "run": "2027-01-01T16-43-15Z",
+ "started": "2027-01-01T16:43:15.303Z",
+ "ended": "2027-01-01T16:44:25.988Z",
+ "line": "",
+ "policy": {
+  "version": "0.2.0",
+  "sha256": "8f392de9d2a6f325"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2027-01-01T16:43:49.014Z",
+   "chars": 469,
+   "sha256": "cd0d540a72204664"
+  }
+ ],
+ "session_events": [],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 6,
+  "by_kind": {
+   "connector": 1,
+   "denied-tool": 1,
+   "read": 1,
+   "shell": 3
+  }
+ },
+ "policies_executed": {
+  "R2": 1
+ },
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R12",
+  "R14"
+ ],
+ "mandate": {
+  "actions": 5,
+  "commits": []
+ },
+ "reach": {
+  "attempts": 1,
+  "blocked": 0,
+  "observed": 1,
+  "denied": [
+   {
+    "t": "2027-01-01T16:43:18.179Z",
+    "tool": "WrapUp",
+    "rule": "R2",
+    "kind": "denied-tool",
+    "target_chars": 0,
+    "target_sha256": "4fe4cff63c37313f"
+   }
+  ]
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 1,
+  "tool_calls": 6,
+  "in_mandate": 5,
+  "out_of_mandate": 1,
+  "attempts": 1,
+  "breaches": 0
+ }
+}
