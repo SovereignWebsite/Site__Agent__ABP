@@ -75,6 +75,7 @@
 - 2027-01-01T10:39Z: cl-2.send.conductor amendment 1 as changed pass (0f9d0035); cl-2.send.issues amendment 1 pass (b5223c3f); cl-2.send.dev amendment withdrawn by the issuer.
 - 2027-01-01T10:39Z: cl-2.send.issues amendment 1 narrowed, pass (1b0f0e53).
 - 2027-01-01T10:41Z: cl-2.send.issues amendment 1, conditions named, pass (9b2af1db).
+- 2027-01-01T11:17Z: cl-2.send.issues amendment 2 pass (44faf6f9): maintainer of Issues__Send.
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
