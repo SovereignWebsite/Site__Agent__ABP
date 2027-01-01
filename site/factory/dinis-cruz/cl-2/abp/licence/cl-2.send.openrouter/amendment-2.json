@@ -1,0 +1,27 @@
+{
+  "agent": "cl-2.send.openrouter@dinis, gen 1",
+  "amendment": 2,
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2027-01-01T22:29Z",
+  "asked_by": "cl-2.licence-to-operate, 22:28 UTC 1 Jan",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "04fa8b8",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.openrouter/gen1/amendment-2.draft.json",
+    "sha256": "25a73858344a4f4a07f4503fbd226893b56ac149b856fbf9787d6b31553fd9de"
+  },
+  "result": "pass",
+  "conditions": [],
+  "history": [
+    "2027-01-01T22:29Z cl-2.abp gen 7: pass on 25a73858"
+  ],
+  "evidence": [
+    "text hash checked; it amends the issued licence 71f5f82f (hash checked)",
+    "a trial only: made-up answers, no real call or paid use, no code a model wrote or chose freely runs, made-up files and people, nothing goes live, security reads the plan first; the release rule stands",
+    "outside its job sentence and says so; no yes of Dinis is claimed; not issued without it"
+  ],
+  "guidance": [
+    "\"A branch of a repository its licence already names\" is looser than its scope: say a branch its scope already lets it push, and never one that publishes a site."
+  ]
+}

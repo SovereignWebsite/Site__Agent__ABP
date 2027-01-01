@@ -1,0 +1,27 @@
+{
+  "agent": "cl-2.send.conductor@dinis, gen 1",
+  "amendment": 3,
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2027-01-01T22:29Z",
+  "asked_by": "cl-2.licence-to-operate, 22:28 UTC 1 Jan",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "04fa8b8",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/amendment-3.draft.json",
+    "sha256": "9812689e7367c822f458bc92092e9c987b81a0b562685719d9518f1e876800dd"
+  },
+  "result": "pass",
+  "conditions": [],
+  "history": [
+    "2027-01-01T22:29Z cl-2.abp gen 7: pass on 9812689e"
+  ],
+  "evidence": [
+    "text hash checked; it amends the issued licence 9d8f11e4 (hash checked)",
+    "it loosens one thing only: a model name as a sourced fact about what was made or what a product offers; never the model our agents run on, never in a commit trailer (which matches his words on plain \"Claude\", e0ba932a, in Maestro CLAUDE.md), never the model he keeps sessions off",
+    "no yes of Dinis is claimed; not issued without it"
+  ],
+  "guidance": [
+    "A fact about an example that one of our agents made must not give away the model it runs on: the \"still never\" sentence wins."
+  ]
+}

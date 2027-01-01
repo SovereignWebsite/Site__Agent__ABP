@@ -1,0 +1,27 @@
+{
+  "agent": "cl-2.send.openrouter@dinis, gen 1",
+  "amendment": 1,
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2027-01-01T22:29Z",
+  "asked_by": "cl-2.licence-to-operate, 22:28 UTC 1 Jan",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "04fa8b8",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.openrouter/gen1/amendment-1.draft.json",
+    "sha256": "ca2e6fa31672ff6368455600dcbd4cabeacb1c2a1e1e035e09a808746c0be2fb"
+  },
+  "result": "pass",
+  "conditions": [],
+  "history": [
+    "2027-01-01T22:29Z cl-2.abp gen 7: pass on ca2e6fa3"
+  ],
+  "evidence": [
+    "text hash checked; it amends the issued licence 71f5f82f (hash checked)",
+    "it loosens one thing only: a model name as a sourced fact about what was made or what a product offers; never the model our agents run on, never in a commit trailer (which matches his words on plain \"Claude\", e0ba932a, in Maestro CLAUDE.md), never the model he keeps sessions off",
+    "no yes of Dinis is claimed; not issued without it"
+  ],
+  "guidance": [
+    "This licence has no sentence \"No names of AI models in files\": its own narrower one already lets an offered or compared model be named. Quote its own words, so the source rule is not read as narrowing it by accident."
+  ]
+}
