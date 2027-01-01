@@ -1,0 +1,30 @@
+{
+  "agent": "cl-2.security@dinis, gen 13",
+  "amendment": 1,
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2027-01-01T11:35Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 11:35 UTC 1 Jan",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "f775648",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/amendment-1.draft.json",
+    "sha256": "c991f6bfe040c94d7053f9f681aa7af659f0199ad45826806c0db452418de131"
+  },
+  "result": "pass",
+  "evidence": [
+    "text hash checked; it amends the issued licence b97a8d1e (hash checked)",
+    "no new grant: no push, key, tool or yes is added for any agent; it changes only what the second reader of a Send release must read",
+    "it is not in force without account C's written word (the reader covers everything until the licence records it); no word of Dinis is claimed and his yes per release stays separate and last",
+    "an author is no second hand for its own lines; on doubt the whole release is read; changes count from the last commit that had a second hand"
+  ],
+  "conditions": [],
+  "guidance": [
+    "For account C's security reviewer: under (ii) the first hand chooses which files the second reader reads. Asking the reader to state in its yes that it went through the full list and agrees the choice would keep the second hand independent.",
+    "The statement that built files come out the same from the source is the first hand's: visitors run the built files, so put that comparison in the recorded machine check.",
+    "Say whether \"the Send site\" takes in api.send.sgit.ai."
+  ],
+  "history": [
+    "2027-01-01T11:35Z cl-2.abp gen 7: pass on c991f6bf"
+  ]
+}
