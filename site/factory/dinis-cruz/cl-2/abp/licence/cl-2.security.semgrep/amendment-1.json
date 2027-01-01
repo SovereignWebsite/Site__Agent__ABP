@@ -1,0 +1,27 @@
+{
+  "agent": "cl-2.security.semgrep@dinis, gen 1",
+  "amendment": 1,
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2027-01-01T18:39Z",
+  "asked_by": "cl-2.licence-to-operate, 18:39 UTC 1 Jan",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "b4b9122",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security.semgrep/gen1/amendment-1.draft.json",
+    "sha256": "87999b50f3a0c6c224ce253907ffc87534dd90689e4f598c6bacf4ef15f2b256"
+  },
+  "result": "pass",
+  "evidence": [
+    "text hash checked; it amends the issued licence 811ca748 (hash checked)",
+    "it only narrows what a yes may rest on: no push, key, tool or yes is added; the run is local, made-up keys and data, no credential in the environment, never a live service; without it the answer is \"not yet\"",
+    "no yes of Dinis is claimed; it is not issued without it"
+  ],
+  "conditions": [],
+  "guidance": [
+    "What counts as a change to how keys are kept, moved or deleted is the reader's judgement: on doubt, run it. Code is read before it is run, as the licence already says."
+  ],
+  "history": [
+    "2027-01-01T18:39Z cl-2.abp gen 7: pass on 87999b50"
+  ]
+}

@@ -91,6 +91,7 @@
 - 2027-01-01T16:58Z: cl-2.send.conductor amendment 2 pass (f27049ab), condition met.
 - 2027-01-01T16:59Z: cl-2.send.conductor amendment 2 narrowed, pass (4e9129e6).
 - 2027-01-01T18:17Z: cl-2.security.semgrep gen 1 licence text f756175d: pass (R1 met, d87fa384).
+- 2027-01-01T18:39Z: run-the-key-paths amendments for cl-2.security (3, d13ee9f8) and cl-2.security.semgrep (1, 87999b50): both pass.
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
