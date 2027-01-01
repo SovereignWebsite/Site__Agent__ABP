@@ -3,14 +3,14 @@
   "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2026-12-31T20:00Z",
+  "checked_at": "2027-01-01T00:01Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate gen 16, 19:43 UTC 31 Dec",
+  "asked_by": "cl-2.licence-to-operate gen 16, 00:01 UTC 1 Jan",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "bdbec42",
+    "commit": "b250274",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/licence.draft.json",
-    "sha256": "cfb7158854d243c5f5f4b3268c8d44c7c4a6e4898322fee65a1c42f900eace79"
+    "sha256": "3f14c5f928e81cd984cf21225aee912845a82a4aea50c4618191bd667c387a7f"
   },
   "dinis_words": {
     "event": "d9330e20-2faf-8503-a59d-07056a48bb14",
@@ -25,7 +25,8 @@
     "re-check at Site__Agent__Conductor 802daa5f and 84082f0d (both verify against the agent's key): lane word for word, QA seat marked ended, instructs, secrets_incidents [], quote_rule, credentials_used; licence text on dev still hashes to f66bc5fa...; the files now also show an hourly router wake (faster until 3 January, then every two hours) and three public vaults it writes with the account's access token, neither named in the licence",
     "re-check on d748ea4 (hash checked): the scope now names three public vaults with Dinis's words of 16 December; the wake is now in the text: every two hours on his words of 23 December in this agent's session (dfc49e3a), hourly in quiet periods on his words of 30 December (d3117947), with the agent's cost figures, put to him on 31 December and not answered",
     "re-check on 009d91a (hash checked): the hourly pace is struck and stated as stopped under this licence unless Dinis gives a yes naming it; two-hourly stands on dfc49e3a; cost figures stated, unanswered",
-    "re-signed on the new text: only the line on model names changed (trailers left open with Dinis, no condition meanwhile)"
+    "re-signed on the new text: only the line on model names changed (trailers left open with Dinis, no condition meanwhile)",
+    "re-signed on 3f14c5f9 (hash checked, compared with cfb71588): only the release rule line: cl-2.send.conductor now says whose turn it is; it matches Dinis's words of 31 Dec 23:55:22Z (event dabfbc66) as quoted in Site__Agent__Maestro CLAUDE.md, which I read; I cannot read events. Security's reading, green tests, his yes per version, one at a time and never main are unchanged"
   ],
   "checks": {
     "lane": "pass (R1); files conditions",
@@ -50,7 +51,8 @@
     "2026-12-31T19:50Z re-check at 802daa5f: files met; conditions: the router wake and the vault writes are outside the licence",
     "2026-12-31T19:51Z re-checked on 208e7fba: vaults met; conditions: the hourly pace",
     "2026-12-31T19:52Z re-signed on e6419580: pass",
-    "2026-12-31T20:00Z re-signed on cfb71588: pass stands"
+    "2026-12-31T20:00Z re-signed on cfb71588: pass stands",
+    "2027-01-01T00:01Z cl-2.abp gen 7: pass stands on 3f14c5f9"
   ],
   "conditions_met": [
     {
