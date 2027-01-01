@@ -3,32 +3,35 @@
   "amendment": 2,
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2027-01-01T16:57Z",
-  "asked_by": "cl-2.licence-to-operate, 16:57 UTC 1 Jan",
+  "checked_at": "2027-01-01T16:58Z",
+  "asked_by": "cl-2.licence-to-operate, 16:58 UTC 1 Jan (v0.2.89, c602cae)",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "67e82f7",
+    "commit": "c602cae",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/amendment-2.draft.json",
-    "sha256": "7e212af98aa9dcb31dc4e0f7523544252e38176bc0056c525f888322c8b6cc28"
+    "sha256": "f27049abc3bf940229a5dee75fcb729419abe67227082786fb8bd762d161cca3"
   },
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "text hash checked; it amends the issued licence 9d8f11e4",
     "his words are recorded in the agent's team.md as the text quotes them (16:55:08Z, event 7db2ade4), after a plan of v0.2.86 to v0.2.88 that matches the three descriptions; said in this agent's own session; I cannot read events",
-    "bounds: once per version, exact last commit, security, second hand, QA, green tests, no .github or money, one at a time and looked at live, ends on his no, on anything red, or 8 January"
+    "bounds: once per version, exact last commit, security, second hand, QA, green tests, no .github or money, one at a time and looked at live, ends on his no, on anything red, or 8 January",
+    "only change from 7e212af9: \"from v0.2.89\"; my condition is met"
   ],
-  "conditions": [
-    {
-      "ref": "text",
-      "params": {},
-      "text": "\"not_changed\" says the release rule stands as before \"from v0.2.85\", which contradicts the yes ahead for v0.2.86 to v0.2.88 (copied from amendment 1). It must say from v0.2.89."
-    }
-  ],
+  "conditions": [],
   "guidance": [
     "The bound \"what Dinis was told\" rests on a table said in the session: put that table in the agent's area so that the readers can check each version against it.",
     "For v0.2.88, the security reader's three conditions on the stopped key (team.md, 16:20) still hold; naming them would keep them with the yes."
   ],
   "history": [
-    "2027-01-01T16:57Z cl-2.abp gen 7: conditions on 7e212af9"
+    "2027-01-01T16:57Z cl-2.abp gen 7: conditions on 7e212af9",
+    "2027-01-01T16:58Z cl-2.abp gen 7: pass on f27049ab"
+  ],
+  "conditions_met": [
+    {
+      "ref": "text",
+      "params": {},
+      "text": "\"not_changed\" says the release rule stands as before \"from v0.2.85\", which contradicts the yes ahead for v0.2.86 to v0.2.88 (copied from amendment 1). It must say from v0.2.89."
+    }
   ]
 }
