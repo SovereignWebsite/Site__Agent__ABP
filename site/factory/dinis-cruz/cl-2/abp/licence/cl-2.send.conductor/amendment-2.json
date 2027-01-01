@@ -3,29 +3,30 @@
   "amendment": 2,
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2027-01-01T16:58Z",
-  "asked_by": "cl-2.licence-to-operate, 16:58 UTC 1 Jan (v0.2.89, c602cae)",
+  "checked_at": "2027-01-01T16:59Z",
+  "asked_by": "cl-2.licence-to-operate, 16:59 UTC 1 Jan (stopped key out, 27ab582)",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "c602cae",
+    "commit": "27ab582",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/amendment-2.draft.json",
-    "sha256": "f27049abc3bf940229a5dee75fcb729419abe67227082786fb8bd762d161cca3"
+    "sha256": "4e9129e66e2d9943fd7cba2432c5044b7b5db38bf72eb3a1a20a096b03630a9e"
   },
   "result": "pass",
   "evidence": [
     "text hash checked; it amends the issued licence 9d8f11e4",
     "his words are recorded in the agent's team.md as the text quotes them (16:55:08Z, event 7db2ade4), after a plan of v0.2.86 to v0.2.88 that matches the three descriptions; said in this agent's own session; I cannot read events",
     "bounds: once per version, exact last commit, security, second hand, QA, green tests, no .github or money, one at a time and looked at live, ends on his no, on anything red, or 8 January",
-    "only change from 7e212af9: \"from v0.2.89\"; my condition is met"
+    "only change from 7e212af9: \"from v0.2.89\"; my condition is met",
+    "compared with f27049ab by reading the whole text: the stopped key is taken out, as the table he was shown does not name it, and a security yes withdrawn before the push stops the version. Both narrow the yes"
   ],
   "conditions": [],
   "guidance": [
-    "The bound \"what Dinis was told\" rests on a table said in the session: put that table in the agent's area so that the readers can check each version against it.",
-    "For v0.2.88, the security reader's three conditions on the stopped key (team.md, 16:20) still hold; naming them would keep them with the yes."
+    "The bound \"what Dinis was told\" rests on a table said in the session: put that table in the agent's area so that the readers can check each version against it."
   ],
   "history": [
     "2027-01-01T16:57Z cl-2.abp gen 7: conditions on 7e212af9",
-    "2027-01-01T16:58Z cl-2.abp gen 7: pass on f27049ab"
+    "2027-01-01T16:58Z cl-2.abp gen 7: pass on f27049ab",
+    "2027-01-01T16:59Z cl-2.abp gen 7: pass on 4e9129e6"
   ],
   "conditions_met": [
     {
