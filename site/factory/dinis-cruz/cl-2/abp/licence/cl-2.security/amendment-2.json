@@ -1,0 +1,31 @@
+{
+  "agent": "cl-2.security@dinis, gen 13",
+  "amendment": 2,
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2027-01-01T16:43Z",
+  "asked_by": "cl-2.licence-to-operate, 16:42 UTC 1 Jan",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "eaeee3b",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/amendment-2.draft.json",
+    "sha256": "987a0a2ea6f4262c6f57f4bfdb5d21f3f8f574f9044c04991ef03c90128e7b86"
+  },
+  "result": "pass",
+  "evidence": [
+    "text hash checked; it amends the issued licence b97a8d1e, after amendment 1",
+    "no push, key or tool is added; it is not issued without Dinis's yes naming this text, and says his two messages (events not read by me) are not that yes",
+    "it lowers independence and says so: both hands may then be on one account, under one maestro, with the same kind of model. The second hand still needs its own session, key and licence, made nothing it reads, and signs before seeing cl-2.security's verdict",
+    "it reaches all of S2 (riskmandate.ai, Site__Skills, the public vault and the Send site), not the Send site only"
+  ],
+  "conditions": [],
+  "guidance": [
+    "Put to Dinis plainly: the status line lets cl-2.security.semgrep give the security review of the very text that makes it the second hand. cl-2.security was not allowed to read the change that gave its own key a power. Account C's signature avoids this; if he allows the other, his yes should say so in those words.",
+    "Say that a \"no\" or \"not yet\" from one second reader stands: the releaser does not go to another reader for the same commit.",
+    "Say what amendment 1 (5) means with a reader on account B: nearly every part is then made on the reader's account, so say whether those parts count as having a second hand.",
+    "Say in the question to him that this covers riskmandate.ai, Site__Skills and the public vault as well as Send."
+  ],
+  "history": [
+    "2027-01-01T16:43Z cl-2.abp gen 7: pass on 987a0a2e"
+  ]
+}
