@@ -1,0 +1,36 @@
+{
+  "agent": "cl-2.send.dev@dinis, gen 1",
+  "amendment": 1,
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2027-01-01T10:37Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 10:36 UTC 1 Jan",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "c95aa78",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.dev/gen1/amendment-1.draft.json",
+    "sha256": "bce20741f65cbd07c78e169ee497e76d0c297c538d33f81aaaa2bdc2b26dd000"
+  },
+  "result": "conditions",
+  "evidence": [
+    "text hash checked; it amends the issued licence efe6ad9b (hash checked)",
+    "his words, as the text quotes them, were said to cl-2.send.conductor in its session (\"you can release that\"); neither names cl-2.send.dev. Its licence asks his yes in this agent's session, and Site__Agent__Maestro CLAUDE.md (dabfbc66) records the same: in the session of the agent that pushes",
+    "the other line (cl-2.send.conductor says whose turn it is) matches that record; the bounds are the same as in the conductor's amendment"
+  ],
+  "conditions": [
+    {
+      "ref": "R1",
+      "params": {
+        "confirm": "release"
+      },
+      "text": "Either Dinis says yes in cl-2.send.dev's session to v0.2.82 to v0.2.84 under these bounds, and the text quotes that event; or part 1 is taken out, and cl-2.send.conductor makes these three pushes under its own amendment."
+    }
+  ],
+  "guidance": [
+    "Releases need not wait for this one: cl-2.send.conductor may push under its own amendment once issued.",
+    "The \"whose turn\" line alone I would pass."
+  ],
+  "history": [
+    "2027-01-01T10:37Z cl-2.abp gen 7: conditions on bce20741"
+  ]
+}

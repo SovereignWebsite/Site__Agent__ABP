@@ -71,6 +71,7 @@
 - 2026-12-31T22:34Z: cl-2.send.feedback amendment 1 re-signed, pass (efcc0830, the two vaults named).
 - 2026-12-31T23:46Z: cl-2.send.crm amendment 1 pass (eae2cbcf): one new vault on the 16 Dec standing yes.
 - 2027-01-01T00:01Z: cl-2.send.conductor draft re-signed, pass (3f14c5f9): it now says whose turn a Send release is.
+- 2027-01-01T10:37Z: release-ahead amendments for v0.2.82 to 84: cl-2.send.conductor pass (6d95da8a); cl-2.send.dev conditions (bce20741, R1: his words were said to the conductor).
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
