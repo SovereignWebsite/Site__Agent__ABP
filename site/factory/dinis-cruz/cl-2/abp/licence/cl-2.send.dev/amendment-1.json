@@ -11,7 +11,7 @@
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.dev/gen1/amendment-1.draft.json",
     "sha256": "bce20741f65cbd07c78e169ee497e76d0c297c538d33f81aaaa2bdc2b26dd000"
   },
-  "result": "conditions",
+  "result": "withdrawn",
   "evidence": [
     "text hash checked; it amends the issued licence efe6ad9b (hash checked)",
     "his words, as the text quotes them, were said to cl-2.send.conductor in its session (\"you can release that\"); neither names cl-2.send.dev. Its licence asks his yes in this agent's session, and Site__Agent__Maestro CLAUDE.md (dabfbc66) records the same: in the session of the agent that pushes",
@@ -31,6 +31,7 @@
     "The \"whose turn\" line alone I would pass."
   ],
   "history": [
-    "2027-01-01T10:37Z cl-2.abp gen 7: conditions on bce20741"
+    "2027-01-01T10:37Z cl-2.abp gen 7: conditions on bce20741",
+    "2027-01-01T10:39Z the issuer dropped the draft (cd53fd7); nothing further"
   ]
 }

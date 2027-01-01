@@ -3,28 +3,30 @@
   "amendment": 1,
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2027-01-01T10:37Z",
-  "asked_by": "cl-2.licence-to-operate gen 16, 10:36 UTC 1 Jan",
+  "checked_at": "2027-01-01T10:39Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 10:38 UTC 1 Jan",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "c95aa78",
+    "commit": "cd53fd7",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/amendment-1.draft.json",
-    "sha256": "6d95da8ade6cd0c270397d28faa41809b0edc2f53cfcc5c8562b45c67e85f66e"
+    "sha256": "0f9d00359643e450022427efe579764629da09d0f22ecd1109c5fd5488cb66f1"
   },
   "result": "pass",
   "evidence": [
     "text hash checked; it amends the issued licence 9d8f11e4 (hash checked)",
     "the yes is ahead of time for v0.2.82 to v0.2.84 only, on words said in this agent's own session (a4914d3f, fd2ec486, as quoted in the text; I cannot read events)",
     "reading of \"you can release that to 84\": at 10:32 its team.md (a95ce75) shows it waiting for his yes to v0.2.81, so \"to 84\" reads as up to 84; 82 and 83 are inside it, and 84 cannot go live before them. That is my reading, and the text says openly the two numbers are not said one by one",
-    "the bounds narrow the yes: once per version, exact last commit, security, second hand, QA and green tests, drafts as of 10:35Z, no new piece, .github or money, one at a time and looked at live, ends on his no, on anything red, or 8 Jan 10:35Z"
+    "the bounds narrow the yes: once per version, exact last commit, security, second hand, QA and green tests, drafts as of 10:35Z, no new piece, .github or money, one at a time and looked at live, ends on his no, on anything red, or 8 Jan 10:35Z",
+    "changed text compared: the drafts are now named by commit (not checked by me), and it says which three places asking his yes it answers, for these versions only; the conductor pushes, cl-2.send.dev prepares",
+    "the reading of \"to 84\" is now supported: the conductor's team.md (f249786) records the same message answering part c of the programme manager's pass, with \"yes, 281 can go live\" and \"you can release that to 84\""
   ],
   "conditions": [],
   "guidance": [
-    "Before pushing v0.2.82, say back to Dinis in one line that \"to 84\" is taken as v0.2.82, 83 and 84 under these bounds.",
-    "v0.2.81 and its .github change are not in this amendment: it needs the yes the licence already asks for.",
-    "\"The readers' repairs\" is the loosest word: a repair that changes what a visitor sees or where data goes goes back to him."
+    "\"The readers' repairs\" is the loosest word: a repair that changes what a visitor sees or where data goes goes back to him.",
+    "Its scope holds the Send site's dev, not the API's: a version that needs an API push cannot be made under this."
   ],
   "history": [
-    "2027-01-01T10:37Z cl-2.abp gen 7: pass on 6d95da8a"
+    "2027-01-01T10:37Z cl-2.abp gen 7: pass on 6d95da8a",
+    "2027-01-01T10:39Z cl-2.abp gen 7: pass on 0f9d0035"
   ]
 }
