@@ -3,20 +3,21 @@
   "session": "https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2027-01-02T00:19Z",
+  "checked_at": "2027-01-02T00:20Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate, 00:19 UTC 2 Jan",
+  "asked_by": "cl-2.licence-to-operate, 00:19 UTC 2 Jan (37d8932)",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "a31fe1e",
+    "commit": "37d8932",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.crm.conductor/gen12/licence.draft.json",
-    "sha256": "fc58d728f9ba5248769a10c50f3bf4f13c303cd2dfc9835f3b5ba3035f78ccad"
+    "sha256": "9bacd57f01da27f0002080ca7da3e16377fb5718cd7ac752ea393c5e7a904141"
   },
   "result": "conditions",
   "evidence": [
     "text hash checked; key in Site__Agent__Conductor (signing sha256:5c8dedb3cf4f3b93) names the licence's session; 273b6c36 verifies against it and carries the trailers",
     "setup.json lane and role.md carry the lane sentence word for word; instructs is this session only; quote rule, secrets_incidents [], Wrong session section, no em dashes; no schedule; Gmail, Drive and other connectors and the AWS and gcloud credentials named as not used",
-    "the draft: nothing goes live, no mailbox opened or mail sent, builders only as Dinis approves by name"
+    "the draft: nothing goes live, no mailbox opened or mail sent, builders only as Dinis approves by name",
+    "compared with a31fe1e: a yes-by-name line, no connector, the session tools named, code not read runs with no credential, the router wake, compact_hook; the lane sentence and scope are unchanged, and its files have not changed, so the three conditions stand"
   ],
   "checks": {
     "instructs": "pass",
@@ -53,8 +54,7 @@
   ],
   "guidance": [
     "Its children list has sessions that are not CRM builders (LLM, ChatGPT reviewers, a pacer, iOS, QA, Black Hat): say in the draft which are kept, by name, since \"CRM builders\" does not cover them all.",
-    "role.md says a successor of a child is not a new session: the draft gives every new agent a licence round; say that too.",
-    "Name the session tools (create_session, archive_session, send_message) and the compact_hook in the draft; the Wrong session line still links b.maestro gen 12."
+    "role.md says a successor of a child is not a new session: the draft gives every new agent a licence round; say that too."
   ],
   "history": [
     "2026-12-07T14:03Z conditions",
@@ -72,7 +72,8 @@
     "2026-12-09T14:42Z pass for gen 10 by cl-2.abp gen 5 (key chain 7ada37e by clone; role.md unchanged; lane carried)",
     "2026-12-09T16:12Z gen 11 reviewed by cl-2.abp gen 7 (key chain d0c4a99 by clone, gen 10's key only; role.md unchanged since a54eb0b): conditions (R1)",
     "2026-12-09T16:32Z gen 12 reviewed by cl-2.abp gen 7 (key chain 43cb1e9 by clone, gen 11's key only; role.md unchanged): conditions (R1)",
-    "2027-01-02T00:19Z cl-2.abp gen 7: conditions on fc58d728 (new draft)"
+    "2027-01-02T00:19Z cl-2.abp gen 7: conditions on fc58d728 (new draft)",
+    "2027-01-02T00:20Z cl-2.abp gen 7: conditions (R1, R2 vaults, scope) on 9bacd57f"
   ],
   "previous": [
     {

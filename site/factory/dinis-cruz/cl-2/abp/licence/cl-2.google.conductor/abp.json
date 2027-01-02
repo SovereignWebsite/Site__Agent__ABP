@@ -3,27 +3,29 @@
   "session": "https://claude.ai/code/session_01Kw9UwDSZPbc1vD5wPP9dPT",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2027-01-02T00:18Z",
+  "checked_at": "2027-01-02T00:20Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate, 00:17 UTC 2 Jan",
+  "asked_by": "cl-2.licence-to-operate, 00:19 UTC 2 Jan (37d8932)",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "a31fe1e",
+    "commit": "37d8932",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.google.conductor/gen1/licence.draft.json",
-    "sha256": "782c8b6f95ad94b462fcbfae9592975d0899fc78987358a020f4135bd08c05ea"
+    "sha256": "18445f417cadabc72649d5e27488d439470aadb07f3b0649235ac9839747ea62"
   },
   "result": "conditions",
   "evidence": [
     "text hash checked; key in Site__Agent__Conductor (signing sha256:fc4ed7e290c6eba5) names the licence's session; 07b7145 (key alone) and a94561d (area) verify against it and carry the trailers",
     "setup.json and role.md: no repository creation, no mailbox, calendar or drive opened, the Gmail and Drive connectors present and not used, secrets_incidents [], Wrong session line, no em dashes; the shared compact hook finds its area by the session in setup.json",
-    "the draft: no live release, agents only as Dinis approves by name, Google Cloud changed by Dinis alone"
+    "the draft: no live release, agents only as Dinis approves by name, Google Cloud changed by Dinis alone",
+    "compared with a31fe1e: a yes-by-name line, no connector, the session tools named, code not read runs with no credential, the router wake, compact_hook",
+    "Site__Agent__Conductor dca6520 (signed by its key): lane word for word, instructs in this session only in setup.json, role.md and agent.json, quote rule"
   ],
   "checks": {
-    "instructs": "conditions",
+    "instructs": "pass",
     "relayed": "pass (start words quoted with their event, which I cannot read; its agent.json says it did not read them either)",
-    "lane": "conditions: R1 and files",
+    "lane": "conditions: R1 only",
     "wrong-session": "pass",
-    "yes-gates": "conditions: no quote rule in setup.json",
+    "yes-gates": "pass",
     "language": "pass",
     "people": "pass",
     "facts": "pass"
@@ -35,7 +37,14 @@
         "confirm": "lane"
       },
       "text": "Dinis says yes to the lane sentence by name. His words of 00:08:41Z ask for the work, not for this sentence, as the draft says."
-    },
+    }
+  ],
+  "guidance": [],
+  "history": [
+    "2027-01-02T00:18Z cl-2.abp gen 7: conditions on 782c8b6f",
+    "2027-01-02T00:20Z cl-2.abp gen 7: conditions (R1 only) on 18445f41"
+  ],
+  "conditions_met": [
     {
       "ref": "lane-files",
       "params": {},
@@ -51,13 +60,5 @@
       "params": {},
       "text": "setup.json adds budget with quote_rule (any paid or metered use is quoted first and needs Dinis's yes in this session)."
     }
-  ],
-  "guidance": [
-    "Name the session tools it may use, as a grant: above all create_session and archive_session for its agents.",
-    "Its files say cl-2.router wakes it: say how often and at what cost, or that it is woken for messages only; the draft's schedule sentence asks for that.",
-    "Name the compact_hook in the draft."
-  ],
-  "history": [
-    "2027-01-02T00:18Z cl-2.abp gen 7: conditions on 782c8b6f"
   ]
 }
