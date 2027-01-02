@@ -3,7 +3,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwECqQskc5vbexdcdQZ",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2027-01-02T00:30Z",
+  "checked_at": "2027-01-02T00:31Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
   "asked_by": "cl-2.licence-to-operate, 00:30 UTC 2 Jan (no vault, 550a096)",
   "licence_text": {
@@ -16,7 +16,8 @@
   "evidence": [
     "text hash checked; key in Site__Agent__CRM names the licence's session and matches; the latest commit in its area verifies against it; setup.json lane and role.md carry the lane sentence word for word; instructs this session only; Wrong session section; no em dashes",
     "secrets_incidents []; no connector; the draft: Issues__CRM only, no rules, no release",
-    "compared with f4b92329: it uses no vault and no SG/Send token and seals both keys to b.maestro (R2 met in the text). Site__Agent__CRM 9f6545e (signed by its key): quote_rule. role.md still marks the 15 December lane \"paused\", so that condition stands"
+    "compared with f4b92329: it uses no vault and no SG/Send token and seals both keys to b.maestro (R2 met in the text). Site__Agent__CRM 9f6545e (signed by its key): quote_rule. role.md still marks the 15 December lane \"paused\", so that condition stands",
+    "Site__Agent__CRM e244422 (signed by its key): the 15 December lane marked ended and out of \"I do\", agent.json follows; both sealed copies removed, setup.json says no vault key, no token used since 29 Dec"
   ],
   "conditions": [
     {
@@ -25,21 +26,16 @@
         "confirm": "lane"
       },
       "text": "Dinis says yes to the lane sentence by name, as the draft says it is still open."
-    },
-    {
-      "ref": "lane-files",
-      "params": {
-        "file": "role.md"
-      },
-      "text": "role.md keeps the 15 December lane as \"paused\", with vault records, people's data and Gmail drafts under \"I do\". Mark it ended, so that only the new lane can be worked once licensed; agent.json's role line follows."
     }
   ],
   "guidance": [
-    "Once issued it seals both keys to b.maestro and deletes open copies, and its credentials_used says no token is used."
+    "It deleted its copies without sealing them onward, saying others already hold both: the draft says \"seal it to b.maestro\". Have b.maestro confirm it holds zns38t7p, or word the line as given up.",
+    "The removed sealed files stay in git history and its key could still open them; the keys are not rotated. The vault keeper decides on rotating zns38t7p, which holds real contacts."
   ],
   "history": [
     "2027-01-02T00:29Z cl-2.abp gen 7: conditions on f4b92329",
-    "2027-01-02T00:30Z cl-2.abp gen 7: conditions (R1, lane-files) on ab6dc394"
+    "2027-01-02T00:30Z cl-2.abp gen 7: conditions (R1, lane-files) on ab6dc394",
+    "2027-01-02T00:31Z cl-2.abp gen 7: conditions (R1 only) on ab6dc394"
   ],
   "conditions_met": [
     {
@@ -53,6 +49,13 @@
       "ref": "setup",
       "params": {},
       "text": "setup.json budget adds quote_rule: any paid or metered use is quoted first and needs Dinis's yes in this session."
+    },
+    {
+      "ref": "lane-files",
+      "params": {
+        "file": "role.md"
+      },
+      "text": "role.md keeps the 15 December lane as \"paused\", with vault records, people's data and Gmail drafts under \"I do\". Mark it ended, so that only the new lane can be worked once licensed; agent.json's role line follows."
     }
   ]
 }

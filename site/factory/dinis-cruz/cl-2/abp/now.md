@@ -105,6 +105,7 @@
 - 2027-01-02T00:27Z: cl-2.infra amendment 3 (one CRM landing, live) pass (87d80df7).
 - 2027-01-02T00:29Z: CRM builders at 267742b: workflow (R1, vault keys, old lane in role.md, quote rule), dev (R1, quote rule), security (R1): conditions; sent.
 - 2027-01-02T00:30Z: crm.dev files met (14fd477): R1 only. crm.workflow ab6dc394: R1 and the old lane in role.md.
+- 2027-01-02T00:31Z: crm.workflow files met (e244422): R1 only; old sealed copies stay in git history.
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
