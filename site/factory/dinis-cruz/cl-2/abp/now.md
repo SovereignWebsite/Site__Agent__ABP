@@ -100,6 +100,7 @@
 - 2027-01-02T00:20Z: conductor drafts at 37d8932: google (18445f41) conditions R1 only, files met at dca6520; crm (9bacd57f) conditions R1, vault keys, scope.
 - 2027-01-02T00:21Z: conductor drafts at 6af0c76: google (f482d9e2) R1 only; crm (1d5a2460) R1 and files to narrow, vault point met.
 - 2027-01-02T00:22Z: cl-2.crm.conductor draft dddbcc47 (no vault): conditions R1 and files to narrow.
+- 2027-01-02T00:23Z: cl-2.crm.conductor files met at c0834df: conditions R1 only.
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14

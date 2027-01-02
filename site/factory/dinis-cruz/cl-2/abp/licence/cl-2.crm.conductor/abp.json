@@ -3,9 +3,9 @@
   "session": "https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2027-01-02T00:22Z",
+  "checked_at": "2027-01-02T00:23Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate, 00:21 UTC 2 Jan (no vault, ea07416)",
+  "asked_by": "cl-2.licence-to-operate, 00:23 UTC 2 Jan (files at c0834df)",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
     "commit": "ea07416",
@@ -20,12 +20,13 @@
     "compared with a31fe1e: a yes-by-name line, no connector, the session tools named, code not read runs with no credential, the router wake, compact_hook; the lane sentence and scope are unchanged, and its files have not changed, so the three conditions stand",
     "compared with 9bacd57f: one vault key held (iyrukqrv), used only for what Dinis asks of the CRM, any other sealed to b.maestro and not used (R2 met in the text); woken only by a message or a task. The sentence stays CRM only and its files are to be narrowed: not yet done",
     "compared with 1d5a2460: it uses no vault and seals both keys to b.maestro (narrower; both vaults named for what they are); pushes count only from issue; packages installed without their scripts where a credential is present; key commit now 43cb1e9, same signing fingerprint",
-    "checked after signing: 43cb1e9 is the gen 12 key swap, signed by gen 11's key, and the key file is unchanged since; the earlier texts named 185e108, an unrelated commit, which I had not caught"
+    "checked after signing: 43cb1e9 is the gen 12 key swap, signed by gen 11's key, and the key file is unchanged since; the earlier texts named 185e108, an unrelated commit, which I had not caught",
+    "Site__Agent__Conductor c0834df (signed by its key): role.md, agent.json and setup.json narrowed to the CRM, design studios and Black Hat marked paused and not in the lane; lane still word for word; draft text dddbcc47 unchanged. setup.json still lists the two vault keys: sealing them is due under the draft once issued"
   ],
   "checks": {
     "instructs": "pass",
     "relayed": "pass (his words quoted with events, which I cannot read)",
-    "lane": "conditions: R1; role and agent.json reach further than the lane",
+    "lane": "conditions: R1 only",
     "wrong-session": "pass",
     "yes-gates": "pass",
     "language": "pass",
@@ -39,13 +40,6 @@
         "confirm": "lane"
       },
       "text": "Dinis says yes to the lane sentence by name. His words of 00:08:41Z ask for the work, not for this sentence, as the draft says."
-    },
-    {
-      "ref": "scope",
-      "params": {
-        "files": "role.md, agent.json"
-      },
-      "text": "role.md and agent.json also give it the design studios cell (and agent.json the Black Hat cell), which the lane sentence does not: it is the CRM only. Take them out of its files, marked as handed on or paused, or put them in the sentence before Dinis is asked."
     }
   ],
   "guidance": [
@@ -72,7 +66,8 @@
     "2027-01-02T00:19Z cl-2.abp gen 7: conditions on fc58d728 (new draft)",
     "2027-01-02T00:20Z cl-2.abp gen 7: conditions (R1, R2 vaults, scope) on 9bacd57f",
     "2027-01-02T00:21Z cl-2.abp gen 7: conditions (R1, files) on 1d5a2460",
-    "2027-01-02T00:22Z cl-2.abp gen 7: conditions (R1, files) on dddbcc47"
+    "2027-01-02T00:22Z cl-2.abp gen 7: conditions (R1, files) on dddbcc47",
+    "2027-01-02T00:23Z cl-2.abp gen 7: conditions (R1 only) on dddbcc47, files met"
   ],
   "previous": [
     {
@@ -136,6 +131,13 @@
         "item": "vault keys iyrukqrv, lw6wfak9"
       },
       "text": "It holds the keys of two vaults, one for design studios and one for the Black Hat week, and may open them to reseal. The draft's scope names no vault and says credentials not needed are not used. Name them and that use in the scope, or seal them to b.maestro and give them up."
+    },
+    {
+      "ref": "scope",
+      "params": {
+        "files": "role.md, agent.json"
+      },
+      "text": "role.md and agent.json also give it the design studios cell (and agent.json the Black Hat cell), which the lane sentence does not: it is the CRM only. Take them out of its files, marked as handed on or paused, or put them in the sentence before Dinis is asked."
     }
   ]
 }
