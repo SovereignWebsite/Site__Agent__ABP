@@ -3,26 +3,29 @@
   "amendment": 4,
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2027-01-02T11:52Z",
-  "asked_by": "cl-2.licence-to-operate, 11:52 UTC 2 Jan",
+  "checked_at": "2027-01-02T12:00Z",
+  "asked_by": "cl-2.licence-to-operate, 12:00 UTC 2 Jan (security's condition, 6956304)",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "9cd4c42",
+    "commit": "6956304",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/amendment-4.draft.json",
-    "sha256": "5dc86851e6d0c0cc50be57529f2ca719bee65faca07fd634bd36b8fbc8a3fd75"
+    "sha256": "2863492b4b82740f0e2a6ebd0b9e6fe3c58d2ec1ac61cc0fab18d11f83bf9034"
   },
   "result": "pass",
   "evidence": [
     "text hash checked; it amends the issued licence 9d8f11e4",
     "his words are in the agent's area as the text quotes them (told-dinis__v0.2.86-to-88.md, dfa696d04: 11:50:03Z, event 4940eea4), with the thirteen points and the one addition written out; said in this agent's session; I cannot read events",
     "bounds: one version, once, exact last commit, cl-2.security and semgrep, QA, all tests, after v0.2.88 is live and looked at; nothing under .github/, no money, nothing off the list; ends on his no, anything red, or 9 January",
-    "my earlier guidance is taken: what he was told is written down, so a version can be checked against it"
+    "my earlier guidance is taken: what he was told is written down, so a version can be checked against it",
+    "compared with 5dc86851: his yes counts for going live only (money, posts, messages, real accounts still need their own); Messages named; one follower commit covered only if the deploy failed before publishing, the site byte for byte the same, with both readers' and QA's yes to its own hash and green tests; nothing under .github/ still holds"
   ],
   "conditions": [],
   "guidance": [
-    "Points 1, 3 and 9 touch how keys are kept or stopped: each reader runs those paths (two tabs, slow and failing network) before its yes, as its licence amendment says once issued; cl-2.security's earlier conditions on the stopped key still hold."
+    "Points 1, 3 and 9 touch how keys are kept or stopped: each reader runs those paths (two tabs, slow and failing network) before its yes, as its licence amendment says once issued; cl-2.security's earlier conditions on the stopped key still hold.",
+    "A follower commit may be a test change only: the readers read it as such, and a test made weaker to pass is not \"only what the failure needs\"."
   ],
   "history": [
-    "2027-01-02T11:52Z cl-2.abp gen 7: pass on 5dc86851"
+    "2027-01-02T11:52Z cl-2.abp gen 7: pass on 5dc86851",
+    "2027-01-02T12:00Z cl-2.abp gen 7: pass on 2863492b"
   ]
 }
