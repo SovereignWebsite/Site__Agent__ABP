@@ -3,7 +3,7 @@
   "session": "https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2027-01-02T00:23Z",
+  "checked_at": "2027-01-02T00:27Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
   "asked_by": "cl-2.licence-to-operate, 00:23 UTC 2 Jan (files at c0834df)",
   "licence_text": {
@@ -21,7 +21,8 @@
     "compared with 9bacd57f: one vault key held (iyrukqrv), used only for what Dinis asks of the CRM, any other sealed to b.maestro and not used (R2 met in the text); woken only by a message or a task. The sentence stays CRM only and its files are to be narrowed: not yet done",
     "compared with 1d5a2460: it uses no vault and seals both keys to b.maestro (narrower; both vaults named for what they are); pushes count only from issue; packages installed without their scripts where a credential is present; key commit now 43cb1e9, same signing fingerprint",
     "checked after signing: 43cb1e9 is the gen 12 key swap, signed by gen 11's key, and the key file is unchanged since; the earlier texts named 185e108, an unrelated commit, which I had not caught",
-    "Site__Agent__Conductor c0834df (signed by its key): role.md, agent.json and setup.json narrowed to the CRM, design studios and Black Hat marked paused and not in the lane; lane still word for word; draft text dddbcc47 unchanged. setup.json still lists the two vault keys: sealing them is due under the draft once issued"
+    "Site__Agent__Conductor c0834df (signed by its key): role.md, agent.json and setup.json narrowed to the CRM, design studios and Black Hat marked paused and not in the lane; lane still word for word; draft text dddbcc47 unchanged. setup.json still lists the two vault keys: sealing them is due under the draft once issued",
+    "Site__Agent__Conductor 67d61d34 (signed by its key): lw6wfak9 sealed to b.maestro gen 14, opened once for that at 00:25 UTC; setup.json says it uses no vault"
   ],
   "checks": {
     "instructs": "pass",
@@ -43,7 +44,6 @@
     }
   ],
   "guidance": [
-    "After sealing, it deletes any open copy and setup.json lists no vault key; restart.md drops the reseal-at-recycle lines.",
     "Its children list has sessions that are not CRM builders (LLM, ChatGPT reviewers, a pacer, iOS, QA, Black Hat): say in the draft which are kept, by name, since \"CRM builders\" does not cover them all.",
     "role.md says a successor of a child is not a new session: the draft gives every new agent a licence round; say that too."
   ],
@@ -67,7 +67,8 @@
     "2027-01-02T00:20Z cl-2.abp gen 7: conditions (R1, R2 vaults, scope) on 9bacd57f",
     "2027-01-02T00:21Z cl-2.abp gen 7: conditions (R1, files) on 1d5a2460",
     "2027-01-02T00:22Z cl-2.abp gen 7: conditions (R1, files) on dddbcc47",
-    "2027-01-02T00:23Z cl-2.abp gen 7: conditions (R1 only) on dddbcc47, files met"
+    "2027-01-02T00:23Z cl-2.abp gen 7: conditions (R1 only) on dddbcc47, files met",
+    "2027-01-02T00:27Z cl-2.abp gen 7: vault keys given up (67d61d34); R1 only"
   ],
   "previous": [
     {
