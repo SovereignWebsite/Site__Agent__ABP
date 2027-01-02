@@ -1,0 +1,54 @@
+{
+  "agent": "cl-2.crm.workflow@dinis, gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwECqQskc5vbexdcdQZ",
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2027-01-02T00:29Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
+  "asked_by": "cl-2.licence-to-operate, 00:28 UTC 2 Jan",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "267742b",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.crm.workflow/gen2/licence.draft.json",
+    "sha256": "f4b923299640c755640c82051de814eb8ba5d34caeb5ace6f1d1a2cebd0e1ab3"
+  },
+  "result": "conditions",
+  "evidence": [
+    "text hash checked; key in Site__Agent__CRM names the licence's session and matches; the latest commit in its area verifies against it; setup.json lane and role.md carry the lane sentence word for word; instructs this session only; Wrong session section; no em dashes",
+    "secrets_incidents []; no connector; the draft: Issues__CRM only, no rules, no release"
+  ],
+  "conditions": [
+    {
+      "ref": "R1",
+      "params": {
+        "confirm": "lane"
+      },
+      "text": "Dinis says yes to the lane sentence by name, as the draft says it is still open."
+    },
+    {
+      "ref": "R2",
+      "params": {
+        "item": "vault keys o5nxkkwh (write), zns38t7p"
+      },
+      "text": "Vault keys are sealed to this key: o5nxkkwh (write) and zns38t7p, the confidential Black Hat vault with real contacts. The draft names no vault. Give them up (seal to b.maestro or their keeper, delete open copies, setup.json says none), or name them and their use in the scope."
+    },
+    {
+      "ref": "lane-files",
+      "params": {
+        "file": "role.md"
+      },
+      "text": "role.md keeps the 15 December lane as \"paused\", with vault records, people's data and Gmail drafts under \"I do\". Mark it ended, so that only the new lane can be worked once licensed; agent.json's role line follows."
+    },
+    {
+      "ref": "setup",
+      "params": {},
+      "text": "setup.json budget adds quote_rule: any paid or metered use is quoted first and needs Dinis's yes in this session."
+    }
+  ],
+  "guidance": [
+    "Its vault writes used the SG/Send token; the draft covers no token use, so a further write needs his yes or a named scope."
+  ],
+  "history": [
+    "2027-01-02T00:29Z cl-2.abp gen 7: conditions on f4b92329"
+  ]
+}

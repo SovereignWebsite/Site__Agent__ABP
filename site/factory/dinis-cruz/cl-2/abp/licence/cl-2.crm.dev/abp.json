@@ -1,0 +1,40 @@
+{
+  "agent": "cl-2.crm.dev@dinis, gen 4",
+  "session": "https://claude.ai/code/session_01Kw9UwCkb5BeXKk4mEZPLux",
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2027-01-02T00:29Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
+  "asked_by": "cl-2.licence-to-operate, 00:28 UTC 2 Jan",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "267742b",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.crm.dev/gen4/licence.draft.json",
+    "sha256": "ebef1830f551912b404568c54b04f60debf03dc5bb0ec9ff470a158513a68ae3"
+  },
+  "result": "conditions",
+  "evidence": [
+    "text hash checked; key in Site__Agent__CRM names the licence's session and matches; the latest commit in its area verifies against it; setup.json lane and role.md carry the lane sentence word for word; instructs this session only; Wrong session section; no em dashes",
+    "secrets_incidents []; no push to Site__Tool__CRM; holds no vault in its files; one past use of the SG/Send token under the 16 December standing yes, recorded"
+  ],
+  "conditions": [
+    {
+      "ref": "R1",
+      "params": {
+        "confirm": "lane"
+      },
+      "text": "Dinis says yes to the lane sentence by name, as the draft says it is still open."
+    },
+    {
+      "ref": "setup",
+      "params": {},
+      "text": "setup.json budget adds quote_rule: any paid or metered use is quoted first and needs Dinis's yes in this session."
+    }
+  ],
+  "guidance": [
+    "role.md takes its asks and Dinis's feedback from cl-2.crm.workflow and a task vault, which workflow's new lane no longer covers: say who hands it work."
+  ],
+  "history": [
+    "2027-01-02T00:29Z cl-2.abp gen 7: conditions on ebef1830"
+  ]
+}
