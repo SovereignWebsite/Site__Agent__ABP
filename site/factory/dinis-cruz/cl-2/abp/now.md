@@ -95,6 +95,7 @@
 - 2027-01-01T22:29Z: seven Send drafts at 04fa8b8 pass: model names as product facts (feedback 2, llm 1, openrouter 1, design 1, conductor 3) and trials (openrouter 2, llm 2).
 - 2027-01-02T00:13Z: real-calls drafts at 4f69a9e (openrouter 3, llm 3, tools 1): conditions, the shared 10 USD limit has no one counting it.
 - 2027-01-02T00:15Z: real-calls drafts redone with shares (4fbb925): all three pass.
+- 2027-01-02T00:18Z: cl-2.google.conductor gen 1 draft (782c8b6f): conditions (R1 lane yes; lane word for word, instructs, quote rule); sent to it and the issuer.
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
