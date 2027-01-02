@@ -3,26 +3,29 @@
   "amendment": 3,
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2027-01-02T12:14Z",
-  "asked_by": "cl-2.licence-to-operate, 12:13 UTC 2 Jan",
+  "checked_at": "2027-01-02T12:17Z",
+  "asked_by": "cl-2.licence-to-operate, 12:17 UTC 2 Jan (security's conditions, 61b3e63)",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "ceb1e90",
+    "commit": "61b3e63",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.issues/gen1/amendment-3.draft.json",
-    "sha256": "9d56a76a270f12b1ed12755cbeccf1459fdad3d97e93509904f5054f5b63cdb3"
+    "sha256": "adddd357caed244fb65ca6f1ac27e5cbb9a164548ebfbed5b8b87639e9bccfdc"
   },
   "result": "pass",
   "evidence": [
     "text hash checked; it amends the issued licence 1befa440",
     "one narrow power: a change to rules/roles.json of Issues__CRM, only when cl-2.crm.conductor's key is lost or changes, to put in its next key or successor, on the ask of Dinis or of cl-2.maestro quoting it; no daily work, no other file, never main or force, nothing under .github/",
-    "only on Dinis's yes to the hand-over words; the words in Site__Agent__Conductor c379d02e name cl-2.send.issues as spare \"once its licence says so\"; none is claimed"
+    "only on Dinis's yes to the hand-over words; the words in Site__Agent__Conductor c379d02e name cl-2.send.issues as spare \"once its licence says so\"; none is claimed",
+    "compared with 9d56a76a by reading the whole text: maestro's relay must quote his ask with the event id; the lost or old key comes out; two named files only, dev only, and push_covered says so. All narrower or clearer"
   ],
   "conditions": [],
   "guidance": [
     "Before signing a new key in, it checks that the key is published in the conductor's home, signed, and names the new session; and it reads Dinis's words at source, not only maestro's quote of them.",
-    "Both keys live in session containers on one account, as the plan itself says: the conductor signs a successor of the spare in before the spare's session ends, or there is one key again."
+    "Both keys live in session containers on one account, as the plan itself says: the conductor signs a successor of the spare in before the spare's session ends, or there is one key again.",
+    "The rules/exceptions.json entry says why and nothing more: it never excuses a signature or another watched file."
   ],
   "history": [
-    "2027-01-02T12:14Z cl-2.abp gen 7: pass on 9d56a76a"
+    "2027-01-02T12:14Z cl-2.abp gen 7: pass on 9d56a76a",
+    "2027-01-02T12:17Z cl-2.abp gen 7: pass on adddd357"
   ]
 }
