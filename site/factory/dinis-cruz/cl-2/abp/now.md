@@ -115,6 +115,7 @@
 - 2027-01-02T12:24Z: cl-2.infra amendment 5 pass (e4a5db92), condition met.
 - 2027-01-02T12:25Z: cl-2.infra amendment 5 on hold: its patch was replaced; new text to come (pass on e4a5db92 holds for that text only).
 - 2027-01-02T12:25Z: cl-2.infra amendment 5 with the new patch pass (915ec85e); hold ended.
+- 2027-01-02T12:26Z: cl-2.infra amendment 5 pass (71e1cb6d).
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
