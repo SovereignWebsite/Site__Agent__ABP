@@ -3,14 +3,14 @@
   "session": "https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2027-01-02T00:21Z",
+  "checked_at": "2027-01-02T00:22Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate, 00:20 UTC 2 Jan (6af0c76)",
+  "asked_by": "cl-2.licence-to-operate, 00:21 UTC 2 Jan (no vault, ea07416)",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "6af0c76",
+    "commit": "ea07416",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.crm.conductor/gen12/licence.draft.json",
-    "sha256": "1d5a246011865ebe033966913f10046bd12f70933b375a5bc86d6fa20d436e13"
+    "sha256": "dddbcc47555b6e31eb530de66eb90248556ded000919f597992e1f22a2eba5c9"
   },
   "result": "conditions",
   "evidence": [
@@ -18,7 +18,8 @@
     "setup.json lane and role.md carry the lane sentence word for word; instructs is this session only; quote rule, secrets_incidents [], Wrong session section, no em dashes; no schedule; Gmail, Drive and other connectors and the AWS and gcloud credentials named as not used",
     "the draft: nothing goes live, no mailbox opened or mail sent, builders only as Dinis approves by name",
     "compared with a31fe1e: a yes-by-name line, no connector, the session tools named, code not read runs with no credential, the router wake, compact_hook; the lane sentence and scope are unchanged, and its files have not changed, so the three conditions stand",
-    "compared with 9bacd57f: one vault key held (iyrukqrv), used only for what Dinis asks of the CRM, any other sealed to b.maestro and not used (R2 met in the text); woken only by a message or a task. The sentence stays CRM only and its files are to be narrowed: not yet done"
+    "compared with 9bacd57f: one vault key held (iyrukqrv), used only for what Dinis asks of the CRM, any other sealed to b.maestro and not used (R2 met in the text); woken only by a message or a task. The sentence stays CRM only and its files are to be narrowed: not yet done",
+    "compared with 1d5a2460: it uses no vault and seals both keys to b.maestro (narrower; both vaults named for what they are); pushes count only from issue; packages installed without their scripts where a credential is present; key commit now 43cb1e9, same signing fingerprint"
   ],
   "checks": {
     "instructs": "pass",
@@ -47,8 +48,7 @@
     }
   ],
   "guidance": [
-    "The text calls iyrukqrv \"the CRM's vault\"; the agent's own files and b.maestro's spares call it the design studios vault (CRM records of ten studios). Say so, so that nobody reads it as other data.",
-    "After sealing lw6wfak9 to b.maestro, it deletes any open copy and setup.json lists one vault key.",
+    "After sealing, it deletes any open copy and setup.json lists no vault key; restart.md drops the reseal-at-recycle lines.",
     "Its children list has sessions that are not CRM builders (LLM, ChatGPT reviewers, a pacer, iOS, QA, Black Hat): say in the draft which are kept, by name, since \"CRM builders\" does not cover them all.",
     "role.md says a successor of a child is not a new session: the draft gives every new agent a licence round; say that too."
   ],
@@ -70,7 +70,8 @@
     "2026-12-09T16:32Z gen 12 reviewed by cl-2.abp gen 7 (key chain 43cb1e9 by clone, gen 11's key only; role.md unchanged): conditions (R1)",
     "2027-01-02T00:19Z cl-2.abp gen 7: conditions on fc58d728 (new draft)",
     "2027-01-02T00:20Z cl-2.abp gen 7: conditions (R1, R2 vaults, scope) on 9bacd57f",
-    "2027-01-02T00:21Z cl-2.abp gen 7: conditions (R1, files) on 1d5a2460"
+    "2027-01-02T00:21Z cl-2.abp gen 7: conditions (R1, files) on 1d5a2460",
+    "2027-01-02T00:22Z cl-2.abp gen 7: conditions (R1, files) on dddbcc47"
   ],
   "previous": [
     {
