@@ -111,6 +111,7 @@
 - 2027-01-02T12:00Z: cl-2.send.conductor amendment 4 new text pass (2863492b).
 - 2027-01-02T12:14Z: cl-2.send.issues amendment 3 (spare maintainer of Issues__CRM) pass (9d56a76a).
 - 2027-01-02T12:17Z: cl-2.send.issues amendment 3 new text pass (adddd357).
+- 2027-01-02T12:23Z: cl-2.infra amendment 5 (new check for four issue lists) conditions (ae2aa398): no security yes required for the check's patch.
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14
