@@ -109,6 +109,7 @@
 - 2027-01-02T02:19Z: cl-2.infra amendment 4 (second CRM landing, live, one .github line) pass (3555f585).
 - 2027-01-02T11:52Z: cl-2.send.conductor amendment 4 (v0.2.89 ahead) pass (5dc86851).
 - 2027-01-02T12:00Z: cl-2.send.conductor amendment 4 new text pass (2863492b).
+- 2027-01-02T12:14Z: cl-2.send.issues amendment 3 (spare maintainer of Issues__CRM) pass (9d56a76a).
 - Next: licence round (issuer gen 16); ask Dinis for the lane yes (R1); then the R1-only list in restart.md.
 
 ## Gen 6 (session_01Kw9UwE8tY41jE8RpLNReKQ), started 15:07 UTC 9 Dec 2026 by b.maestro gen 14

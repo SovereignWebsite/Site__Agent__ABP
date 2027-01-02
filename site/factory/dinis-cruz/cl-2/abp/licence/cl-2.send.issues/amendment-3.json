@@ -1,0 +1,28 @@
+{
+  "agent": "cl-2.send.issues@dinis, gen 1",
+  "amendment": 3,
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2027-01-02T12:14Z",
+  "asked_by": "cl-2.licence-to-operate, 12:13 UTC 2 Jan",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "ceb1e90",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.issues/gen1/amendment-3.draft.json",
+    "sha256": "9d56a76a270f12b1ed12755cbeccf1459fdad3d97e93509904f5054f5b63cdb3"
+  },
+  "result": "pass",
+  "evidence": [
+    "text hash checked; it amends the issued licence 1befa440",
+    "one narrow power: a change to rules/roles.json of Issues__CRM, only when cl-2.crm.conductor's key is lost or changes, to put in its next key or successor, on the ask of Dinis or of cl-2.maestro quoting it; no daily work, no other file, never main or force, nothing under .github/",
+    "only on Dinis's yes to the hand-over words; the words in Site__Agent__Conductor c379d02e name cl-2.send.issues as spare \"once its licence says so\"; none is claimed"
+  ],
+  "conditions": [],
+  "guidance": [
+    "Before signing a new key in, it checks that the key is published in the conductor's home, signed, and names the new session; and it reads Dinis's words at source, not only maestro's quote of them.",
+    "Both keys live in session containers on one account, as the plan itself says: the conductor signs a successor of the spare in before the spare's session ends, or there is one key again."
+  ],
+  "history": [
+    "2027-01-02T12:14Z cl-2.abp gen 7: pass on 9d56a76a"
+  ]
+}
