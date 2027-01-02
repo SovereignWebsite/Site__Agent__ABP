@@ -24,7 +24,8 @@
   ],
   "history": [
     "2027-01-02T12:23Z cl-2.abp gen 7: conditions on ae2aa398",
-    "2027-01-02T12:24Z cl-2.abp gen 7: pass on e4a5db92"
+    "2027-01-02T12:24Z cl-2.abp gen 7: pass on e4a5db92",
+    "2027-01-02T12:25Z the issuer asked to hold: the patch named (5742c36b) has been replaced; this pass is for that text only and a new text will be reviewed"
   ],
   "conditions_met": [
     {
