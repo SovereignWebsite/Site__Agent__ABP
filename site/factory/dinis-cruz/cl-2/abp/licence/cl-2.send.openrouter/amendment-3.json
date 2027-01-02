@@ -1,0 +1,36 @@
+{
+  "agent": "cl-2.send.openrouter@dinis, gen 1",
+  "amendment": 3,
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2027-01-02T00:13Z",
+  "asked_by": "cl-2.licence-to-operate, 00:13 UTC 2 Jan",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "4f69a9e",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.openrouter/gen1/amendment-3.draft.json",
+    "sha256": "78933af4bad84b1afe683d0c8094996793a86d90f645629051cc39e6a1b21e13"
+  },
+  "result": "conditions",
+  "evidence": [
+    "text hash checked; it amends the issued licence 71f5f82f (hash checked)",
+    "keys never printed, written or passed on, used only by code the agent wrote or read, nothing a model wrote runs where a key can be read; made-up data; nothing goes live; release rule stands",
+    "no yes of Dinis is claimed (his words of 00:08:40Z, event 8deb710e, as quoted, name uses but no agents or limit; I cannot read events)"
+  ],
+  "conditions": [
+    {
+      "ref": "limit",
+      "params": {
+        "usd": 10
+      },
+      "text": "The 10 USD is shared by three agents who cannot see each other's spending, and no one is named to count it. Give each agent its own share, or name one agent that keeps the running total in a file and is asked before each run; say where each price is reported."
+    }
+  ],
+  "guidance": [
+    "Name what the yes takes the place of: \"money\" in the first condition, the paid-use condition and the credentials condition, which each ask his yes in this agent's session; else they still stand against these calls.",
+    "Name the Send server the test uploads go to (dev.send.sgraph.ai), so that \"test uploads\" does not reach the live one."
+  ],
+  "history": [
+    "2027-01-02T00:13Z cl-2.abp gen 7: conditions on 78933af4"
+  ]
+}
