@@ -1,0 +1,28 @@
+{
+  "agent": "cl-2.send.conductor@dinis, gen 1",
+  "amendment": 4,
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2027-01-02T11:52Z",
+  "asked_by": "cl-2.licence-to-operate, 11:52 UTC 2 Jan",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "9cd4c42",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/amendment-4.draft.json",
+    "sha256": "5dc86851e6d0c0cc50be57529f2ca719bee65faca07fd634bd36b8fbc8a3fd75"
+  },
+  "result": "pass",
+  "evidence": [
+    "text hash checked; it amends the issued licence 9d8f11e4",
+    "his words are in the agent's area as the text quotes them (told-dinis__v0.2.86-to-88.md, dfa696d04: 11:50:03Z, event 4940eea4), with the thirteen points and the one addition written out; said in this agent's session; I cannot read events",
+    "bounds: one version, once, exact last commit, cl-2.security and semgrep, QA, all tests, after v0.2.88 is live and looked at; nothing under .github/, no money, nothing off the list; ends on his no, anything red, or 9 January",
+    "my earlier guidance is taken: what he was told is written down, so a version can be checked against it"
+  ],
+  "conditions": [],
+  "guidance": [
+    "Points 1, 3 and 9 touch how keys are kept or stopped: each reader runs those paths (two tabs, slow and failing network) before its yes, as its licence amendment says once issued; cl-2.security's earlier conditions on the stopped key still hold."
+  ],
+  "history": [
+    "2027-01-02T11:52Z cl-2.abp gen 7: pass on 5dc86851"
+  ]
+}
