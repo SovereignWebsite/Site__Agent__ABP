@@ -3,21 +3,30 @@
   "amendment": 5,
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2027-01-02T12:23Z",
-  "asked_by": "cl-2.licence-to-operate, 12:23 UTC 2 Jan",
+  "checked_at": "2027-01-02T12:24Z",
+  "asked_by": "cl-2.licence-to-operate, 12:24 UTC 2 Jan (security yes to the patch, d5fa707)",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "8381022",
+    "commit": "d5fa707",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen2/amendment-5.draft.json",
-    "sha256": "ae2aa398d10296a95983168460d8146ba80ca18975ed2c114a7d28225715ad4f"
+    "sha256": "e4a5db924d8c5d3dd814dc6128bbee1b38f55268c39699c6d8daf31f215990cf"
   },
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "text hash checked; it amends the issued licence 734e5ea8",
     "bounded: five named repositories, one push each, dev only, never main or force, one workflow line per list (and --handover for the CRM), security's signed yes to each workflow change, a red run stops the rest, lapses 31 January; only on Dinis's yes to a question naming them; none claimed",
-    "part 1 changes the check that enforces who may sign what on four lists"
+    "part 1 changes the check that enforces who may sign what on four lists",
+    "compared with ae2aa398: security's signed yes to the exact patch on its base is required before the push (my condition met); the patch is said to be held by cl-2.infra, which gives it to the reviewers. I have not read the patch"
   ],
-  "conditions": [
+  "conditions": [],
+  "guidance": [
+    "\"Held by cl-2.infra\" is not a place: once security has read it, its record should carry the patch or its path, so the hash can be checked later."
+  ],
+  "history": [
+    "2027-01-02T12:23Z cl-2.abp gen 7: conditions on ae2aa398",
+    "2027-01-02T12:24Z cl-2.abp gen 7: pass on e4a5db92"
+  ],
+  "conditions_met": [
     {
       "ref": "R2",
       "params": {
@@ -25,11 +34,5 @@
       },
       "text": "No condition requires security's yes to the patch of the check before it is pushed: the signed yes is asked only for the workflow changes, and the patch is read again only if dev has moved. Add: cl-2.security has said yes, in a signed record, to the exact patch on base 4050281 and the resulting commits before the push to GitHub-Issues-FS (the words put to Dinis already say \"after a security reading\")."
     }
-  ],
-  "guidance": [
-    "Name where the patch stands (repository, commit, path), as the other amendments do, so its hash can be checked by anyone."
-  ],
-  "history": [
-    "2027-01-02T12:23Z cl-2.abp gen 7: conditions on ae2aa398"
   ]
 }
