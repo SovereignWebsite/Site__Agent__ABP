@@ -3,21 +3,30 @@
   "amendment": 3,
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2027-01-02T00:13Z",
-  "asked_by": "cl-2.licence-to-operate, 00:13 UTC 2 Jan",
+  "checked_at": "2027-01-02T00:15Z",
+  "asked_by": "cl-2.licence-to-operate, 00:14 UTC 2 Jan (shares, 4fbb925)",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "4f69a9e",
+    "commit": "4fbb925",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.llm/gen1/amendment-3.draft.json",
-    "sha256": "74cf14303a59d6101346a84c01a112885d65e4da700d2fd2c3b665081385808f"
+    "sha256": "bbba654d72fe2a0bd7e0404e8e54283422e4d988ab22ce3dd1747e9c2070f961"
   },
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "text hash checked; it amends the issued licence 57a6fdad (hash checked)",
     "keys never printed, written or passed on, used only by code the agent wrote or read, nothing a model wrote runs where a key can be read; made-up data; nothing goes live; release rule stands",
-    "no yes of Dinis is claimed (his words of 00:08:40Z, event 8deb710e, as quoted, name uses but no agents or limit; I cannot read events)"
+    "no yes of Dinis is claimed (his words of 00:08:40Z, event 8deb710e, as quoted, name uses but no agents or limit; I cannot read events)",
+    "compared with 4f69a9e: its own share (3 of 10 USD), added up before each run and reported in now.md; ends when spent, on his no or 31 January; keys go only to their own service; code it did not write or read runs with neither key; development server only; the replaced conditions named. My condition is met"
   ],
-  "conditions": [
+  "conditions": [],
+  "guidance": [
+    "\"money\" in the first condition (his yes by name, each time) is not named as replaced: add it, or each run can be read as needing its own yes."
+  ],
+  "history": [
+    "2027-01-02T00:13Z cl-2.abp gen 7: conditions on 74cf1430",
+    "2027-01-02T00:15Z cl-2.abp gen 7: pass on bbba654d"
+  ],
+  "conditions_met": [
     {
       "ref": "limit",
       "params": {
@@ -25,12 +34,5 @@
       },
       "text": "The 10 USD is shared by three agents who cannot see each other's spending, and no one is named to count it. Give each agent its own share, or name one agent that keeps the running total in a file and is asked before each run; say where each price is reported."
     }
-  ],
-  "guidance": [
-    "Name what the yes takes the place of: \"money\" in the first condition, the paid-use condition and the credentials condition, which each ask his yes in this agent's session; else they still stand against these calls.",
-    "Name the Send server the test uploads go to (dev.send.sgraph.ai), so that \"test uploads\" does not reach the live one."
-  ],
-  "history": [
-    "2027-01-02T00:13Z cl-2.abp gen 7: conditions on 74cf1430"
   ]
 }
