@@ -19,7 +19,8 @@
     "the draft: nothing goes live, no mailbox opened or mail sent, builders only as Dinis approves by name",
     "compared with a31fe1e: a yes-by-name line, no connector, the session tools named, code not read runs with no credential, the router wake, compact_hook; the lane sentence and scope are unchanged, and its files have not changed, so the three conditions stand",
     "compared with 9bacd57f: one vault key held (iyrukqrv), used only for what Dinis asks of the CRM, any other sealed to b.maestro and not used (R2 met in the text); woken only by a message or a task. The sentence stays CRM only and its files are to be narrowed: not yet done",
-    "compared with 1d5a2460: it uses no vault and seals both keys to b.maestro (narrower; both vaults named for what they are); pushes count only from issue; packages installed without their scripts where a credential is present; key commit now 43cb1e9, same signing fingerprint"
+    "compared with 1d5a2460: it uses no vault and seals both keys to b.maestro (narrower; both vaults named for what they are); pushes count only from issue; packages installed without their scripts where a credential is present; key commit now 43cb1e9, same signing fingerprint",
+    "checked after signing: 43cb1e9 is the gen 12 key swap, signed by gen 11's key, and the key file is unchanged since; the earlier texts named 185e108, an unrelated commit, which I had not caught"
   ],
   "checks": {
     "instructs": "pass",
