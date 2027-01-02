@@ -1,0 +1,28 @@
+{
+  "agent": "cl-2.infra@dinis, gen 2",
+  "amendment": 3,
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2027-01-02T00:27Z",
+  "asked_by": "cl-2.licence-to-operate, 00:27 UTC 2 Jan",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "267742b",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen2/amendment-3.draft.json",
+    "sha256": "87d80df7c9d1bb2edb76c8d34efc2c3952ba9d5b5016db30a72b3dd09e0a0fc7"
+  },
+  "result": "pass",
+  "evidence": [
+    "text hash checked; it amends the issued licence 734e5ea8 (hash checked)",
+    "one push, once: dev of Site__Tool__CRM only, three signed commits on a named base, never main or force, nothing under .github/; green tests and cl-2.security's signed yes on the exact head first; a moved base needs a new yes on the new head; the power ends with the push",
+    "only on Dinis's yes in cl-2.infra's session, which names the repository, the three changes and that it goes live; no yes is claimed; I did not read the patches or commits (security's work)"
+  ],
+  "conditions": [],
+  "guidance": [
+    "Give it a lapse date: as written the power stays open if the push never happens.",
+    "Parts 1 and 2 are named by commit as cl-2.infra gives them, with no patch hash: security's yes on the exact head is what binds the bytes, so keep the head's full hash in the record Dinis and the issuer see."
+  ],
+  "history": [
+    "2027-01-02T00:27Z cl-2.abp gen 7: pass on 87d80df7"
+  ]
+}
