@@ -3,14 +3,14 @@
   "session": "https://claude.ai/code/session_01Kw9UwDSZPbc1vD5wPP9dPT",
   "reviewer": "cl-2.abp@dinis (gen 7)",
   "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
-  "checked_at": "2027-01-02T00:20Z",
+  "checked_at": "2027-01-02T00:21Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate, 00:19 UTC 2 Jan (37d8932)",
+  "asked_by": "cl-2.licence-to-operate, 00:20 UTC 2 Jan (6af0c76)",
   "licence_text": {
     "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "37d8932",
+    "commit": "6af0c76",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.google.conductor/gen1/licence.draft.json",
-    "sha256": "18445f417cadabc72649d5e27488d439470aadb07f3b0649235ac9839747ea62"
+    "sha256": "f482d9e29c40e6041e7700a4865e75f7ae11d8c6377e7b77a07a5b3ac78fdefa"
   },
   "result": "conditions",
   "evidence": [
@@ -18,7 +18,8 @@
     "setup.json and role.md: no repository creation, no mailbox, calendar or drive opened, the Gmail and Drive connectors present and not used, secrets_incidents [], Wrong session line, no em dashes; the shared compact hook finds its area by the session in setup.json",
     "the draft: no live release, agents only as Dinis approves by name, Google Cloud changed by Dinis alone",
     "compared with a31fe1e: a yes-by-name line, no connector, the session tools named, code not read runs with no credential, the router wake, compact_hook",
-    "Site__Agent__Conductor dca6520 (signed by its key): lane word for word, instructs in this session only in setup.json, role.md and agent.json, quote rule"
+    "Site__Agent__Conductor dca6520 (signed by its key): lane word for word, instructs in this session only in setup.json, role.md and agent.json, quote rule",
+    "only change from 18445f41: never woken on a timer alone, only by a message or a task, which is narrower"
   ],
   "checks": {
     "instructs": "pass",
@@ -42,7 +43,8 @@
   "guidance": [],
   "history": [
     "2027-01-02T00:18Z cl-2.abp gen 7: conditions on 782c8b6f",
-    "2027-01-02T00:20Z cl-2.abp gen 7: conditions (R1 only) on 18445f41"
+    "2027-01-02T00:20Z cl-2.abp gen 7: conditions (R1 only) on 18445f41",
+    "2027-01-02T00:21Z cl-2.abp gen 7: conditions (R1 only) on f482d9e2"
   ],
   "conditions_met": [
     {
